@@ -9,8 +9,8 @@ tags:
   - STM32
 categories:
   - 嵌入式
-cover: "/images/article-timer.jpg"
-images: ["/images/article-timer.jpg"]
+cover: "images/article-timer.jpg"
+images: ["images/article-timer.jpg"]
 summary: "整理定时器的预分频、自动重装载与中断周期公式，并给出常见配置的选择顺序。"
 description: "整理定时器的预分频、自动重装载与中断周期公式，并给出常见配置的选择顺序。"
 ---

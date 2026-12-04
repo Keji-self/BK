@@ -8,8 +8,8 @@ tags:
   - 工具链
 categories:
   - 随笔
-cover: "/images/article-workbench.jpg"
-images: ["/images/article-workbench.jpg"]
+cover: "images/article-workbench.jpg"
+images: ["images/article-workbench.jpg"]
 summary: "把任务、进度和产出收进一个常驻面板：为什么让 Agent 只写结构化记录，而不是直接改我的文件。"
 description: "把任务、进度和产出收进一个常驻面板：为什么让 Agent 只写结构化记录，而不是直接改我的文件。"
 ---
