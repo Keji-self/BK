@@ -38,7 +38,7 @@ buildFuture = true
   dateFormat = "2006-01-02"
   since = 2025
   colorScheme = "dark"
-  hideColorSchemeToggle = false
+  hideColorSchemeToggle = true
   maxSeeAlsoItems = 5
 
   # 图标路径必须不带前导斜杠：relURL 对 "/xxx" 不会补 baseURL 子路径

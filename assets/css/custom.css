@@ -68,7 +68,7 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
 .navigation-link:hover { color: var(--kj-accent); }
 
 /* ── 首页 ───────────────────────────────────────────── */
-.kj-hero { padding: 6rem 0 4rem; border-bottom: 1px solid var(--kj-line); }
+.kj-hero { padding: 5rem 0 3.4rem; border-bottom: 1px solid var(--kj-line); }
 .kj-eyebrow {
   font-size: 1.15rem;
   letter-spacing: 0.24em;
@@ -94,6 +94,7 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
 .kj-rule { height: 1px; background: var(--kj-line); border: 0; margin: 3.2rem 0; }
 
 .kj-grid {
+  min-width: 0;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));
   gap: 1px;
@@ -101,6 +102,7 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
   border: 1px solid var(--kj-line);
 }
 .kj-card {
+  min-width: 0;
   background: var(--kj-canvas);
   padding: 2.6rem 2.4rem;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -115,7 +117,8 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
 }
 .kj-card p { font-size: 1.45rem; line-height: 1.75; color: var(--kj-dim); margin: 0; }
 .kj-meta { font-size: 1.2rem; letter-spacing: 0.08em; color: var(--kj-dim); margin: 0 0 1.4rem; }
-.kj-thumb { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--kj-line); }
+.kj-thumb {
+  max-width: 100%; display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--kj-line); }
 
 .kj-foot {
   font-size: 1.2rem;
@@ -156,7 +159,7 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
 .post-content h2 { font-size: 2.4rem; color: var(--kj-head); border-top: 1px solid var(--kj-line); padding-top: 2.6rem; margin-top: 4rem; }
 .post-content h3 { font-size: 1.9rem; color: var(--kj-head); }
 .post-content p { line-height: 1.85; }
-.post-content img { width: 100%; border: 1px solid var(--kj-line); }
+.post-content img { width: 100%; max-width: 100%; border: 1px solid var(--kj-line); }
 .post-content blockquote { border-left: 1px solid var(--kj-accent); color: var(--kj-dim); font-style: normal; }
 .post-content pre, .post-content code {
   border: 1px solid var(--kj-line);
@@ -179,3 +182,6 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
   html { scroll-behavior: auto; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
 }
+/* ── 首页容器：主题 .content 是 flex 行，首页只能有一个直接子元素 ── */
+.kj-home { display: block; width: 100%; min-width: 0; }
+.kj-hero { padding: 5rem 0 3.4rem; border-bottom: 1px solid var(--kj-line); }
