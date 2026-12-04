@@ -8,3 +8,6 @@ resources/
 Thumbs.db
 *.swp
 .obsidian/
+
+# 设计对比稿（不入库）
+_mockups/

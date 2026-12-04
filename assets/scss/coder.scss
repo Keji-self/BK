@@ -1,0 +1,29 @@
+// 站点级亮色入口：先赋值变量，再引入主题 partial。
+// 主题 assets/scss/_variables.scss 全部使用 !default，因此这里的赋值会生效；
+// 主题本体不改动，升级时只需同步本文件的 import 清单。
+$bg-color: #fbfbfd;
+$fg-color: #14161c;
+$alt-bg-color: #e6e8ee;
+$alt-fg-color: #0b0d12;
+$darker-alt-bg-color: #d6d9e0;
+$link-color: #0f766e;
+$font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+
+@import "css/normalize";
+@import "variables";
+@import "font-awesome/fontawesome";
+@import "font-awesome/regular";
+@import "font-awesome/solid";
+@import "font-awesome/brands";
+@import "font-awesome/v4-shims";
+@import "base";
+@import "content";
+@import "notices";
+@import "navigation";
+@import "pagination";
+@import "tabs";
+@import "taxonomies";
+@import "footer";
+@import "float";
+@import "mastodon";
+@import "syntax";

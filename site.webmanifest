@@ -1,0 +1,14 @@
+{
+  "name": "Keji 的技术博客",
+  "short_name": "Keji",
+  "description": "嵌入式 / 硬件 / 结构设计 · 无人机 · 3D 打印 · 低空经济",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "icons": [
+    { "src": "images/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

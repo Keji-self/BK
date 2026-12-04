@@ -1,12 +1,10 @@
 # ═══════════════════════════════════════════════════════════════
 # KEJI 博客 · Hugo 站点配置
-# 结构：content/（文章）｜static/（图片等）｜themes/hugo-coder ｜public/（输出）
-# 生成：2026-09-14 卿（由 Gridea 迁移到 Hugo）
+# 结构：content/（文章）｜static/（图片与模型）｜assets/（样式脚本）｜themes/hugo-coder
+# baseURL 与线上地址一致；Actions 不再覆盖它（避免「配置与线上脱钩」）
 # ═══════════════════════════════════════════════════════════════
-
-# 部署后改成真实地址（Cloudflare Pages 域名或自定义域名）
-baseURL = "https://keji-blog.pages.dev/"
-title = "Keji-self"
+baseURL = "https://keji-self.github.io/BK/"
+title = "Keji 的技术博客"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 theme = "hugo-coder"
@@ -14,7 +12,7 @@ publishDir = "public"
 enableEmoji = true
 enableRobotsTXT = true
 hasCJKLanguage = true
-buildFuture = true          # 允许构建未来日期文章（避免时区误判导致不显示）
+buildFuture = true
 
 [pagination]
   pagerSize = 10
@@ -32,16 +30,28 @@ buildFuture = true          # 允许构建未来日期文章（避免时区误�
   category = "categories"
 
 [params]
-author = "Keji"
-description = "每一个人都有他自己的星星"
-keywords = "blog,embedded,hardware,uav,3d-printing,structure"
-info = ["嵌入式 / 硬件 / 结构设计", "无人机 · 3D 打印 · 低空经济"]
-avatarURL = "images/avatar.png"
-dateFormat = "2006-01-02"
-since = 2025
-colorScheme = "auto"
-hideColorSchemeToggle = false
-maxSeeAlsoItems = 5
+  author = "Keji"
+  description = "嵌入式 / 硬件 / 结构设计 · 无人机 · 3D 打印 · 低空经济"
+  keywords = "blog,embedded,hardware,uav,3dprinting,structure,low-altitude"
+  info = ["嵌入式 / 硬件 / 结构设计", "无人机 · 3D 打印 · 低空经济"]
+  avatarURL = "images/avatar.png"
+  dateFormat = "2006-01-02"
+  since = 2025
+  colorScheme = "dark"
+  hideColorSchemeToggle = false
+  maxSeeAlsoItems = 5
+
+  # 图标路径必须不带前导斜杠：relURL 对 "/xxx" 不会补 baseURL 子路径
+  faviconSVG = "images/favicon.svg"
+  favicon_16 = "images/favicon-16x16.png"
+  favicon_32 = "images/favicon-32x32.png"
+  touchicon = "images/apple-touch-icon.png"
+  manifest = "site.webmanifest"
+  mask_icon = "images/safari-pinned-tab.svg"
+  mask_icon_color = "#5eead4"
+
+  customCSS = ["css/custom.css"]
+  customJS = ["js/site.js"]
 
 [[params.social]]
   name = "GitHub"
@@ -58,7 +68,7 @@ maxSeeAlsoItems = 5
   [languages.zh-cn]
     languageName = "中文"
     weight = 1
-    title = "Keji-self"
+    title = "Keji 的技术博客"
 
     [[languages.zh-cn.menu.main]]
       name = "博客"

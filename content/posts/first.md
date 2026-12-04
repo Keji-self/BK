@@ -2,9 +2,13 @@
 title: "我希望我的自我永远滋滋作响"
 date: 2025-11-13
 draft: false
+slug: "first"
 tags:
   - 随笔
+categories:
+  - 生活
 summary: "引用王小波的一句话，写给自己的开场白。"
+description: "引用王小波的一句话，写给自己的开场白。"
 ---
 
 > 我希望我的"自我"永远滋滋作响，翻腾不休，就像炭火上的一滴糖。

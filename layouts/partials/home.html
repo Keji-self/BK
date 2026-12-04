@@ -1,0 +1,32 @@
+{{- $posts := where .Site.RegularPages "Section" "posts" -}}
+{{- $posts = $posts.ByDate.Reverse -}}
+<section class="container kj-hero">
+  <p class="kj-eyebrow">EMBEDDED · HARDWARE · STRUCTURE</p>
+  <h1 class="kj-title">把结构做扎实，<br>让想法落地成实物。</h1>
+  <p class="kj-sub">嵌入式 / 硬件 / 结构设计 —— 无人机、3D 打印与低空经济里的工程笔记。<br>本站目前是示例内容阶段，真实文章与项目陆续补齐。</p>
+</section>
+
+<hr class="kj-rule">
+
+<section class="container">
+  <div class="kj-grid">
+    {{- range first 3 $posts }}
+    <a class="kj-card" href="{{ .RelPermalink }}" data-reveal>
+      {{- with .Params.cover }}
+      <img class="kj-thumb" src="{{ . | relURL }}" alt="">
+      {{- end }}
+      <p class="kj-meta">{{ .Date | time.Format "2006-01-02" }} · {{ .ReadingTime }} MIN READ</p>
+      <h3>{{ .Title }}</h3>
+      <p>{{ .Summary | plainify | truncate 90 }}</p>
+    </a>
+    {{- end }}
+  </div>
+</section>
+
+<div class="container">
+  <p class="kj-foot">
+    <span>KEJI · 技术博客</span>
+    <span>BUILT WITH HUGO · {{ now.Year }}</span>
+    <span>GITHUB / KEJI-SELF</span>
+  </p>
+</div>

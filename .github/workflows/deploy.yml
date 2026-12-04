@@ -30,7 +30,8 @@ jobs:
           extended: true
 
       - name: 构建站点
-        run: hugo --minify --baseURL "https://keji-self.github.io/BK/"
+        # baseURL 直接取自 hugo.toml，此处不再覆盖，避免配置与线上脱钩
+        run: hugo --minify
 
       - name: 上传产物
         uses: actions/upload-pages-artifact@v3

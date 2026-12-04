@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Keji">
+  <rect width="64" height="64" rx="12" fill="#05070f"/>
+  <path d="M32 9 L53 21 L53 43 L32 55 L11 43 L11 21 Z" fill="none" stroke="#5eead4" stroke-width="3"/>
+  <rect x="27" y="27" width="10" height="10" fill="#5eead4"/>
+</svg>
