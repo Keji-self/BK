@@ -176,12 +176,13 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow, .kj-foot,
 }
 
 /* ── 入场动效（克制） ───────────────────────────────── */
-[data-reveal] { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
-[data-reveal].is-visible { opacity: 1; transform: none; }
+[data-reveal] { animation: kj-rise 0.5s ease backwards; }
+[data-reveal]:nth-child(2) { animation-delay: 0.08s; }
+[data-reveal]:nth-child(3) { animation-delay: 0.16s; }
+@keyframes kj-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  [data-reveal] { animation: none; }
 }
 /* ── 首页容器：主题 .content 是 flex 行，首页只能有一个直接子元素 ── */
 .kj-home { display: block; width: 100%; min-width: 0; }
-.kj-hero { padding: 5rem 0 3.4rem; border-bottom: 1px solid var(--kj-line); }
