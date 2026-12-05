@@ -16,7 +16,8 @@
       {{- range first 3 $posts }}
       <a class="kj-card" href="{{ .RelPermalink }}">
         {{- with .Params.cover }}
-        <img class="kj-thumb" src="{{ . | strings.TrimPrefix "/" | relURL }}" alt="">
+        {{- /* 封面用 -680.webp 压缩副本；原图留给 og:image 分享卡，无副本时自动回退原图 */ -}}
+        <img class="kj-thumb" src="{{ replace (. | strings.TrimPrefix "/") ".jpg" "-680.webp" | relURL }}" alt="" loading="lazy" decoding="async">
         {{- end }}
         <p class="kj-meta">{{ .Date | time.Format "2006-01-02" }} · {{ .ReadingTime }} MIN READ</p>
         <h3>{{ .Title }}</h3>

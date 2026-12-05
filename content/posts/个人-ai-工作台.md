@@ -16,7 +16,7 @@ description: "把任务、进度和产出收进一个常驻面板：为什么让
 
 > 示例内容 · 待替换
 
-![](/images/article-workbench.jpg)
+![](/images/article-workbench-900.webp)
 
 ## 出发点
 

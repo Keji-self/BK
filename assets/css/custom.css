@@ -96,7 +96,7 @@ time, .post-meta, .navigation-title, .footer, .kj-meta, .kj-eyebrow,
 .kj-card h3 { font-size: 1.9rem; line-height: 1.45; margin: 0 0 1rem; color: var(--kj-head); font-weight: 600; }
 .kj-card p { font-size: 1.45rem; line-height: 1.75; color: var(--kj-dim); margin: 0; }
 .kj-meta { font-size: 1.2rem; letter-spacing: 0.08em; color: var(--kj-dim); margin: 0 0 1.4rem; }
-.kj-thumb { max-width: 100%; display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--kj-line); }
+.kj-thumb { max-width: 100%; display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--kj-text); border-bottom: 1px solid var(--kj-line); }
 .kj-card:hover, .kj-card:focus-visible { background: var(--kj-text); color: var(--kj-canvas); }
 .kj-card:hover h3, .kj-card:hover p, .kj-card:hover .kj-meta,
 .kj-card:focus-visible h3, .kj-card:focus-visible p, .kj-card:focus-visible .kj-meta { color: var(--kj-canvas); }
