@@ -32,9 +32,9 @@ buildFuture = true
 
 [params]
   author = "Keji"
-  description = "嵌入式 / 硬件 / 结构设计 · 无人机 · 3D 打印 · 低空经济"
-  keywords = "blog,embedded,hardware,uav,3dprinting,structure,low-altitude"
-  info = ["嵌入式 / 硬件 / 结构设计", "无人机 · 3D 打印 · 低空经济"]
+  description = "我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"
+  keywords = "我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"
+  info = ["我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"]
   avatarURL = "images/avatar.png"
   dateFormat = "2006-01-02"
   since = 2025
