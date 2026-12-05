@@ -48,7 +48,7 @@ buildFuture = true
   touchicon = "images/apple-touch-icon.png"
   manifest = "site.webmanifest"
   mask_icon = "images/safari-pinned-tab.svg"
-  mask_icon_color = "#5eead4"
+  mask_icon_color = "#000000"
 
   customCSS = ["css/custom.css"]
   customJS = ["js/site.js"]
