@@ -19,7 +19,8 @@ buildFuture = true
 
 [markup]
   [markup.highlight]
-    noClasses = false
+    noClasses = true
+    style = "bw"
     lineNos = false
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -37,7 +38,7 @@ buildFuture = true
   avatarURL = "images/avatar.png"
   dateFormat = "2006-01-02"
   since = 2025
-  colorScheme = "dark"
+  colorScheme = "light"
   hideColorSchemeToggle = true
   maxSeeAlsoItems = 5
 

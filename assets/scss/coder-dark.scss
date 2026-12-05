@@ -1,10 +1,11 @@
 // 站点级暗色入口：覆盖主题的 *-dark 变量（同样靠 !default 生效）。
-$bg-color-dark: #05070f;
-$fg-color-dark: #cbd5e1;
-$alt-bg-color-dark: #1b2130;
-$alt-fg-color-dark: #e2e8f0;
-$lighter-alt-bg-color-dark: #232b3d;
-$link-color-dark: #5eead4;
+// 保持黑白双色：黑底白字。
+$bg-color-dark: #000000;
+$fg-color-dark: #ffffff;
+$alt-bg-color-dark: #000000;
+$alt-fg-color-dark: #ffffff;
+$lighter-alt-bg-color-dark: #000000;
+$link-color-dark: #ffffff;
 
 @import "variables";
 @import "base_dark";

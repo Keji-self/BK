@@ -1,12 +1,13 @@
 // 站点级亮色入口：先赋值变量，再引入主题 partial。
 // 主题 assets/scss/_variables.scss 全部使用 !default，因此这里的赋值会生效；
 // 主题本体不改动，升级时只需同步本文件的 import 清单。
-$bg-color: #fbfbfd;
-$fg-color: #14161c;
-$alt-bg-color: #e6e8ee;
-$alt-fg-color: #0b0d12;
-$darker-alt-bg-color: #d6d9e0;
-$link-color: #0f766e;
+// 黑白双色：背景与文字只用 #ffffff / #000000，层级靠字阶、字重与留白。
+$bg-color: #ffffff;
+$fg-color: #000000;
+$alt-bg-color: #ffffff;
+$alt-fg-color: #000000;
+$darker-alt-bg-color: #ffffff;
+$link-color: #000000;
 $font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
 
 @import "css/normalize";
