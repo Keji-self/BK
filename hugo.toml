@@ -1,10 +1,10 @@
 # ═══════════════════════════════════════════════════════════════
-# KEJI 博客 · Hugo 站点配置
+# 陈拾叁 · Hugo 站点配置
 # 结构：content/（文章）｜static/（图片与模型）｜assets/（样式脚本）｜themes/hugo-coder
 # baseURL 与线上地址一致；Actions 不再覆盖它（避免「配置与线上脱钩」）
 # ═══════════════════════════════════════════════════════════════
 baseURL = "https://keji-self.github.io/BK/"
-title = "Keji 的技术博客"
+title = "陈拾叁的技术博客"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 theme = "hugo-coder"
@@ -31,7 +31,7 @@ buildFuture = true
   category = "categories"
 
 [params]
-  author = "Keji"
+  author = "陈拾叁"
   description = "我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"
   keywords = "我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"
   info = ["我希望我的自我永远滋滋作响，翻腾不休，就像炭火上的一滴糖。"]
@@ -69,7 +69,7 @@ buildFuture = true
   [languages.zh-cn]
     languageName = "中文"
     weight = 1
-    title = "Keji 的技术博客"
+    title = "陈拾叁的技术博客"
 
     [[languages.zh-cn.menu.main]]
       name = "博客"
