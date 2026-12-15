@@ -76,10 +76,14 @@ buildFuture = true
       weight = 1
       url = "posts/"
     [[languages.zh-cn.menu.main]]
-      name = "项目"
+      name = "日报"
       weight = 2
+      url = "daily/"
+    [[languages.zh-cn.menu.main]]
+      name = "项目"
+      weight = 3
       url = "projects/"
     [[languages.zh-cn.menu.main]]
       name = "关于"
-      weight = 3
+      weight = 4
       url = "about/"
