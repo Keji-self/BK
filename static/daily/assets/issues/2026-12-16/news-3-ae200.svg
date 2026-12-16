@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="沃飞长空 AE200 航展信息与取证时间示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#141414"/></marker></defs>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 读口径</text>
+<text class="t" x="60" y="96">沃飞长空 AE200：展品是事实，取证时间是规划</text>
+
+<!-- 左：已发生 -->
+<text class="k" x="60" y="164">已发生 · 航展事实</text>
+<rect class="box" x="60" y="182" width="520" height="330" rx="12"/>
+<text class="h" x="88" y="224">第十六届中国航展（2026-12-07 至 12-13）</text>
+<text class="b" x="88" y="256">· AE200 等展品亮相</text>
+<text class="b" x="88" y="298">· 应急医疗构型</text>
+<text class="b" x="88" y="340">· 甲醇发电移动补能车（800V，宣称 20 分钟补能）</text>
+<text class="b" x="88" y="382">· 飞行模拟舱</text>
+<text class="b" x="88" y="424">· 自研“峨眉山”电推进与“大渡河”电池</text>
+<text class="s" x="88" y="476">来源：四川省国资委网站转载川观新闻报道</text>
+
+<!-- 右：企业口径 -->
+<text class="k" x="640" y="164">企业口径 · 不是监管承诺</text>
+<rect class="dark" x="640" y="182" width="500" height="330" rx="12"/>
+<text x="672" y="228" style="font:600 14px 'Consolas',monospace;fill:#bdb9ae">预计取证</text>
+<text x="672" y="286" style="font:700 44px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">2027 年</text>
+<text x="672" y="322" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#d8d5cc">完成型号合格证（TC）——公司表示</text>
+<line x1="672" y1="360" x2="1100" y2="360" stroke="#55524b" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="672" y="398" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#d8d5cc">已发生的事实：参加航展、展出展品</text>
+<text x="672" y="430" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#d8d5cc">尚未发生：型号合格审定完成</text>
+<text x="672" y="462" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">审定进度以民航局公告为准</text>
+<text x="672" y="494" style="font:500 14px 'Consolas',monospace;fill:#bdb9ae">企业规划 ≠ 监管确认</text>
+
+<!-- 底部结论条 -->
+<rect class="box" x="60" y="546" width="1080" height="64" rx="10"/>
+<text class="b" x="88" y="584">看这类新闻先问两句：哪些是今天已经发生的？哪些只是公司对未来的预计？</text>
+<text class="s" x="60" y="646">自绘示意图 · 来源：四川省国资委网站转载川观新闻报道</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="亿航 EH216-S 结构示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 20px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日机型结构</text>
+<text class="t" x="60" y="96">亿航 EH216-S：8 臂 16 桨共轴双旋翼</text>
+<text class="s" x="60" y="128">纯电驱动 · 双座无人驾驶载人航空器</text>
+
+<!-- 俯视结构示意 -->
+<g>
+  <line x1="545" y1="396" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="175" y1="396" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="360" y1="211" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="360" y1="396" x2="360" y2="581" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="229" y1="265" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="491" y1="527" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="491" y1="265" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <line x1="229" y1="527" x2="360" y2="396" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#141414" stroke-width="2.5">
+    <circle cx="570" cy="396" r="32"/><circle cx="570" cy="396" r="15"/>
+    <circle cx="150" cy="396" r="32"/><circle cx="150" cy="396" r="15"/>
+    <circle cx="360" cy="186" r="32"/><circle cx="360" cy="186" r="15"/>
+    <circle cx="360" cy="606" r="32"/><circle cx="360" cy="606" r="15"/>
+    <circle cx="525" cy="231" r="32"/><circle cx="525" cy="231" r="15"/>
+    <circle cx="195" cy="231" r="32"/><circle cx="195" cy="231" r="15"/>
+    <circle cx="525" cy="561" r="32"/><circle cx="525" cy="561" r="15"/>
+    <circle cx="195" cy="561" r="32"/><circle cx="195" cy="561" r="15"/>
+  </g>
+  <!-- 中心乘员舱 -->
+  <ellipse cx="360" cy="396" rx="66" ry="50" fill="#fff" stroke="#141414" stroke-width="3"/>
+  <path d="M311 383 Q360 346 409 383 Q360 372 311 383 Z" fill="#141414"/>
+  <path d="M311 416 Q360 448 409 416" fill="none" stroke="#141414" stroke-width="2"/>
+  <text class="h" x="360" y="336" text-anchor="middle">2 座乘员舱</text>
+  <text class="s" x="360" y="472" text-anchor="middle">中心客舱 · 无人驾驶</text>
+  <!-- 标注 -->
+  <line x1="549" y1="222" x2="682" y2="205" class="line"/>
+  <text class="h" x="690" y="202">共轴双桨旋翼</text>
+  <text class="s" x="690" y="224">8 臂 × 上下 2 桨 = 16 桨</text>
+  <line x1="195" y1="576" x2="120" y2="598" class="line"/>
+  <text class="s" x="60" y="616">机臂与旋翼组（俯视示意）</text>
+</g>
+
+<!-- 参数面板 -->
+<rect class="box" x="820" y="156" width="330" height="430" rx="14"/>
+<text class="k" x="850" y="196">关键参数</text>
+<g class="b">
+  <text x="850" y="244" class="s">机身高度</text><text x="1122" y="246" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">1.93 m</text>
+  <line x1="850" y1="266" x2="1122" y2="266" class="line"/>
+  <text x="850" y="300" class="s">机身宽度</text><text x="1122" y="302" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">5.73 m</text>
+  <line x1="850" y1="322" x2="1122" y2="322" class="line"/>
+  <text x="850" y="356" class="s">最大起飞重量</text><text x="1122" y="358" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">620 kg</text>
+  <line x1="850" y1="378" x2="1122" y2="378" class="line"/>
+  <text x="850" y="412" class="s">最大设计速度</text><text x="1122" y="414" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">130 km/h</text>
+  <line x1="850" y1="434" x2="1122" y2="434" class="line"/>
+  <text x="850" y="468" class="s">设计航程</text><text x="1122" y="470" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">30 km</text>
+  <line x1="850" y1="490" x2="1122" y2="490" class="line"/>
+  <text x="850" y="524" class="s">额定载客</text><text x="1122" y="526" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">2 人</text>
+</g>
+<text class="s" x="60" y="648">自绘结构示意图 · 依据亿航官网与公开报道参数（非厂商图纸，不按精确比例）</text>
+</svg>

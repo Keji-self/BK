@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Joby 迪拜两座起降场之间试飞示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 海外</text>
+<text class="t" x="60" y="96">Joby 迪拜试飞：两个起降场之间，约 10 分钟</text>
+<text class="s" x="60" y="128">2026-12-14 宣布 · 有人驾驶 · 没有乘客</text>
+
+<!-- 起降场 -->
+<rect class="box" x="70" y="180" width="250" height="150" rx="14"/>
+<text class="k" x="100" y="218">起降场 A</text>
+<text class="h" x="100" y="258">迪拜国际机场</text>
+<text class="b" x="100" y="290">VDX</text>
+
+<rect class="box" x="880" y="180" width="250" height="150" rx="14"/>
+<text class="k" x="910" y="218">起降场 B</text>
+<text class="h" x="910" y="258">迪拜 Marina</text>
+<text class="b" x="910" y="290">VMR</text>
+
+<!-- 航线 -->
+<line x1="320" y1="255" x2="880" y2="255" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 8"/>
+<circle cx="320" cy="255" r="7" fill="#141414"/>
+<circle cx="880" cy="255" r="7" fill="#141414"/>
+<rect x="470" y="212" width="260" height="40" rx="8" fill="#f7f6f2"/>
+<text class="h" x="600" y="238" text-anchor="middle">约 10 分钟试飞</text>
+<text class="s" x="600" y="362" text-anchor="middle">两个新建垂直起降场之间的首次试飞</text>
+
+<!-- 四问 -->
+<rect class="dark" x="60" y="392" width="1080" height="214" rx="12"/>
+<text class="k" x="90" y="430" style="fill:#bdb9ae">看 eVTOL 消息固定问四件事</text>
+<text x="90" y="472" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">谁在飞：Joby 的飞行器，有人驾驶（仅飞行员）</text>
+<text x="90" y="508" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">有没有乘客：没有 —— 试飞不等于商业载客</text>
+<text x="90" y="544" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">谁批准：商业运营仍待 GCAA 与 FAA 相关批准</text>
+<text x="90" y="582" style="font:600 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">什么时候收费：RTA 目标 2027 年第二季度（目标，不是承诺）</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：Joby Aviation、The Airside</text>
+</svg>

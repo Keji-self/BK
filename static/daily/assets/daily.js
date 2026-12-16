@@ -1,3 +1,55 @@
+// 低空经济日报：图片点击放大灯箱。纯静态；无 JS 时点击直接打开原图。
+(function () {
+  var links = document.querySelectorAll('a.fig-zoom');
+  if (!links.length) return;
+  var box = document.createElement('div');
+  box.className = 'lightbox';
+  box.hidden = true;
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-label', '图片预览');
+  box.innerHTML = '<button type="button" class="lightbox-close" aria-label="关闭预览">×</button>'
+    + '<div class="lightbox-inner"><img alt=""><p class="lightbox-cap"></p>'
+    + '<p class="lightbox-actions"><a class="lightbox-download" download>下载图片</a></p></div>';
+  document.body.appendChild(box);
+  var imgEl = box.querySelector('img');
+  var capEl = box.querySelector('.lightbox-cap');
+  var dlEl = box.querySelector('.lightbox-download');
+  var closeBtn = box.querySelector('.lightbox-close');
+  var lastFocus = null;
+
+  function open(href, caption) {
+    lastFocus = document.activeElement;
+    imgEl.src = href;
+    imgEl.alt = caption || '';
+    capEl.textContent = caption || '';
+    dlEl.href = href;
+    dlEl.setAttribute('download', href.split('?')[0].split('/').pop());
+    box.hidden = false;
+    document.body.classList.add('lightbox-open');
+    closeBtn.focus();
+  }
+  function close() {
+    box.hidden = true;
+    imgEl.removeAttribute('src');
+    document.body.classList.remove('lightbox-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      open(this.getAttribute('href'), this.getAttribute('data-caption') || '');
+    });
+  }
+  closeBtn.addEventListener('click', close);
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); close(); }
+  });
+})();
+
 // 低空经济日报：反馈框（预填 GitHub Issue + 复制兜底）。纯静态，无后端、无 token。
 (function () {
   var form = document.getElementById('feedback-form');

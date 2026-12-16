@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="珠海万山低空经济扶持措施示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 地方扶持</text>
+<text class="t" x="60" y="96">珠海万山低空扶持措施：补给谁、按什么补、补到何时</text>
+<text class="s" x="60" y="128">珠万管〔2026〕18 号 · 2026-12-14 公布修订版</text>
+
+<!-- 五类场景 -->
+<text class="k" x="60" y="178">五类场景</text>
+<g class="b">
+  <rect class="box" x="60" y="194" width="204" height="54" rx="10"/><text x="162" y="228" text-anchor="middle">陆岛货运</text>
+  <rect class="box" x="278" y="194" width="204" height="54" rx="10"/><text x="380" y="228" text-anchor="middle">海岛文旅</text>
+  <rect class="box" x="60" y="262" width="204" height="54" rx="10"/><text x="162" y="296" text-anchor="middle">锚地经济</text>
+  <rect class="box" x="278" y="262" width="204" height="54" rx="10"/><text x="380" y="296" text-anchor="middle">海岛通勤</text>
+  <rect class="box" x="60" y="330" width="204" height="54" rx="10"/><text x="162" y="364" text-anchor="middle">公共服务</text>
+</g>
+
+<!-- 三种补贴 -->
+<text class="k" x="520" y="178">三类补贴工具</text>
+<g>
+  <rect class="box" x="520" y="194" width="620" height="66" rx="10"/>
+  <text class="h" x="548" y="224">一次性奖励</text>
+  <text class="b" x="548" y="246">开设低空物流航线、通勤载人航线</text>
+
+  <rect class="box" x="520" y="274" width="620" height="66" rx="10"/>
+  <text class="h" x="548" y="304">架次补贴</text>
+  <text class="b" x="548" y="326">按实际执行架次给予补贴</text>
+
+  <rect class="box" x="520" y="354" width="620" height="66" rx="10"/>
+  <text class="h" x="548" y="384">起降场等基建补贴</text>
+  <text class="b" x="548" y="406">按实际固定资产投资补贴（不含场地购置租用、航空器及软件采购）</text>
+</g>
+
+<!-- 门槛与期限 -->
+<rect class="dark" x="60" y="438" width="1080" height="160" rx="12"/>
+<text class="k" x="90" y="476" style="fill:#bdb9ae">门槛与上限（划重点）</text>
+<text x="90" y="512" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">· 陆岛货运航线：距离不低于 20 公里，且年度执行不少于 500 架次</text>
+<text x="90" y="542" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">· 单个企业年度奖励补贴总额原则上不超过 200 万元</text>
+<text x="90" y="574" style="font:600 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">· 有效期至 2026-12-31；到期是否延续需另行确认</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：珠海万山海洋开发试验区管理委员会</text>
+</svg>

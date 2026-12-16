@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="真高 120 米与都昌无人机黑飞案例示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 合规</text>
+<text class="t" x="60" y="96">都昌首例无人机“黑飞”：真高 120 米怎么算</text>
+<text class="s" x="60" y="128">真高 = 飞行器到其正下方地面或水面的垂直距离，不是海拔高度</text>
+
+<!-- 真高示意 -->
+<line x1="60" y1="560" x2="580" y2="560" stroke="#141414" stroke-width="2"/>
+<text class="s" x="70" y="588">地面 / 水面</text>
+<!-- 120m 管制空域虚线 -->
+<line x1="60" y1="330" x2="580" y2="330" stroke="#141414" stroke-width="1.5" stroke-dasharray="8 7"/>
+<text class="h" x="70" y="312">真高 120 m</text>
+<text class="s" x="70" y="360">以上划设为管制空域（需提前申请并获批准）</text>
+<!-- 垂直距离箭头 -->
+<line x1="300" y1="246" x2="300" y2="554" stroke="#141414" stroke-width="2.5"/>
+<path d="M300 236 l-8 14 h16 z" fill="#141414"/>
+<path d="M300 564 l-8 -14 h16 z" fill="#141414"/>
+<rect x="316" y="424" width="182" height="34" rx="6" fill="#f7f6f2"/>
+<text class="b" x="324" y="447">真高（垂直距离）</text>
+<!-- 无人机 -->
+<g stroke="#141414" stroke-width="3" fill="#fff">
+  <line x1="300" y1="220" x2="300" y2="246"/>
+  <circle cx="300" cy="220" r="10"/>
+  <line x1="254" y1="204" x2="346" y2="204" stroke-linecap="round" stroke-width="5"/>
+</g>
+<text class="s" x="366" y="208">无人机</text>
+
+<!-- 案例卡 -->
+<rect class="box" x="620" y="164" width="520" height="148" rx="14"/>
+<text class="k" x="646" y="200">都昌案例（都昌公安）</text>
+<text class="b" x="646" y="234">12-10 巡查发现线索、落地核查；12-14 公布</text>
+<text class="b" x="646" y="264">未报备、未取得飞行审批；超过真高 120 m</text>
+<text class="b" x="646" y="292">已依法行政处罚（当地首例）</text>
+
+<!-- 合规自查 -->
+<rect class="dark" x="620" y="330" width="520" height="290" rx="12"/>
+<text class="k" x="646" y="368" style="fill:#bdb9ae">起飞前合规自查（一登、二查、三申请）</text>
+<text x="646" y="410" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">① 一登：在民用无人驾驶航空器综合管理平台</text>
+<text x="646" y="434" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">   完成实名登记</text>
+<text x="646" y="472" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">② 二查：查计划区域是否属于管制空域、</text>
+<text x="646" y="496" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">   当天有没有临时管控</text>
+<text x="646" y="534" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">③ 三申请：管制空域飞行或经营性活动，</text>
+<text x="646" y="558" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">   按规定申请审批、执照与保险</text>
+<text x="646" y="594" style="font:400 13px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">注：都昌县首例查处，不能外推为“全国今天都在严打”；</text>
+<text x="646" y="612" style="font:400 13px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">但法规要求本身是全国性的</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：都昌县人民政府网站</text>
+</svg>

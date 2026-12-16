@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="蓝色向量 SKYLA V30 订单周期与每座每公里成本示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 产业</text>
+<text class="t" x="60" y="96">蓝色向量：订单 200+ 架背后，是一张 10 年后的成本表</text>
+<text class="s" x="60" y="128">每日经济新闻 2026-12-10 · 创始人吴穹在珠海航展期间接受采访</text>
+
+<!-- 四个节点 -->
+<rect class="box" x="60" y="164" width="255" height="196" rx="12"/>
+<text class="k" x="82" y="200">订单</text>
+<text class="h" x="82" y="240">SKYLA V30</text>
+<text x="82" y="282" style="font:700 30px 'Consolas',monospace;fill:#141414">200+ 架</text>
+<text class="s" x="82" y="314">累计预售订单</text>
+<text class="s" x="82" y="338">预售 ≠ 付款确认</text>
+
+<rect class="box" x="335" y="164" width="255" height="196" rx="12"/>
+<text class="k" x="357" y="200">研发周期</text>
+<text x="357" y="268" style="font:700 32px 'Consolas',monospace;fill:#141414">约 60 个月</text>
+<text class="s" x="357" y="310">计划 12 月验证机公开首飞</text>
+<text class="s" x="357" y="334">目前仍在取证前阶段</text>
+
+<rect class="box" x="610" y="164" width="255" height="196" rx="12"/>
+<text class="k" x="632" y="200">取证时间表</text>
+<text class="h" x="632" y="236">预计 2029 下半年</text>
+<text class="b" x="632" y="274">取得型号合格证（TC）</text>
+<text class="s" x="632" y="310">取证前有望先开展示范运营</text>
+<text class="s" x="632" y="334">属企业负责人公开判断</text>
+
+<rect class="box" x="885" y="164" width="255" height="196" rx="12"/>
+<text class="k" x="907" y="200">当前现实</text>
+<text class="h" x="907" y="240">载人商业航班</text>
+<text x="907" y="282" style="font:700 26px 'Consolas',monospace;fill:#141414">飞行小时 = 0</text>
+<text class="s" x="907" y="314">报道提及：当前商业化载人</text>
+<text class="s" x="907" y="338">eVTOL 航班飞行小时数仍为零</text>
+
+<!-- 成本目标 -->
+<rect class="dark" x="60" y="392" width="1080" height="150" rx="12"/>
+<text class="k" x="90" y="430" style="fill:#bdb9ae">每座每公里成本：长期目标，不是今天的票价</text>
+<text x="90" y="470" style="font:700 20px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">规模化后 10 元以内，理想目标 5 元 —— 达到 5 元还需十年以上</text>
+<text x="90" y="508" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">每座每公里成本 = 运营成本（能源、维护、人员、场地、保险等）÷ 座位数 ÷ 飞行公里数</text>
+<text x="90" y="530" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">成本 ≠ 票价：票价还要加上利润、空置率和返程空飞</text>
+
+<text class="s" x="60" y="596">自绘示意图 · 来源：每日经济新闻（2026-12-10）</text>
+</svg>

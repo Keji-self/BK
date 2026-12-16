@@ -111,9 +111,24 @@ table.specs td.num { white-space: nowrap; font-size: 14px; font-weight: 600; }
 .src-inline { font-size: 12.5px; color: var(--ink-soft); }
 
 /* 图与数据卡 */
-.fig { margin: 16px 0; }
-.fig img { width: 100%; border: 1px solid var(--line); }
+.figs { margin: 16px 0; display: grid; gap: 16px; }
+.fig { margin: 0; }
+.fig-zoom { display: block; cursor: zoom-in; }
+.fig-zoom img { width: 100%; border: 1px solid var(--line); transition: border-color .15s; }
+.fig-zoom:hover img, .fig-zoom:focus-visible img { border-color: var(--ink); }
 .fig figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; line-height: 1.6; }
+.fig-download { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.86); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.lightbox[hidden] { display: none; }
+.lightbox-inner { max-width: min(1100px, 100%); max-height: 100%; display: flex; flex-direction: column; gap: 10px; }
+.lightbox-inner img { max-width: 100%; max-height: 78vh; width: auto; height: auto; margin: 0 auto; background: #fff; border: 1px solid #333; }
+.lightbox-cap { color: #eee; font-size: 13px; margin: 0; text-align: center; line-height: 1.5; }
+.lightbox-actions { margin: 0; text-align: center; }
+.lightbox-download { display: inline-block; color: #111; background: #fff; padding: 6px 14px; font-size: 13px; text-decoration: none; border-radius: 2px; }
+.lightbox-download:hover { background: #e6e6e6; }
+.lightbox-close { position: absolute; top: 14px; right: 18px; width: 40px; height: 40px; font-size: 28px; line-height: 1; color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.4); cursor: pointer; border-radius: 50%; }
+.lightbox-close:hover { background: rgba(255,255,255,.15); }
+body.lightbox-open { overflow: hidden; }
 .datacard {
   margin: 18px 0;
   border: 1px solid var(--line-strong);

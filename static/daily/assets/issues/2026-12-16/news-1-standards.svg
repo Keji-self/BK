@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="民航局五项低空行业标准征求意见示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}
+</style>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#141414"/></marker></defs>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 征求意见</text>
+<text class="t" x="60" y="96">民航局五项低空行业标准：在征求什么意见？</text>
+
+<!-- 五项标准列表 -->
+<g>
+  <rect class="box" x="60" y="138" width="660" height="76" rx="10"/>
+  <text class="h" x="88" y="170">01</text>
+  <text class="b" x="130" y="170">低空飞行高度描述与转换</text>
+  <text class="s" x="130" y="196">统一“高度怎么说、怎么换算”的表达口径</text>
+
+  <rect class="box" x="60" y="228" width="660" height="76" rx="10"/>
+  <text class="h" x="88" y="260">02</text>
+  <text class="b" x="130" y="260">航行服务系统数据接口 · 第 1 部分 通用要求</text>
+  <text class="s" x="130" y="286">让不同厂家的系统能按同一格式对接</text>
+
+  <rect class="box" x="60" y="318" width="660" height="76" rx="10"/>
+  <text class="h" x="88" y="350">03</text>
+  <text class="b" x="130" y="350">航行服务系统数据接口 · 第 3 部分 交通态势信息</text>
+  <text class="s" x="130" y="376">规定空中交通态势数据怎么交换</text>
+
+  <rect class="box" x="60" y="408" width="660" height="76" rx="10"/>
+  <text class="h" x="88" y="440">04</text>
+  <text class="b" x="130" y="440">无人驾驶航空器运行术语</text>
+  <text class="s" x="130" y="466">先统一“同一个词是什么意思”</text>
+
+  <rect class="box" x="60" y="498" width="660" height="76" rx="10"/>
+  <text class="h" x="88" y="530">05</text>
+  <text class="b" x="130" y="530">城市物流场景轻小型无人机进离场程序指南</text>
+  <text class="s" x="130" y="556">物流无人机在城市场景怎么进、怎么离</text>
+</g>
+
+<!-- 状态与时间线 -->
+<rect class="dark" x="760" y="138" width="380" height="208" rx="12"/>
+<text class="k" x="790" y="176" style="fill:#bdb9ae">当前状态</text>
+<text x="790" y="216" style="font:700 24px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">征求意见稿</text>
+<text x="790" y="252" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#d8d5cc">公开征求意见，尚无法律约束力；</text>
+<text x="790" y="278" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#d8d5cc">任何人都可按公告方式提交反馈。</text>
+<text x="790" y="316" style="font:500 14px 'Consolas',monospace;fill:#bdb9ae">不是已生效法规</text>
+
+<line x1="790" y1="430" x2="790" y2="580" stroke="#141414" stroke-width="2"/>
+<circle cx="790" cy="430" r="8" fill="#141414"/>
+<text class="h" x="820" y="436">2026-12-11</text>
+<text class="s" x="820" y="460">民航局航空器适航审定司发布函件</text>
+<circle cx="790" cy="540" r="8" fill="#fff" stroke="#141414" stroke-width="3"/>
+<text class="h" x="820" y="546">2027-01-11</text>
+<text class="s" x="820" y="570">意见反馈截止</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：中国民用航空局航空器适航审定司公告</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="低空保险实施意见时间表示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 每日一课 · 政策</text>
+<text class="t" x="60" y="96">《推动低空保险高质量发展的实施意见》时间表</text>
+<text class="s" x="60" y="128">发改低空〔2026〕123 号 · 国家发展改革委、金融监管总局、中国民航局联合印发</text>
+
+<!-- 四节点 -->
+<rect class="box" x="60" y="170" width="255" height="218" rx="12"/>
+<text class="k" x="82" y="206">2026-01-28</text>
+<text class="h" x="82" y="242">印发</text>
+<text class="b" x="82" y="280">三部门联合印发</text>
+<text class="b" x="82" y="306">《关于推动低空保险</text>
+<text class="b" x="82" y="332">高质量发展的实施意见》</text>
+<text class="s" x="82" y="364">成文日期</text>
+
+<line x1="315" y1="280" x2="331" y2="280" stroke="#141414" stroke-width="2"/>
+<path d="M335 280 l-9 -6 v12 z" fill="#141414"/>
+
+<rect class="box" x="335" y="170" width="255" height="218" rx="12"/>
+<text class="k" x="357" y="206">2026-02-12</text>
+<text class="h" x="357" y="242">对外公布</text>
+<text class="b" x="357" y="280">国家发展改革委网站</text>
+<text class="b" x="357" y="306">公布文件全文</text>
+<text class="s" x="357" y="364">印发日期与公布日期不是同一天</text>
+
+<line x1="590" y1="280" x2="606" y2="280" stroke="#141414" stroke-width="2"/>
+<path d="M610 280 l-9 -6 v12 z" fill="#141414"/>
+
+<rect class="box" x="610" y="170" width="255" height="218" rx="12"/>
+<text class="k" x="632" y="206">到 2027 年</text>
+<text class="h" x="632" y="242">强制投保制度</text>
+<text class="b" x="632" y="280">无人驾驶航空器责任保险</text>
+<text class="b" x="632" y="306">强制投保制度初步建立</text>
+<text class="s" x="632" y="364">目标年份：2027，不是今天已全面强制</text>
+
+<line x1="865" y1="280" x2="881" y2="280" stroke="#141414" stroke-width="2"/>
+<path d="M885 280 l-9 -6 v12 z" fill="#141414"/>
+
+<rect class="box" x="885" y="170" width="255" height="218" rx="12"/>
+<text class="k" x="907" y="206">到 2030 年</text>
+<text class="h" x="907" y="242">政策框架</text>
+<text class="b" x="907" y="280">低空保险政策框架</text>
+<text class="b" x="907" y="306">基本形成</text>
+<text class="s" x="907" y="364">目标年份：2030</text>
+
+<!-- 提醒 -->
+<rect class="dark" x="60" y="416" width="1080" height="190" rx="12"/>
+<text class="k" x="90" y="454" style="fill:#bdb9ae">读政策先分清：发布 ≠ 今天已生效</text>
+<text x="90" y="492" style="font:600 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">已发生：文件于 2026-01-28 印发、2026-02-12 公布，提出把保险纳入安全监管规则</text>
+<text x="90" y="528" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">待后续：具体适用范围、费率、执行细则与地方落地节奏，还要看配套规定和地方文件</text>
+<text x="90" y="560" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">注意：标题里的“强制”对应的是“到 2027 年初步建立”，不是发布当天就全面强制</text>
+<text x="90" y="590" style="font:400 14px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">看落款日期、发布日期和施行日期，三者经常不是同一天</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：国家发展和改革委员会（2026-02-12）</text>
+</svg>

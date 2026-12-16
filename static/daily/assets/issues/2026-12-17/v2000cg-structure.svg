@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="峰飞 V2000CG 复合翼货运构型示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日机型结构</text>
+<text class="t" x="60" y="96">峰飞 V2000CG 凯瑞鸥：复合翼货运构型</text>
+<text class="s" x="60" y="128">无人驾驶 · 纯电 · 可垂直起降，也可固定翼巡航</text>
+
+<!-- 侧视结构示意 -->
+<line x1="60" y1="500" x2="760" y2="500" class="line"/>
+<!-- 机身 -->
+<path d="M140 348 Q140 320 190 320 L600 320 Q650 320 675 348 Q650 376 600 376 L190 376 Q140 376 140 348 Z" fill="#fff" stroke="#141414" stroke-width="3"/>
+<!-- 机翼 -->
+<rect x="200" y="266" width="440" height="16" rx="8" fill="#fff" stroke="#141414" stroke-width="3"/>
+<line x1="290" y1="282" x2="310" y2="320" stroke="#141414" stroke-width="3"/>
+<line x1="540" y1="282" x2="520" y2="320" stroke="#141414" stroke-width="3"/>
+<!-- 垂直起降旋翼（示意，不标数量） -->
+<line x1="290" y1="266" x2="290" y2="232" stroke="#141414" stroke-width="3"/>
+<line x1="238" y1="232" x2="342" y2="232" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="290" cy="232" r="10" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<line x1="540" y1="266" x2="540" y2="232" stroke="#141414" stroke-width="3"/>
+<line x1="488" y1="232" x2="592" y2="232" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="540" cy="232" r="10" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 巡航推进螺旋桨 -->
+<line x1="678" y1="300" x2="678" y2="340" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="678" cy="320" r="8" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 货舱 -->
+<rect x="230" y="334" width="240" height="34" rx="5" fill="#f7f6f2" stroke="#141414" stroke-width="2" stroke-dasharray="6 5"/>
+<text class="b" x="350" y="358" text-anchor="middle">货舱（最大载重 400 kg）</text>
+<!-- 起落架 -->
+<line x1="230" y1="376" x2="230" y2="492" stroke="#141414" stroke-width="3"/>
+<circle cx="230" cy="496" r="14" fill="#fff" stroke="#141414" stroke-width="3"/>
+<line x1="530" y1="376" x2="530" y2="492" stroke="#141414" stroke-width="3"/>
+<circle cx="530" cy="496" r="15" fill="#fff" stroke="#141414" stroke-width="3"/>
+
+<!-- 标注 -->
+<line x1="342" y1="224" x2="410" y2="198" class="line"/>
+<text class="h" x="418" y="194">垂直起降旋翼</text>
+<text class="s" x="418" y="214">升降用（示意，不标旋翼数量）</text>
+<line x1="678" y1="340" x2="730" y2="424" class="line"/>
+<text class="h" x="800" y="440" text-anchor="end">巡航推进螺旋桨</text>
+<text class="s" x="800" y="460" text-anchor="end">平飞靠机翼升力</text>
+<line x1="200" y1="266" x2="150" y2="230" class="line"/>
+<text class="s" x="60" y="218">固定翼（翼展 15 m）</text>
+
+<!-- 参数面板 -->
+<rect class="box" x="820" y="150" width="330" height="370" rx="14"/>
+<text class="k" x="850" y="188">关键参数</text>
+<text class="s" x="850" y="228">最大起飞重量</text><text x="1122" y="230" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">2000 kg</text>
+<line x1="850" y1="248" x2="1122" y2="248" class="line"/>
+<text class="s" x="850" y="276">最大载重</text><text x="1122" y="278" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">400 kg</text>
+<line x1="850" y1="296" x2="1122" y2="296" class="line"/>
+<text class="s" x="850" y="324">翼展</text><text x="1122" y="326" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">15 m</text>
+<line x1="850" y1="344" x2="1122" y2="344" class="line"/>
+<text class="s" x="850" y="372">适用航程</text><text x="1122" y="374" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">200 km</text>
+<line x1="850" y1="392" x2="1122" y2="392" class="line"/>
+<text class="s" x="850" y="420">巡航速度</text><text x="1122" y="422" text-anchor="end" style="font:700 19px 'Consolas',monospace;fill:#141414">200 km/h</text>
+<line x1="850" y1="440" x2="1122" y2="440" class="line"/>
+<text class="s" x="850" y="470">状态：TC 2024-03-22（民航华东局）</text>
+<text class="s" x="850" y="496">VTC 2026-06-03（印度尼西亚）</text>
+
+<text class="s" x="60" y="646">自绘结构示意图 · 依据央视网、民航局华东局、中国航空新闻网公开报道（非厂商图纸，不按精确比例）</text>
+</svg>

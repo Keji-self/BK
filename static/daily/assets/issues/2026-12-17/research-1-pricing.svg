@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="机场接驳城市空中交通经济性模拟示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 技术与研究 · 运营经济性</text>
+<text class="t" x="60" y="96">机场接驳：像网约车，还是像公交？</text>
+<text class="s" x="60" y="128">arXiv 预印本（2026-05-30）· 美国洛杉矶国际机场（LAX）接驳案例 · 模型模拟</text>
+
+<!-- 8 条辐射航线示意 -->
+<text class="k" x="60" y="176">假设的起降点网络</text>
+<rect class="box" x="60" y="192" width="380" height="330" rx="14"/>
+<circle cx="250" cy="356" r="42" fill="#fff" stroke="#141414" stroke-width="3"/>
+<text class="h" x="250" y="352" text-anchor="middle">LAX</text>
+<text class="s" x="250" y="374" text-anchor="middle">机场</text>
+<g stroke="#141414" stroke-width="2">
+  <line x1="250" y1="314" x2="250" y2="244"/>
+  <line x1="250" y1="398" x2="250" y2="468"/>
+  <line x1="208" y1="356" x2="138" y2="356"/>
+  <line x1="292" y1="356" x2="362" y2="356"/>
+  <line x1="220" y1="326" x2="170" y2="276"/>
+  <line x1="280" y1="326" x2="330" y2="276"/>
+  <line x1="220" y1="386" x2="170" y2="436"/>
+  <line x1="280" y1="386" x2="330" y2="436"/>
+</g>
+<g fill="#fff" stroke="#141414" stroke-width="2.5">
+  <circle cx="250" cy="240" r="9"/><circle cx="250" cy="472" r="9"/>
+  <circle cx="134" cy="356" r="9"/><circle cx="366" cy="356" r="9"/>
+  <circle cx="166" cy="272" r="9"/><circle cx="334" cy="272" r="9"/>
+  <circle cx="166" cy="440" r="9"/><circle cx="334" cy="440" r="9"/>
+</g>
+<text class="s" x="86" y="504">8 条辐射状航线（模型假设，非真实网络）</text>
+
+<!-- 两阶段模型 -->
+<text class="k" x="480" y="176">两阶段优化模型</text>
+<rect class="box" x="480" y="192" width="660" height="118" rx="12"/>
+<text class="h" x="506" y="230">① 票价 — 需求优化</text>
+<text class="b" x="506" y="262">乘客在“节省的时间”与“票价”之间权衡</text>
+<text class="s" x="506" y="290">算出不同定价下的出行需求（动态供需匹配 vs 固定班次）</text>
+
+<line x1="810" y1="310" x2="810" y2="334" stroke="#141414" stroke-width="2"/>
+<path d="M810 340 l-8 -12 h16 z" fill="#141414"/>
+
+<rect class="box" x="480" y="344" width="660" height="118" rx="12"/>
+<text class="h" x="506" y="382">② 排班 — 充电优化</text>
+<text class="b" x="506" y="414">用排序问题安排电动飞行器排班与充电</text>
+<text class="s" x="506" y="442">电池充电时间写成非线性曲线</text>
+
+<!-- 结果 -->
+<rect class="dark" x="60" y="480" width="1080" height="124" rx="12"/>
+<text class="k" x="90" y="516" style="fill:#bdb9ae">模拟结果（不是现实财报）</text>
+<text x="90" y="552" style="font:600 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">动态供需 + 浮动票价：比固定票价方案运营利润提高一倍以上；长航段单位成本更低</text>
+<text x="90" y="584" style="font:400 14px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">预印本，未经同行评议；只研究 LAX 一个案例，假设参数未经真实运营数据校准；模型已开源 Python 实现</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：arXiv（预印本，未经同行评议）</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="政策热度不等于订单时间线示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 每日一课 · 政策</text>
+<text class="t" x="60" y="96">政策热度 ≠ 订单：两年时间线</text>
+<text class="s" x="60" y="128">从 2024 年政府工作报告首提“低空经济”，到 2026 年底</text>
+
+<!-- 时间线三节点 -->
+<rect class="box" x="60" y="176" width="330" height="224" rx="14"/>
+<text class="k" x="86" y="214">2024-03</text>
+<text class="h" x="86" y="252">首次写入政府工作报告</text>
+<text class="b" x="86" y="288">“积极打造生物制造、</text>
+<text class="b" x="86" y="316">商业航天、低空经济等</text>
+<text class="b" x="86" y="344">新增长引擎”</text>
+<text class="s" x="86" y="378">方向得到确认</text>
+
+<line x1="390" y1="288" x2="435" y2="288" stroke="#141414" stroke-width="2"/>
+<path d="M435 288 l-10 -7 v14 z" fill="#141414"/>
+
+<rect class="box" x="435" y="176" width="330" height="224" rx="14"/>
+<text class="k" x="461" y="214">2024–2026</text>
+<text class="h" x="461" y="252">地方密集跟进</text>
+<text class="b" x="461" y="288">各地出台低空经济规划、</text>
+<text class="b" x="461" y="316">行动方案与补贴措施</text>
+<text class="b" x="461" y="344">试飞、取证、航展亮相不断</text>
+<text class="s" x="461" y="378">热度高，但不等于合同</text>
+
+<line x1="765" y1="288" x2="810" y2="288" stroke="#141414" stroke-width="2"/>
+<path d="M810 288 l-10 -7 v14 z" fill="#141414"/>
+
+<rect class="box" x="810" y="176" width="330" height="224" rx="14"/>
+<text class="k" x="836" y="214">2026 年底</text>
+<text class="h" x="836" y="252">拿证的仍屈指可数</text>
+<text class="b" x="836" y="288">载人型号合格证（TC）</text>
+<text class="b" x="836" y="316">数量有限，多数项目还在</text>
+<text class="b" x="836" y="344">取证与试点阶段</text>
+<text class="s" x="836" y="378">商业运营范围有限</text>
+
+<!-- 三问 -->
+<rect class="dark" x="60" y="434" width="1080" height="170" rx="12"/>
+<text class="k" x="90" y="472" style="fill:#bdb9ae">看到一条低空政策，先做三问</text>
+<text x="90" y="508" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">① 状态：已生效、征求意见，还是计划中？</text>
+<text x="90" y="542" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">② 谁付钱：补给哪类主体、要满足什么门槛？</text>
+<text x="90" y="576" style="font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">③ 有效期：到哪天、到期怎么办？</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：中国政府网（2024 年政府工作报告）、民航局、珠海万山管委会</text>
+</svg>

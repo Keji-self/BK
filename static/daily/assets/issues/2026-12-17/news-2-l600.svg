@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="L600 倾转涵道翼转换飞行与订单数字示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 动态与政策 · 公司</text>
+<text class="t" x="60" y="96">天翎科 L600：倾转涵道翼的“转换飞行”</text>
+<text class="s" x="60" y="128">2026-12-08 珠海航展发布 · 报道称已进入民航适航审定流程</text>
+
+<!-- 起飞状态 -->
+<rect class="box" x="60" y="166" width="500" height="222" rx="14"/>
+<text class="k" x="86" y="202">状态一 · 起飞 / 降落</text>
+<text class="h" x="86" y="236">旋翼朝上，像直升机一样起降</text>
+<line x1="120" y1="330" x2="420" y2="330" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+<g fill="#fff" stroke="#141414" stroke-width="3">
+  <ellipse cx="160" cy="286" rx="34" ry="12"/>
+  <line x1="160" y1="298" x2="160" y2="326"/>
+  <ellipse cx="300" cy="286" rx="34" ry="12"/>
+  <line x1="300" y1="298" x2="300" y2="326"/>
+</g>
+<path d="M160 270 v-22 M150 250 l10 -12 l10 12" fill="none" stroke="#141414" stroke-width="2.5"/>
+<path d="M300 270 v-22 M290 250 l10 -12 l10 12" fill="none" stroke="#141414" stroke-width="2.5"/>
+<text class="s" x="86" y="366">涵道罩包住旋翼：降噪、保护、提高稳定性</text>
+
+<!-- 巡航状态 -->
+<rect class="box" x="640" y="166" width="500" height="222" rx="14"/>
+<text class="k" x="666" y="202">状态二 · 巡航</text>
+<text class="h" x="666" y="236">旋翼逐渐转向前方，像固定翼一样飞</text>
+<line x1="700" y1="330" x2="1000" y2="330" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
+<g fill="#fff" stroke="#141414" stroke-width="3">
+  <ellipse cx="740" cy="302" rx="12" ry="32"/>
+  <line x1="740" y1="334" x2="740" y2="326"/>
+  <ellipse cx="880" cy="302" rx="12" ry="32"/>
+  <line x1="880" y1="334" x2="880" y2="326"/>
+</g>
+<path d="M1040 330 h-24 M1028 320 l-14 10 l14 10" fill="none" stroke="#141414" stroke-width="2.5"/>
+<text class="s" x="666" y="366">转换飞行：几秒内气动、结构与飞控配合</text>
+
+<!-- 中间转换箭头 -->
+<line x1="560" y1="276" x2="636" y2="276" stroke="#141414" stroke-width="2"/>
+<path d="M642 276 l-12 -8 v16 z" fill="#141414"/>
+
+<!-- 订单分层 -->
+<rect class="dark" x="60" y="414" width="1080" height="196" rx="12"/>
+<text class="k" x="90" y="452" style="fill:#bdb9ae">订单要分层看</text>
+<text x="90" y="492" style="font:700 20px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">50 架 L600P · 荷兰 AAMG 付款确认订单</text>
+<text x="90" y="522" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">付款确认订单比意向单、框架协议更硬，通常带付款或违约约束，离真实交付更近一步</text>
+<text x="90" y="558" style="font:700 20px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">航展期间累计签约超 300 架、金额超 60 亿元（企业 / 媒体口径）</text>
+<text x="90" y="590" style="font:400 15px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">签约 ≠ 交付 ≠ 收入；“进入审定流程” ≠ 拿到型号合格证（TC）；“大角度”具体角度以企业披露为准</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：光明网（2026-12-10）</text>
+</svg>

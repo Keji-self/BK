@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="空中排队能耗研究两种调度策略对比示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .dark{fill:#141414}.line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 技术与研究 · 运行调度</text>
+<text class="t" x="60" y="96">把“天上排队”的能耗算进去</text>
+<text class="s" x="60" y="128">arXiv 预印本（2026-12-09）· 美国田纳西州 10 个垂直起降场网络 · 仿真研究</text>
+
+<!-- 策略 A -->
+<rect class="box" x="60" y="164" width="520" height="258" rx="14"/>
+<text class="k" x="88" y="202">策略 A · 协调调度</text>
+<text class="h" x="88" y="238">按预估容量分配到达时刻</text>
+<line x1="88" y1="258" x2="552" y2="258" class="line"/>
+<text class="b" x="88" y="294">利：终端进离场间隔违规明显减少</text>
+<text class="b" x="88" y="330">弊：吞吐量下降</text>
+<text class="b" x="88" y="366">弊：更多航班低于规定能量储备到港</text>
+<text class="s" x="88" y="402">协调终端进离场程序，但牺牲了效率</text>
+
+<!-- 策略 B -->
+<rect class="box" x="620" y="164" width="520" height="258" rx="14"/>
+<text class="k" x="648" y="202">策略 B · 按当前流量放行</text>
+<text class="h" x="648" y="238">按当前流量与目的地占用放行</text>
+<line x1="648" y1="258" x2="1112" y2="258" class="line"/>
+<text class="b" x="648" y="294">利：空中等待减少</text>
+<text class="b" x="648" y="330">利：低电量到港减少</text>
+<text class="b" x="648" y="366">弊：服务的需求明显变少</text>
+<text class="s" x="648" y="402">少排队、少耗电，但能服务的航班更少</text>
+
+<!-- 结论 -->
+<rect class="dark" x="60" y="446" width="1080" height="158" rx="12"/>
+<text class="k" x="90" y="484" style="fill:#bdb9ae">研究结论（仿真结果）</text>
+<text x="90" y="520" style="font:600 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">真正耗电的是终端绕飞与等待 —— 不能等飞到天上再决定怎么排队</text>
+<text x="90" y="554" style="font:400 16px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#fff">要把能耗与电池余量放进起飞前的排班规划；还比较了点对点与结构化航路两种空域设计</text>
+<text x="90" y="584" style="font:400 14px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#bdb9ae">模型假设使用更高能量密度的电池；结论来自仿真，不是真实飞行</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 来源：arXiv（预印本，未经同行评议）</text>
+</svg>
