@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Vertical Aerospace Valo 关键设计评审示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 30px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .num{font:700 18px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日新闻③</text>
+<text class="t" x="60" y="94">Vertical Aerospace Valo：关键设计评审过了，不等于拿证</text>
+<text class="s" x="60" y="124">公司通稿 2026-12-14：完成飞机级关键设计评审（CDR）· 纯电动垂直起降 · 英国主导取证</text>
+
+<!-- 左：CDR 覆盖范围 -->
+<rect class="box" x="60" y="150" width="510" height="352" rx="14"/>
+<text class="k" x="86" y="186">CDR 评审的设计基线</text>
+<text class="b" x="86" y="226">① 机身结构</text>
+<text class="b" x="86" y="262">② 飞行控制与作动系统</text>
+<text class="b" x="86" y="298">③ 航电（航空电子）</text>
+<text class="b" x="86" y="334">④ 电池</text>
+<text class="b" x="86" y="370">⑤ 电推进单元（EPU）与螺旋桨</text>
+<line class="line" x1="86" y1="394" x2="544" y2="394"/>
+<text class="s" x="86" y="420">· 同步评估制造与维护性</text>
+<text class="s" x="86" y="446">· 独立顾问参与（具空客、湾流认证项目经验）</text>
+<text class="s" x="86" y="472">· 目标：巡航 150 mph（约 241 km/h），航程最长 100 英里（约 161 km）</text>
+
+<!-- 右：时间线与参数 -->
+<rect class="box" x="590" y="150" width="550" height="352" rx="14"/>
+<text class="k" x="616" y="186">时间线（计划 / 目标）</text>
+<circle cx="630" cy="224" r="6" fill="#141414"/>
+<text class="b" x="650" y="230">2026-12-14　完成飞机级关键设计评审</text>
+<line class="line" x1="630" y1="230" x2="630" y2="286"/>
+<circle cx="630" cy="292" r="6" fill="#141414"/>
+<text class="b" x="650" y="298">2027 年　计划在 Cotswold 机场总装中心开始制造认证符合性飞机</text>
+<line class="line" x1="630" y1="298" x2="630" y2="354"/>
+<circle cx="630" cy="360" r="6" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<text class="b" x="650" y="366">后续　媒体称目标 2028 年首飞、2029 年取证（以公司公告为准）</text>
+<line class="line" x1="616" y1="392" x2="1114" y2="392"/>
+<text class="s" x="616" y="418">座位目标：1 名飞行员 + 4–6 名乘客（带行李）</text>
+<text class="s" x="616" y="444">取证路径：英国民航局（UK CAA）主导，欧洲航空安全局（EASA）并行验证</text>
+<text class="s" x="616" y="470">联合认证基础文件 CRI A-01UK 近期发布</text>
+
+<!-- 底部提醒 -->
+<rect x="60" y="522" width="1080" height="62" rx="10" fill="#fff" stroke="#141414" stroke-width="1.5"/>
+<text class="h" x="84" y="550">别误读：</text>
+<text class="b" x="196" y="550">CDR 是企业组织的工程评审，不是监管批准；通稿未含飞行测试数据。</text>
+<text class="b" x="84" y="572">型号合格证（TC）尚未取得——设计评审通过只是下一个节点，不是终点。</text>
+
+<text class="s" x="60" y="628">注：报道文本以公司通稿为准；2028 首飞 / 2029 取证为媒体转述的公司目标，通稿未给出明确承诺日期。</text>
+<text class="s" x="60" y="654">自绘示意图 · 依据 Vertical Aerospace 通稿（Business Wire 2026-12-14，Morningstar 转载）及 Flightdeck Report 报道</text>
+</svg>

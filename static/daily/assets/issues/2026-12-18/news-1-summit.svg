@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="2026低空装备产业创新发展大会数据示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .big{font:700 46px 'Consolas','Courier New',monospace;fill:#141414}
+  .unit{font:700 20px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日新闻①</text>
+<text class="t" x="60" y="96">低空装备的 2025 家底：产值、产量与出口</text>
+<text class="s" x="60" y="128">2026 低空装备产业创新发展大会（12 月 16–17 日，杭州）披露的数据</text>
+
+<!-- 三个大数字卡片 -->
+<rect class="box" x="60" y="152" width="346" height="170" rx="14"/>
+<text class="s" x="86" y="186">2025 年中国低空装备产值</text>
+<text class="big" x="86" y="250">580</text>
+<text class="unit" x="190" y="250">亿元 以上</text>
+<text class="s" x="86" y="290">超 580 亿元</text>
+
+<rect class="box" x="426" y="152" width="346" height="170" rx="14"/>
+<text class="s" x="452" y="186">民用无人机产量</text>
+<text class="big" x="452" y="250">780</text>
+<text class="unit" x="547" y="250">万架 以上</text>
+<text class="s" x="452" y="290">超 780 万架</text>
+
+<rect class="box" x="792" y="152" width="348" height="170" rx="14"/>
+<text class="s" x="818" y="186">民用无人机出口</text>
+<text class="big" x="818" y="250">500</text>
+<text class="unit" x="913" y="250">万架 接近</text>
+<text class="s" x="818" y="290">近 500 万架</text>
+
+<!-- 左：四项研究成果 -->
+<rect class="box" x="60" y="342" width="530" height="238" rx="14"/>
+<text class="k" x="86" y="376">会上发布 · 四项研究成果（2026 版）</text>
+<text class="b" x="86" y="414">① 《低空装备产业标准体系建设思路》</text>
+<text class="b" x="86" y="452">② 《低空智能网联体系参考架构》</text>
+<text class="b" x="86" y="490">③ 《低空装备安全技术体系架构》</text>
+<text class="b" x="86" y="528">④ 《低空产业人才研究报告》</text>
+<text class="s" x="86" y="560">均为研究性文件，不等同于已发布的标准或法规。</text>
+
+<!-- 右：补充数据 -->
+<rect class="box" x="610" y="342" width="530" height="238" rx="14"/>
+<text class="k" x="636" y="376">补充数字（同篇报道）</text>
+<text class="b" x="636" y="414">浙江低空经济与航空航天集群规上营收</text>
+<text class="unit" x="636" y="446">超 600 亿元（2025 年）</text>
+<text class="b" x="636" y="484">浙江综合发展指数全国第 3</text>
+<text class="b" x="636" y="522">增幅全国第 1</text>
+<text class="s" x="636" y="560">主办：工信部装备工业发展中心、浙江省经信厅、杭州市政府；400 余名嘉宾参会。</text>
+
+<text class="s" x="60" y="618">注：报道原文为“民用无人机产量超 780 万架、出口近 500 万架，分别同比增长 37% 和 33%”；口径以大会发布为准。</text>
+<text class="s" x="60" y="648">自绘示意图 · 依据中国新闻网 2026-12-17 报道（《2026低空装备产业创新发展大会在浙江杭州举办》）；数据非独立核算</text>
+</svg>

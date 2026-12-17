@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="南京主城两处个人无人机公共飞行体验区规则示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 30px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 21px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .big{font:700 34px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日新闻②</text>
+<text class="t" x="60" y="94">南京主城无人机公共飞行体验区：两处点位规则速览</text>
+<text class="s" x="60" y="124">2026 年 12 月 15 日起开放 · “宁易飞”小程序预约审批 · 主城长期管制空域内的试点</text>
+
+<!-- 点位 A -->
+<rect class="box" x="60" y="144" width="525" height="322" rx="14"/>
+<text class="h" x="86" y="182">七桥瓮生态湿地公园</text>
+<line class="line" x1="86" y1="196" x2="558" y2="196"/>
+<text class="s" x="86" y="230">每时段上限</text>
+<text class="big" x="86" y="274">15 架</text>
+<text class="b" x="86" y="318">· 仅限“微型”无人驾驶航空器</text>
+<text class="b" x="86" y="354">· 限高 50 米以下</text>
+<text class="s" x="86" y="400">微型（《条例》）：空机重量＜0.25 kg、</text>
+<text class="s" x="86" y="422">真高 ≤ 50 m、最大平飞速度 ≤ 40 km/h</text>
+<text class="s" x="86" y="448">且全程可随时人工介入操控</text>
+
+<!-- 点位 B -->
+<rect class="box" x="615" y="144" width="525" height="322" rx="14"/>
+<text class="h" x="641" y="182">钟山体育运动公园</text>
+<line class="line" x1="641" y1="196" x2="1113" y2="196"/>
+<text class="s" x="641" y="230">每时段上限</text>
+<text class="big" x="641" y="274">25 架</text>
+<text class="b" x="641" y="318">· 可起降“微型、轻型”无人驾驶航空器</text>
+<text class="b" x="641" y="354">· 最高 120 米</text>
+<text class="s" x="641" y="400">轻型（《条例》）：空机 ≤ 4 kg 且最大起飞重量</text>
+<text class="s" x="641" y="422">≤ 7 kg、最大平飞速度 ≤ 100 km/h（不含微型）</text>
+<text class="s" x="641" y="448">且具备空域保持与被监视能力、可随时人工介入</text>
+
+<!-- 底部四格 -->
+<rect class="box" x="60" y="486" width="250" height="110" rx="12"/>
+<text class="s" x="80" y="516">开放时间</text>
+<text class="b" x="80" y="548">每日 9:00–17:00</text>
+<text class="s" x="80" y="576">按每小时段预约</text>
+
+<rect class="box" x="325" y="486" width="250" height="110" rx="12"/>
+<text class="s" x="345" y="516">预约入口</text>
+<text class="b" x="345" y="548">“宁易飞”小程序</text>
+<text class="s" x="345" y="576">预约后需经审批</text>
+
+<rect class="box" x="590" y="486" width="250" height="110" rx="12"/>
+<text class="s" x="610" y="516">注册人数</text>
+<text class="b" x="610" y="548">1400 多人</text>
+<text class="s" x="610" y="576">据江苏经济报报道</text>
+
+<rect class="box" x="855" y="486" width="285" height="110" rx="12"/>
+<text class="s" x="875" y="516">12 月 15 日</text>
+<text class="b" x="875" y="548">审核通过 45 个</text>
+<text class="s" x="875" y="576">飞行申请（开放首日）</text>
+
+<text class="s" x="60" y="628">读法提醒：两处点位规则不同，出门前确认点位对应的机型与限高；报道未提及收费方式，未披露不作推测。</text>
+<text class="s" x="60" y="654">自绘示意图 · 依据江苏经济报 2026-12-17 报道；分级定义引自《无人驾驶航空器飞行管理暂行条例》；具体飞行以当地审批为准</text>
+</svg>

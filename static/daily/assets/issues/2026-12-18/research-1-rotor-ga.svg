@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="旋翼桨叶遗传算法优化研究结果示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 30px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .num{font:700 22px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日研究</text>
+<text class="t" x="60" y="94">给旋翼桨叶做“定向进化”：模拟效率 66.48% → 73.78%</text>
+<text class="s" x="60" y="124">arXiv 2612.25239（预印本，2026-10-21）· 遗传算法耦合三维离散涡方法 · 计算机模拟，非实测</text>
+
+<!-- 左侧效率对比 -->
+<rect class="box" x="60" y="150" width="500" height="360" rx="14"/>
+<text class="k" x="86" y="186">推进效率（作者模型计算值）</text>
+<text class="b" x="86" y="234">基准桨叶（Adkins–Liebeck）</text>
+<rect x="86" y="248" width="372" height="30" rx="6" fill="#e4e1d8"/>
+<text class="num" x="470" y="270">66.48%</text>
+<text class="b" x="86" y="330">遗传算法优化后</text>
+<rect x="86" y="344" width="413" height="30" rx="6" fill="#141414"/>
+<text class="num" x="470" y="366">73.78%</text>
+<text class="s" x="86" y="410">条形长度按效率等比绘制（满宽 100%）</text>
+<line class="line" x1="86" y1="432" x2="534" y2="432"/>
+<text class="h" x="86" y="464">扭矩 / 功率降低 10.43%</text>
+<text class="s" x="86" y="492">100 代内收敛；推力匹配误差 0.62%（容差 2%）</text>
+
+<!-- 右侧方法 -->
+<rect class="box" x="580" y="150" width="560" height="360" rx="14"/>
+<text class="k" x="606" y="186">方法：16 个设计变量的全局优化</text>
+<text class="b" x="606" y="224">· 5 叶旋翼，沿径向设 8 个控制点，每点定义弦长、扭转扰动</text>
+<text class="b" x="606" y="260">· 实数编码遗传算法（real-coded GA）直接耦合三维离散涡方法（DVM）评估</text>
+<text class="b" x="606" y="296">· 基准：Adkins–Liebeck 转子，轮毂切除比 0.2</text>
+<text class="b" x="606" y="332">· 工况（高入流）：前进比 0.6076、推力系数 0.14107、</text>
+<text class="b" x="606" y="356">　扭矩系数 0.02052</text>
+<line class="line" x1="606" y1="380" x2="1114" y2="380"/>
+<text class="s" x="606" y="408">“前进比”是前进速度与桨尖旋转速度之比，越大表示来流越急。</text>
+<text class="s" x="606" y="434">“离散涡方法”是把旋翼尾迹简化成一组涡来算气动力的数值方法。</text>
+<text class="s" x="606" y="460">变量数 = 8 个径向控制点 ×（弦长 + 扭转）＝ 16 个</text>
+
+<!-- 底部提醒 -->
+<rect x="60" y="530" width="1080" height="58" rx="10" fill="#fff" stroke="#141414" stroke-width="1.5"/>
+<text class="h" x="84" y="556">读结果先看工况：</text>
+<text class="b" x="252" y="556">单点模拟，未覆盖悬停与前飞全包线；未含结构、噪声、制造约束；</text>
+<text class="b" x="84" y="578">预印本未经同行评议，73.78% 不是风洞或试飞实测值。</text>
+
+<text class="s" x="60" y="628">注：前进比 0.6076 属高入流条件（接近高速前飞），与悬停/垂直起降工况不是一回事。</text>
+<text class="s" x="60" y="654">自绘示意图 · 依据论文摘要页 arXiv:2612.25239；数值为作者模型计算结果，非实测</text>
+</svg>

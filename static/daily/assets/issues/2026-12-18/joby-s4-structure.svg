@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Joby S4 倾转旋翼两种飞行模式示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .num{font:700 18px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 今日机型结构</text>
+<text class="t" x="60" y="96">Joby S4：六个可倾转螺旋桨怎么飞</text>
+<text class="s" x="60" y="128">倾转旋翼 · 纯电 · 1 名驾驶员 + 4 名乘客（Joby 官网口径）</text>
+
+<!-- ① 垂直起降模式 -->
+<text class="h" x="60" y="168">① 垂直起降模式</text>
+<text class="s" x="60" y="188">螺旋桨朝上（90°），像直升机一样垂直升降</text>
+<line x1="60" y1="330" x2="760" y2="330" class="line"/>
+<rect x="150" y="252" width="480" height="42" rx="21" fill="#fff" stroke="#141414" stroke-width="3"/>
+<rect x="240" y="236" width="290" height="12" rx="6" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 旋翼朝上 -->
+<line x1="290" y1="236" x2="290" y2="210" stroke="#141414" stroke-width="3"/>
+<line x1="244" y1="210" x2="336" y2="210" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="290" cy="210" r="9" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<line x1="480" y1="236" x2="480" y2="210" stroke="#141414" stroke-width="3"/>
+<line x1="434" y1="210" x2="526" y2="210" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="480" cy="210" r="9" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 升力箭头 -->
+<line x1="116" y1="318" x2="116" y2="270" stroke="#141414" stroke-width="3"/>
+<polygon points="116,252 107,272 125,272" fill="#141414"/>
+<text class="s" x="86" y="346">升力</text>
+
+<!-- ② 巡航模式 -->
+<text class="h" x="60" y="392">② 巡航模式</text>
+<text class="s" x="60" y="412">螺旋桨转向前方（0°），靠机翼产生升力，飞得更快、更省电</text>
+<rect x="150" y="470" width="480" height="42" rx="21" fill="#fff" stroke="#141414" stroke-width="3"/>
+<rect x="240" y="456" width="290" height="12" rx="6" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 旋翼朝前 -->
+<ellipse cx="284" cy="462" rx="22" ry="10" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<line x1="266" y1="430" x2="266" y2="502" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="266" cy="466" r="9" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<ellipse cx="474" cy="462" rx="22" ry="10" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<line x1="456" y1="430" x2="456" y2="502" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+<circle cx="456" cy="466" r="9" fill="#fff" stroke="#141414" stroke-width="2.5"/>
+<!-- 推力箭头 -->
+<line x1="636" y1="491" x2="716" y2="491" stroke="#141414" stroke-width="3"/>
+<polygon points="734,491 714,481 714,501" fill="#141414"/>
+<text class="s" x="646" y="472">推力 / 前进</text>
+
+<!-- 参数面板 -->
+<rect class="box" x="800" y="150" width="340" height="392" rx="14"/>
+<text class="k" x="828" y="186">关键参数（Joby 官网）</text>
+<text class="s" x="828" y="230">最大起飞重量</text><text class="num" x="1114" y="230" text-anchor="end">2400 kg</text>
+<line x1="828" y1="244" x2="1114" y2="244" class="line"/>
+<text class="s" x="828" y="270">最高速度</text><text class="num" x="1114" y="270" text-anchor="end">200 mph</text>
+<line x1="828" y1="284" x2="1114" y2="284" class="line"/>
+<text class="s" x="828" y="310">实用升限</text><text class="num" x="1114" y="310" text-anchor="end">10,000 ft</text>
+<line x1="828" y1="324" x2="1114" y2="324" class="line"/>
+<text class="s" x="828" y="350">座位</text><text class="num" x="1114" y="350" text-anchor="end">1 + 4</text>
+<line x1="828" y1="364" x2="1114" y2="364" class="line"/>
+<text class="s" x="828" y="390">螺旋桨</text><text class="num" x="1114" y="390" text-anchor="end">6 个 × 5 叶</text>
+<line x1="828" y1="404" x2="1114" y2="404" class="line"/>
+<text class="s" x="828" y="430">电池</text><text class="num" x="1114" y="430" text-anchor="end">4 组</text>
+<line x1="828" y1="444" x2="1114" y2="444" class="line"/>
+<text class="s" x="828" y="470">转换速度</text><text class="num" x="1114" y="470" text-anchor="end">45–90 节</text>
+<line x1="828" y1="484" x2="1114" y2="484" class="line"/>
+<text class="s" x="828" y="510">巡航噪声</text><text class="num" x="1114" y="510" text-anchor="end">45 dBA</text>
+<text class="s" x="800" y="566">换算：200 mph ≈ 322 km/h；10,000 ft ≈ 3,048 m；</text>
+<text class="s" x="800" y="586">45–90 节 ≈ 83–167 km/h；噪声测于 500 m 高度。</text>
+<text class="s" x="800" y="606">注：官网未列航程与载重，故不标注。</text>
+
+<text class="s" x="60" y="646">自绘结构示意图 · 依据 Joby Aviation 官网 technology 页（2026-08 更新）；示意图 / 非厂商图纸，不按精确比例</text>
+</svg>

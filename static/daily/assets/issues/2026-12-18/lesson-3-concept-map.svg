@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="低空经济、通用航空、无人机与eVTOL概念关系示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 30px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 19px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">图解 · 每日一课 w1d3</text>
+<text class="t" x="60" y="94">一张图分清：通航、无人机与电动垂直起降飞行器</text>
+<text class="s" x="60" y="124">《无人驾驶航空器飞行管理暂行条例》的分级只适用于“无人驾驶航空器”</text>
+
+<!-- 低空经济大筐 -->
+<rect x="60" y="146" width="1080" height="300" rx="16" fill="#fff" stroke="#141414" stroke-width="2"/>
+<text class="h" x="84" y="178">低空经济（最大的筐）</text>
+
+<!-- 通用航空 -->
+<rect class="box" x="84" y="196" width="510" height="150" rx="12"/>
+<text class="h" x="106" y="226">通用航空</text>
+<text class="b" x="106" y="256">除公共运输航空以外的民用航空活动，</text>
+<text class="b" x="106" y="280">多用有人驾驶的小飞机与直升机。</text>
+<text class="s" x="106" y="310">例：飞行培训、空中观光、农林作业、应急救援</text>
+
+<!-- 无人驾驶航空器 -->
+<rect class="box" x="606" y="196" width="510" height="150" rx="12"/>
+<text class="h" x="628" y="226">无人驾驶航空器（无人机）</text>
+<text class="b" x="628" y="256">机上没有驾驶员的航空器：从航拍机到大型货运机，</text>
+<text class="b" x="628" y="280">也包括载客但没有驾驶员的 EH216-S。</text>
+<text class="s" x="628" y="310">例：大疆航拍机、丰翼货运无人机、极飞植保机</text>
+
+<!-- eVTOL 横跨 -->
+<rect x="84" y="362" width="1032" height="68" rx="10" fill="#f7f6f2" stroke="#141414" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text class="h" x="106" y="390">电动垂直起降飞行器（eVTOL）：按“动力 + 起降方式”命名，不是按有没有人驾驶命名</text>
+<text class="b" x="106" y="416">有人驾驶的（如 Joby S4）→ 在通用航空活动中使用；无人驾驶的（如 EH216-S）→ 属于无人驾驶航空器</text>
+
+<!-- 五级分类 -->
+<text class="h" x="60" y="482">条例只给“无人驾驶航空器”分五级（按空机重量、最大起飞重量、速度等）</text>
+
+<rect class="box" x="60" y="496" width="204" height="92" rx="10"/>
+<text class="h" x="78" y="524">微型</text>
+<text class="s" x="78" y="548">空机＜0.25 kg</text>
+<text class="s" x="78" y="568">真高 ≤ 50 m · ≤ 40 km/h</text>
+
+<rect class="box" x="276" y="496" width="204" height="92" rx="10"/>
+<text class="h" x="294" y="524">轻型</text>
+<text class="s" x="294" y="548">空机 ≤ 4 kg 且最大起飞重量 ≤ 7 kg</text>
+<text class="s" x="294" y="568">最大平飞速度 ≤ 100 km/h</text>
+
+<rect class="box" x="492" y="496" width="204" height="92" rx="10"/>
+<text class="h" x="510" y="524">小型</text>
+<text class="s" x="510" y="548">空机 ≤ 15 kg 且</text>
+<text class="s" x="510" y="568">最大起飞重量 ≤ 25 kg</text>
+
+<rect class="box" x="708" y="496" width="204" height="92" rx="10"/>
+<text class="h" x="726" y="524">中型</text>
+<text class="s" x="726" y="548">最大起飞重量</text>
+<text class="s" x="726" y="568">≤ 150 kg</text>
+
+<rect class="box" x="924" y="496" width="216" height="92" rx="10"/>
+<text class="h" x="942" y="524">大型</text>
+<text class="s" x="942" y="548">最大起飞重量</text>
+<text class="s" x="942" y="568">＞ 150 kg</text>
+
+<text class="s" x="60" y="624">提醒：微型、轻型无人机无需操控员执照；轻型无人机进入管制空域飞行，操控者须经培训合格。</text>
+<text class="s" x="60" y="654">自绘示意图 · 依据《无人驾驶航空器飞行管理暂行条例》（中国政府网，国令第 761 号）与本站入门地图概念表</text>
+</svg>
