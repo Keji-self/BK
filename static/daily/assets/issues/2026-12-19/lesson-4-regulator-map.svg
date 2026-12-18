@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="中国低空监管分工地图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .tag{font:700 13px 'Consolas','Courier New',monospace;fill:#555;letter-spacing:1px}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">每日一课 · 第 4 课</text>
+<text class="t" x="60" y="96">谁在管什么：一张低空监管地图</text>
+<text class="s" x="60" y="128">以民用无人驾驶航空器为例 · 按“发证、空域、地方、平台”四层记</text>
+
+<!-- 列1 国家部委 -->
+<rect class="box" x="50" y="158" width="258" height="330" rx="12"/>
+<text class="tag" x="70" y="190">01 国家部委</text>
+<text class="h" x="70" y="222">行业与适航</text>
+<text class="b" x="70" y="256">· 工信部：低空装备产业</text>
+<text class="b" x="70" y="278">  体系、生产企业与产品备案</text>
+<text class="b" x="70" y="310">· 民航局：适航审定、</text>
+<text class="b" x="70" y="332">  运行安全规则、UOM 平台</text>
+<text class="b" x="70" y="364">· 交通运输部：颁布</text>
+<text class="b" x="70" y="386">  无人机运行安全管理规则</text>
+<text class="b" x="70" y="418">· 发改、金融监管等：</text>
+<text class="b" x="70" y="440">  低空保险等配套政策</text>
+
+<!-- 列2 空域空管 -->
+<rect class="box" x="324" y="158" width="258" height="330" rx="12"/>
+<text class="tag" x="344" y="190">02 空域与空管</text>
+<text class="h" x="344" y="222">天空怎么用</text>
+<text class="b" x="344" y="256">· 国家空中交通管理</text>
+<text class="b" x="344" y="278">  领导机构：划设管制空域</text>
+<text class="b" x="344" y="310">· 空中交通管理机构：</text>
+<text class="b" x="344" y="332">  受理管制空域飞行活动申请</text>
+<text class="b" x="344" y="364">· 适飞空域内：微型、轻型、</text>
+<text class="b" x="344" y="386">  小型无人机常规飞行免申请</text>
+<text class="b" x="344" y="418">· 真高 120 米以上等区域</text>
+<text class="b" x="344" y="440">  应划设为管制空域</text>
+
+<!-- 列3 地方与公安 -->
+<rect class="box" x="598" y="158" width="258" height="330" rx="12"/>
+<text class="tag" x="618" y="190">03 地方与公安</text>
+<text class="h" x="618" y="222">落地与执法</text>
+<text class="b" x="618" y="256">· 县级以上地方政府及</text>
+<text class="b" x="618" y="278">  有关部门：本区域低空</text>
+<text class="b" x="618" y="300">  管理协调、场景与设施</text>
+<text class="b" x="618" y="332">· 深圳等地：保险试点、</text>
+<text class="b" x="618" y="354">  产业配套与财政支持</text>
+<text class="b" x="618" y="386">· 公安机关：实名登记核查、</text>
+<text class="b" x="618" y="408">  违规飞行查处与治安处罚</text>
+<text class="b" x="618" y="440">· 多地还要求公安平台备案</text>
+
+<!-- 列4 平台 -->
+<rect class="box" x="872" y="158" width="278" height="330" rx="12"/>
+<text class="tag" x="892" y="190">04 平台（工具）</text>
+<text class="h" x="892" y="222">办事入口</text>
+<text class="b" x="892" y="256">· UOM 平台（民航局）：</text>
+<text class="b" x="892" y="278">  实名登记、适飞空域查询、</text>
+<text class="b" x="892" y="300">  飞行活动申请</text>
+<text class="b" x="892" y="332">· 无人驾驶航空器公安</text>
+<text class="b" x="892" y="354">  管理平台：地方公安备案</text>
+<text class="b" x="892" y="386">· 深圳低空飞行服务平台：</text>
+<text class="b" x="892" y="408">  飞行计划申报 + 保险投保</text>
+<text class="s" x="892" y="442">平台按主管部门规则办事，</text>
+<text class="s" x="892" y="462">不等于审批权本身</text>
+
+<!-- 口诀 -->
+<rect x="50" y="510" width="1100" height="86" rx="12" fill="#fff" stroke="#141414" stroke-width="1.5"/>
+<text class="h" x="76" y="546">记忆口诀</text>
+<text class="b" x="180" y="546">发证找民航 · 空域找空管 · 落地找地方 · 执法找公安 · 办事上平台</text>
+<text class="s" x="76" y="576">注意：各地对“是否还需公安平台备案、在哪里提交飞行申请”的要求不完全相同，飞行前请以 UOM 与当地政府/公安最新通告为准。</text>
+
+<text class="s" x="60" y="628">依据：中国民航局 2023-12-31 公告（UOM）、河源市公安局 2026-03-27 通告、南方+ 2026-12-15 深圳保险报道。</text>
+<text class="s" x="60" y="650">自绘示意图 · 非官方发布图，仅作学习梳理，不构成法律意见</text>
+</svg>

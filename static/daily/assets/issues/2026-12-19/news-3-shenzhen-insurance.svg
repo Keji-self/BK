@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="深圳无人机强制投保试点路径示意图">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .num{font:700 18px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">政策图解 · 低空保险</text>
+<text class="t" x="60" y="96">无人机“交强险”试点：投保核验怎么嵌入飞行审批</text>
+<text class="s" x="60" y="128">深圳研讨提出的路径仍是试点建议，不是已生效的全国强制规则（南方+ 2026-12-15）</text>
+
+<!-- 三段流程 -->
+<rect class="box" x="60" y="164" width="330" height="238" rx="14"/>
+<text class="h" x="84" y="200">① 国家层面部署</text>
+<text class="num" x="84" y="234">2026-02-12</text>
+<text class="b" x="84" y="266">国家发改委、金融监管总局、</text>
+<text class="b" x="84" y="290">中国民航局公布《关于推动</text>
+<text class="b" x="84" y="314">低空保险高质量发展的实施</text>
+<text class="b" x="84" y="338">意见》（发改低空〔2026〕123号）</text>
+<text class="b" x="84" y="370">目标：到 2027 年无人驾驶航空器</text>
+<text class="b" x="84" y="392">责任保险强制投保制度初步建立</text>
+
+<rect class="box" x="420" y="164" width="360" height="238" rx="14"/>
+<text class="h" x="444" y="200">② 深圳研讨试点路径</text>
+<text class="b" x="444" y="238">拟把投保核验嵌入：</text>
+<text class="b" x="444" y="270">· 航空器登记流程</text>
+<text class="b" x="444" y="298">· 飞行许可审批流程</text>
+<text class="b" x="444" y="330">要点：未完成投保，</text>
+<text class="b" x="444" y="354">不予办理登记和飞行许可</text>
+<text class="s" x="444" y="386">会上发布深圳低空保险课题阶段性成果</text>
+
+<rect class="box" x="810" y="164" width="330" height="238" rx="14"/>
+<text class="h" x="834" y="200">③ 共保体已先行</text>
+<text class="num" x="834" y="234">2026-12-07</text>
+<text class="b" x="834" y="266">深圳低空经济保险共保体成立</text>
+<text class="b" x="834" y="294">深圳低空产业发展服务有限公司</text>
+<text class="b" x="834" y="318">依托低空飞行服务平台，遴选</text>
+<text class="b" x="834" y="342">国任财险、人保财险、平安产险</text>
+<text class="b" x="834" y="374">经营性飞行“一键投保、即时出单”</text>
+
+<!-- 箭头 -->
+<line x1="390" y1="283" x2="416" y2="283" stroke="#141414" stroke-width="2.5"/>
+<polygon points="420,283 410,277 410,289" fill="#141414"/>
+<line x1="780" y1="283" x2="806" y2="283" stroke="#141414" stroke-width="2.5"/>
+<polygon points="810,283 800,277 800,289" fill="#141414"/>
+
+<!-- 下方：难点与边界 -->
+<rect class="box" x="60" y="430" width="520" height="150" rx="14"/>
+<text class="h" x="84" y="466">为什么定价难</text>
+<text class="b" x="84" y="500">· 飞行数据分散在民航、制造运营企业和保险机构之间</text>
+<text class="b" x="84" y="528">· 事故样本少，精算定价缺少可用的历史损失序列</text>
+<text class="s" x="84" y="558">后续取决于投保要求执行节奏、数据贯通与跨部门核验刚性</text>
+
+<rect class="box" x="610" y="430" width="530" height="150" rx="14"/>
+<text class="h" x="634" y="466">读新闻时要分清</text>
+<text class="b" x="634" y="500">· “交强险”是媒体比喻，目前不是法定险种名称</text>
+<text class="b" x="634" y="528">· 国家文件是目标部署；深圳会议是试点建议</text>
+<text class="b" x="634" y="556">· 是否强制、保额与费率，要以正式目录和审批细则为准</text>
+
+<text class="s" x="60" y="624">另：深圳已出台全国首份无人机第三者责任险示范性条款；2026-06 完成首单超轻型 eVTOL 跨境保险（保额超 2,000 万港元）。</text>
+<text class="s" x="60" y="646">自绘示意图 · 来源：广东省人民政府港澳事务办公室网站转载南方+ 2026-12-15 报道</text>
+</svg>

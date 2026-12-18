@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="FRAMe 大语言模型飞行规划系统结构示意">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .big{font:700 38px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">论文图解 · 飞行规划</text>
+<text class="t" x="60" y="96">FRAMe：把自然语言偏好变成飞行计划</text>
+<text class="s" x="60" y="128">arXiv:2607.06964（2026-07-08，ICML 2026 LM4Plan Workshop）· 仿真评测，非真实飞行验证</text>
+
+<!-- 流程图 -->
+<rect class="box" x="60" y="176" width="230" height="160" rx="12"/>
+<text class="h" x="82" y="212">输入</text>
+<text class="b" x="82" y="244">自然语言指令</text>
+<text class="b" x="82" y="270">任务约束</text>
+<text class="b" x="82" y="296">飞行员偏好</text>
+<text class="s" x="82" y="320">（高度、航线、时间等）</text>
+
+<rect class="box" x="330" y="176" width="230" height="160" rx="12"/>
+<text class="h" x="352" y="212">规划器</text>
+<text class="b" x="352" y="248">大语言模型</text>
+<text class="b" x="352" y="274">（Planner LLM）</text>
+<text class="s" x="352" y="304">把指令转成候选飞行计划</text>
+
+<rect class="box" x="600" y="150" width="250" height="105" rx="12"/>
+<text class="h" x="622" y="186">RAG 记忆</text>
+<text class="b" x="622" y="214">检索相关约束、规则</text>
+<text class="b" x="622" y="236">与先例并注入上下文</text>
+
+<rect class="box" x="600" y="265" width="250" height="105" rx="12"/>
+<text class="h" x="622" y="301">多模态教练智能体</text>
+<text class="b" x="622" y="329">按飞行员偏好反馈</text>
+<text class="b" x="622" y="351">与修正候选计划</text>
+
+<rect class="box" x="890" y="176" width="250" height="160" rx="12"/>
+<text class="h" x="912" y="212">输出</text>
+<text class="b" x="912" y="246">飞行计划</text>
+<text class="s" x="912" y="276">在满足任务约束的同时</text>
+<text class="s" x="912" y="300">对齐操作员偏好指标</text>
+
+<line x1="290" y1="256" x2="326" y2="256" stroke="#141414" stroke-width="2.5"/>
+<polygon points="330,256 320,250 320,262" fill="#141414"/>
+<line x1="560" y1="256" x2="596" y2="256" stroke="#141414" stroke-width="2.5"/>
+<polygon points="600,256 590,250 590,262" fill="#141414"/>
+<line x1="850" y1="256" x2="886" y2="256" stroke="#141414" stroke-width="2.5"/>
+<polygon points="890,256 880,250 880,262" fill="#141414"/>
+
+<!-- 结果面板 -->
+<rect class="box" x="60" y="380" width="560" height="190" rx="14"/>
+<text class="k" x="86" y="414">论文报告的结果</text>
+<text class="big" x="86" y="466">93.8%</text>
+<text class="b" x="86" y="500">完整系统（RAG + 教练）聚合计划有效率最高值</text>
+<text class="big" x="360" y="466">99%</text>
+<text class="b" x="360" y="500">最强规划器在简单场景的有效率</text>
+<text class="s" x="86" y="538">测试覆盖 4 个大语言模型与多种难度的真实世界启发场景。</text>
+
+<rect class="box" x="650" y="380" width="490" height="190" rx="14"/>
+<text class="k" x="676" y="414">局限与成熟度</text>
+<text class="b" x="676" y="448">· 研讨论文 / 预印本，未经正式期刊同行评议</text>
+<text class="b" x="676" y="476">· 场景为仿真设定，未接入真实空管或真机试飞</text>
+<text class="b" x="676" y="504">· 有效率并非 100%，LLM 输出存在不确定性</text>
+<text class="b" x="676" y="532">· 不能作为适航批准或运行许可的依据</text>
+
+<text class="s" x="60" y="646">自绘示意图 · 依据 arXiv:2607.06964 摘要（Tabrizian 等，2026-07-08）；示意图 / 非论文原图</text>
+</svg>

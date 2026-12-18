@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="工信部低空装备产业数据图解">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 20px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .big{font:700 42px 'Consolas','Courier New',monospace;fill:#141414}
+  .unit{font:600 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#555}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">数据图解 · 工信部低空装备家底</text>
+<text class="t" x="60" y="96">19 款民用无人机获适航批准，在研吨级无人机超 30 款</text>
+<text class="s" x="60" y="128">截至 2026 年 12 月 15 日 · 据工业和信息化部向媒体披露（中国经济网 2026-12-18）</text>
+
+<!-- 三张主卡 -->
+<rect class="box" x="60" y="170" width="340" height="180" rx="14"/>
+<text class="big" x="88" y="252">19<tspan class="unit"> 款</tspan></text>
+<text class="h" x="88" y="296">民用无人机获适航批准</text>
+<text class="s" x="88" y="326">“适航批准”是审定结论，与产品备案不是同一概念</text>
+
+<rect class="box" x="430" y="170" width="340" height="180" rx="14"/>
+<text class="big" x="458" y="252">&gt;30<tspan class="unit"> 款</tspan></text>
+<text class="h" x="458" y="296">在研吨级无人机</text>
+<text class="s" x="458" y="326">“在研”不等于已取证或已交付</text>
+
+<rect class="box" x="800" y="170" width="340" height="180" rx="14"/>
+<text class="big" x="828" y="252">&gt;130<tspan class="unit"> 款</tspan></text>
+<text class="h" x="828" y="296">在研电动垂直起降航空器</text>
+<text class="s" x="828" y="326">技术路线与平台构型多样，多数仍在研制</text>
+
+<!-- 两张次卡 -->
+<rect class="box" x="60" y="380" width="520" height="150" rx="14"/>
+<text class="big" x="88" y="452">1,400<tspan class="unit"> 余家</tspan></text>
+<text class="h" x="88" y="494">民用无人机生产企业</text>
+<text class="s" x="88" y="518">初步形成平台构型多元、技术路线多样的供给格局</text>
+
+<rect class="box" x="610" y="380" width="530" height="150" rx="14"/>
+<text class="big" x="638" y="452">近 1,000<tspan class="unit"> 万架</tspan></text>
+<text class="h" x="638" y="494">民用无人驾驶航空器产品信息系统累计备案产品</text>
+<text class="s" x="638" y="518">备案数量是产品供给统计，不是适航取证数量</text>
+
+<!-- 政策口径 -->
+<text class="s" x="60" y="580">工信部下一步表述：围绕低空装备全链条、全生命周期逐步建立监管体系；应用按“先载物后载人、先隔离后融合、先远郊后城区”推进。</text>
+<text class="s" x="60" y="604">读法提示：本图只列工信部装备产业口径；同日公布的低空装备产值超 580 亿元、民用无人机产量超 780 万架等数据见 2026-12-18 期。</text>
+<text class="s" x="60" y="646">自绘数据示意图 · 来源：中国经济网 2026-12-18《工业和信息化部：我国加快构建自主可控低空装备产业体系》</text>
+</svg>

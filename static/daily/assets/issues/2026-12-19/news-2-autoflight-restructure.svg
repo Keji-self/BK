@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="峰飞航空拆除红筹架构四步流程与财务数据">
+<style>
+  .bg{fill:#f7f6f2}.t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#c9c5ba;stroke-width:1.5}
+  .num{font:700 24px 'Consolas','Courier New',monospace;fill:#141414}
+  .num2{font:700 18px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">公司图解 · 股权重组</text>
+<text class="t" x="60" y="96">峰飞航空拟拆除红筹架构：四步把股东权益平移至境内</text>
+<text class="s" x="60" y="128">宁德时代 2026-12-17 公告 · 据腾讯新闻 2026-12-18 报道（公告未披露 IPO 计划）</text>
+
+<!-- 四步 -->
+<rect class="box" x="60" y="160" width="250" height="150" rx="12"/>
+<text class="h" x="82" y="196">① 设立境内主体</text>
+<text class="b" x="82" y="228">峰飞航空（苏州）股份</text>
+<text class="b" x="82" y="252">有限公司于 2026-10-28</text>
+<text class="b" x="82" y="276">设立，注册资本</text>
+<text class="num2" x="82" y="298">54.781216 万元</text>
+
+<rect class="box" x="330" y="160" width="250" height="150" rx="12"/>
+<text class="h" x="352" y="196">② 原股东增资入股</text>
+<text class="b" x="352" y="228">AutoFlight 股东或</text>
+<text class="b" x="352" y="252">其关联方以增资形式</text>
+<text class="b" x="352" y="276">入股峰飞股份</text>
+
+<rect class="box" x="600" y="160" width="250" height="150" rx="12"/>
+<text class="h" x="622" y="196">③ 收购境内运营主体</text>
+<text class="b" x="622" y="228">峰飞股份向峰飞香港</text>
+<text class="b" x="622" y="252">收购境内运营主体</text>
+<text class="b" x="622" y="276">100% 股权</text>
+
+<rect class="box" x="870" y="160" width="270" height="150" rx="12"/>
+<text class="h" x="892" y="196">④ 境外平台回购</text>
+<text class="b" x="892" y="228">AutoFlight 回购股东</text>
+<text class="b" x="892" y="252">所持股份；各股东权益</text>
+<text class="b" x="892" y="276">比例镜像平移、保持不变</text>
+
+<!-- 箭头 -->
+<line x1="310" y1="235" x2="326" y2="235" stroke="#141414" stroke-width="2.5"/>
+<polygon points="330,235 320,229 320,241" fill="#141414"/>
+<line x1="580" y1="235" x2="596" y2="235" stroke="#141414" stroke-width="2.5"/>
+<polygon points="600,235 590,229 590,241" fill="#141414"/>
+<line x1="850" y1="235" x2="866" y2="235" stroke="#141414" stroke-width="2.5"/>
+<polygon points="870,235 860,229 860,241" fill="#141414"/>
+
+<!-- 财务面板 -->
+<rect class="box" x="60" y="344" width="690" height="222" rx="14"/>
+<text class="k" x="86" y="378">AutoFlight 未经审计财务数据</text>
+<text class="s" x="86" y="418">项目</text>
+<text class="s" x="400" y="418">2025 年</text>
+<text class="s" x="560" y="418">2026 年前三季度</text>
+<line x1="86" y1="432" x2="724" y2="432" class="line"/>
+<text class="b" x="86" y="464">营业收入</text>
+<text class="num2" x="400" y="464">7,345.44 万元</text>
+<text class="num2" x="560" y="464">3,773.97 万元</text>
+<line x1="86" y1="480" x2="724" y2="480" class="line"/>
+<text class="b" x="86" y="512">净利润</text>
+<text class="num2" x="400" y="512">-4.94 亿元</text>
+<text class="num2" x="560" y="512">-3.64 亿元</text>
+<text class="s" x="86" y="546">截至 2026-09 末：资产总额 14.77 亿元 · 负债总额 5.11 亿元 · 净资产 9.66 亿元</text>
+
+<!-- 股权面板 -->
+<rect class="box" x="780" y="344" width="360" height="222" rx="14"/>
+<text class="k" x="806" y="378">宁德时代权益载体变化</text>
+<text class="b" x="806" y="420">重组前：香港时代持</text>
+<text class="b" x="806" y="444">AutoFlight 30.40% 股权</text>
+<text class="b" x="806" y="486">重组后：宁波问鼎持</text>
+<text class="b" x="806" y="510">峰飞股份 30.40% 股份</text>
+<text class="num" x="806" y="546">权益比例不变</text>
+
+<text class="s" x="60" y="604">读法：拆除红筹通常是为境内融资清理架构，但“拆红筹”不等于递交招股书；公告未披露新的融资定价或上市后续安排。</text>
+<text class="s" x="60" y="646">自绘示意图 · 来源：腾讯新闻 2026-12-18 转引宁德时代 2026-12-17 公告；数据为公告披露的未经审计口径</text>
+</svg>
