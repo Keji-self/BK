@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="亿航智能设备 11.7 亿元增资结构示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .big{font:700 22px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">公司动态 · 2026-12-15 公告</text>
+<text class="t" x="60" y="96">亿航 11.7 亿元增资：谁出钱、给谁、什么条件</text>
+<text class="s" x="60" y="128">亿航智能（Nasdaq: EH）与全资子公司亿航智能设备 12-11 签《增资协议》 · 预计 2027 年 1 月左右完成 · 示意图，非官方发布图</text>
+
+<rect class="box" x="60" y="165" width="300" height="200" rx="12"/>
+<text class="k" x="84" y="192">出资方（通过 SPV 出资）</text>
+<text class="b" x="84" y="224">黑门领投：7.7 亿元</text>
+<text class="s" x="84" y="245">约 1.148 亿美元</text>
+<text class="b" x="84" y="278">管理层：4 亿元</text>
+<text class="s" x="84" y="299">含创始人胡华智，约 5,960 万美元</text>
+<text class="big" x="84" y="336">合计 11.7 亿元</text>
+<text class="s" x="84" y="356">约 1.744 亿美元</text>
+
+<line x1="360" y1="265" x2="432" y2="265" stroke="#141414" stroke-width="2.5"/>
+<polygon points="440,265 430,259 430,271" fill="#141414"/>
+
+<rect class="box" x="440" y="165" width="330" height="200" rx="12"/>
+<text class="k" x="464" y="192">投资标的</text>
+<text class="h" x="464" y="224">亿航智能设备有限公司</text>
+<text class="b" x="464" y="256">亿航智能境内主要经营主体</text>
+<text class="b" x="464" y="286">认购新发行股权</text>
+<text class="b" x="464" y="316">首次外部股权融资</text>
+<text class="s" x="464" y="344">投前估值＝签署日前 30 个交易日</text>
+<text class="s" x="464" y="362">ADS 均价上浮 10%（每份隐含 3.43 美元）</text>
+
+<line x1="770" y1="265" x2="842" y2="265" stroke="#141414" stroke-width="2.5"/>
+<polygon points="850,265 840,259 840,271" fill="#141414"/>
+
+<rect class="box" x="850" y="165" width="290" height="200" rx="12"/>
+<text class="k" x="874" y="192">增资完成后</text>
+<text class="h" x="874" y="224">亿航智能持股 60.07%</text>
+<text class="b" x="874" y="256">仍为控股股东并合并报表</text>
+<text class="b" x="874" y="286">已发行总股本保持不变</text>
+<text class="s" x="874" y="316">预计 2027 年 1 月左右完成交割</text>
+<text class="s" x="874" y="340">取决于交割条件与融资安排</text>
+
+<rect class="box" x="60" y="385" width="1080" height="150" rx="12"/>
+<text class="k" x="86" y="415">关键条款与退出安排</text>
+<text class="b" x="86" y="448">· SPV 在经营与运营管理事项上与胡华智一致行动，并将表决权委托给胡华智行使</text>
+<text class="b" x="86" y="478">· 交割后 3 年内未完成合格上市且未全部退出：SPV 可要求现金回购或股权置换，对价＝出资额＋每年 8% 单利</text>
+<text class="b" x="86" y="508">· 构成关联交易，已获董事会审计委员会与无关联董事批准；黑门将提名 1 名董事（交易完成后生效）</text>
+
+<rect class="box" x="60" y="545" width="1080" height="70" rx="12"/>
+<text class="k" x="86" y="573">募集资金用途（公告口径）</text>
+<text class="b" x="86" y="600">加速电动垂直起降飞行器（eVTOL）与无人驾驶航空器（UAV）商业化部署 · 全球市场扩张 · 下一代产品研发与认证 · 一般企业用途</text>
+
+<text class="s" x="60" y="648">来源：亿航智能官网新闻稿（2026-12-15，协议签署日 2026-12-11）· 数字均按公告原文 · 自绘示意图，非官方发布图</text>
+</svg>

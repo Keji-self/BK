@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Archer Midnight 倾转旋翼构型示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#e2ded4;stroke-width:1}
+  .rot{fill:#fff;stroke:#141414;stroke-width:2}
+  .rot2{fill:#eeece5;stroke:#141414;stroke-width:2}
+  .blade{stroke:#141414;stroke-width:2;stroke-linecap:round}
+  .hub{fill:#141414}
+  .conn{stroke:#c9c5ba;stroke-width:2}
+  .bat{fill:#141414}
+  .v{font:700 16px 'Consolas','Courier New',monospace;fill:#141414}
+  .lbl{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#555}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">今日机型 · 2026-12-20</text>
+<text class="t" x="60" y="96">Archer Midnight：12 旋翼倾转旋翼构型示意</text>
+<text class="s" x="60" y="128">上单翼 + V 形尾翼 + 固定前三点起落架 · 6 个前缘倾转旋翼 + 6 个后缘升力旋翼 · 示意 / 非厂商图纸，不按精确比例</text>
+
+<!-- 机翼 -->
+<rect class="box" x="110" y="318" width="620" height="54" rx="12"/>
+<!-- 前缘倾转旋翼连接线 -->
+<line class="conn" x1="165" y1="292" x2="165" y2="318"/>
+<line class="conn" x1="255" y1="292" x2="255" y2="318"/>
+<line class="conn" x1="345" y1="292" x2="345" y2="318"/>
+<line class="conn" x1="495" y1="292" x2="495" y2="318"/>
+<line class="conn" x1="585" y1="292" x2="585" y2="318"/>
+<line class="conn" x1="675" y1="292" x2="675" y2="318"/>
+<!-- 前缘 6 个倾转旋翼 -->
+<circle class="rot" cx="165" cy="266" r="26"/><line class="blade" x1="145" y1="266" x2="185" y2="266"/><circle class="hub" cx="165" cy="266" r="4"/>
+<circle class="rot" cx="255" cy="266" r="26"/><line class="blade" x1="235" y1="266" x2="275" y2="266"/><circle class="hub" cx="255" cy="266" r="4"/>
+<circle class="rot" cx="345" cy="266" r="26"/><line class="blade" x1="325" y1="266" x2="365" y2="266"/><circle class="hub" cx="345" cy="266" r="4"/>
+<circle class="rot" cx="495" cy="266" r="26"/><line class="blade" x1="475" y1="266" x2="515" y2="266"/><circle class="hub" cx="495" cy="266" r="4"/>
+<circle class="rot" cx="585" cy="266" r="26"/><line class="blade" x1="565" y1="266" x2="605" y2="266"/><circle class="hub" cx="585" cy="266" r="4"/>
+<circle class="rot" cx="675" cy="266" r="26"/><line class="blade" x1="655" y1="266" x2="695" y2="266"/><circle class="hub" cx="675" cy="266" r="4"/>
+<!-- 机身与座舱 -->
+<rect class="box" x="392" y="170" width="56" height="360" rx="28"/>
+<rect x="402" y="196" width="16" height="26" rx="5" fill="#c9c5ba"/>
+<rect x="422" y="196" width="16" height="26" rx="5" fill="#c9c5ba"/>
+<!-- V 形尾翼 -->
+<line x1="420" y1="510" x2="350" y2="558" stroke="#141414" stroke-width="8" stroke-linecap="round"/>
+<line x1="420" y1="510" x2="490" y2="558" stroke="#141414" stroke-width="8" stroke-linecap="round"/>
+<!-- 机翼内 6 个电池包 -->
+<rect class="bat" x="183" y="340" width="24" height="12" rx="3"/>
+<rect class="bat" x="278" y="340" width="24" height="12" rx="3"/>
+<rect class="bat" x="358" y="340" width="24" height="12" rx="3"/>
+<rect class="bat" x="458" y="340" width="24" height="12" rx="3"/>
+<rect class="bat" x="538" y="340" width="24" height="12" rx="3"/>
+<rect class="bat" x="633" y="340" width="24" height="12" rx="3"/>
+<!-- 后缘升力旋翼连接线 -->
+<line class="conn" x1="165" y1="372" x2="165" y2="398"/>
+<line class="conn" x1="255" y1="372" x2="255" y2="398"/>
+<line class="conn" x1="345" y1="372" x2="345" y2="398"/>
+<line class="conn" x1="495" y1="372" x2="495" y2="398"/>
+<line class="conn" x1="585" y1="372" x2="585" y2="398"/>
+<line class="conn" x1="675" y1="372" x2="675" y2="398"/>
+<!-- 后缘 6 个升力专用旋翼 -->
+<circle class="rot2" cx="165" cy="424" r="26"/><line class="blade" x1="145" y1="424" x2="185" y2="424"/><circle class="hub" cx="165" cy="424" r="4"/>
+<circle class="rot2" cx="255" cy="424" r="26"/><line class="blade" x1="235" y1="424" x2="275" y2="424"/><circle class="hub" cx="255" cy="424" r="4"/>
+<circle class="rot2" cx="345" cy="424" r="26"/><line class="blade" x1="325" y1="424" x2="365" y2="424"/><circle class="hub" cx="345" cy="424" r="4"/>
+<circle class="rot2" cx="495" cy="424" r="26"/><line class="blade" x1="475" y1="424" x2="515" y2="424"/><circle class="hub" cx="495" cy="424" r="4"/>
+<circle class="rot2" cx="585" cy="424" r="26"/><line class="blade" x1="565" y1="424" x2="605" y2="424"/><circle class="hub" cx="585" cy="424" r="4"/>
+<circle class="rot2" cx="675" cy="424" r="26"/><line class="blade" x1="655" y1="424" x2="695" y2="424"/><circle class="hub" cx="675" cy="424" r="4"/>
+
+<!-- 图例 -->
+<circle class="rot" cx="68" cy="590" r="8"/>
+<text class="s" x="84" y="595">6 个前缘倾转旋翼（起降朝上，巡航前倾）</text>
+<circle class="rot2" cx="404" cy="590" r="8"/>
+<text class="s" x="420" y="595">6 个后缘升力旋翼（巡航关闭并锁定低阻）</text>
+<rect class="bat" x="748" y="584" width="16" height="12" rx="2"/>
+<text class="s" x="770" y="595">6 个独立电池包分布在机翼</text>
+
+<!-- 右侧参数面板 -->
+<rect class="box" x="770" y="150" width="380" height="430" rx="14"/>
+<text class="k" x="794" y="182">公开参数与审定进度</text>
+<line class="line" x1="794" y1="196" x2="1126" y2="196"/>
+<text class="lbl" x="794" y="226">最大起飞重量</text><text class="v" x="1126" y="226" text-anchor="end">2,948 kg</text>
+<line class="line" x1="794" y1="240" x2="1126" y2="240"/>
+<text class="lbl" x="794" y="272">有效载荷</text><text class="v" x="1126" y="272" text-anchor="end">454 kg</text>
+<line class="line" x1="794" y1="286" x2="1126" y2="286"/>
+<text class="lbl" x="794" y="318">最高速度</text><text class="v" x="1126" y="318" text-anchor="end">241 km/h</text>
+<line class="line" x1="794" y1="332" x2="1126" y2="332"/>
+<text class="lbl" x="794" y="364">设计航程</text><text class="v" x="1126" y="364" text-anchor="end">161 km</text>
+<line class="line" x1="794" y1="378" x2="1126" y2="378"/>
+<text class="lbl" x="794" y="410">优化航段（往返）</text><text class="v" x="1126" y="410" text-anchor="end">约 32 km</text>
+<line class="line" x1="794" y1="424" x2="1126" y2="424"/>
+<text class="lbl" x="794" y="456">补充电时间</text><text class="v" x="1126" y="456" text-anchor="end">约 10 分钟</text>
+<line class="line" x1="794" y1="470" x2="1126" y2="470"/>
+<text class="lbl" x="794" y="502">座位</text><text class="v" x="1126" y="502" text-anchor="end">1 飞行员 + 4 乘客</text>
+<line class="line" x1="794" y1="516" x2="1126" y2="516"/>
+<text class="lbl" x="794" y="548">旋翼数量</text><text class="v" x="1126" y="548" text-anchor="end">12（6 倾转 + 6 升力）</text>
+
+<text class="s" x="60" y="648">来源：Archer 官网、FAA 最终特殊类适航标准（FR Doc. 2024-11192）、Aerospace Testing International 报道（2026-12-01）· 自绘示意图，不按精确比例</text>
+</svg>

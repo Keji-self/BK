@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="济南山东交通学院长清校区无人机配送首飞航线示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">运营场景 · 2026-12-18</text>
+<text class="t" x="60" y="96">济南校园无人机配送首飞：一条 6.5 公里的校园航线</text>
+<text class="s" x="60" y="128">山东交通学院长清校区 ↔ 圆通速递长清分公司 · 外卖与小件快递空中直达 · 示意图，非官方线路图</text>
+
+<rect class="box" x="60" y="165" width="180" height="54" rx="10"/>
+<text class="b" x="150" y="198" text-anchor="middle">高度 ≤ 120 米</text>
+<rect class="box" x="252" y="165" width="200" height="54" rx="10"/>
+<text class="b" x="352" y="198" text-anchor="middle">最大载重约 30 kg</text>
+<rect class="box" x="464" y="165" width="220" height="54" rx="10"/>
+<text class="b" x="574" y="198" text-anchor="middle">避开密集区与管制空域</text>
+
+<!-- 航线 -->
+<path d="M150 360 C 260 290, 500 290, 610 360" fill="none" stroke="#141414" stroke-width="2.5" stroke-dasharray="10 8"/>
+<text class="h" x="380" y="278" text-anchor="middle">单程约 6.5 km · 约 10 分钟</text>
+<text class="s" x="380" y="300" text-anchor="middle">沿河流、绿化道路布设</text>
+<circle cx="150" cy="360" r="10" fill="#141414"/>
+<circle cx="610" cy="360" r="10" fill="#141414"/>
+<line x1="150" y1="372" x2="150" y2="384" stroke="#141414" stroke-width="2"/>
+<line x1="610" y1="372" x2="610" y2="384" stroke="#141414" stroke-width="2"/>
+
+<text class="h" x="60" y="410">山东交通学院长清校区</text>
+<text class="s" x="60" y="432">2 万余名师生 · 首飞起点</text>
+<text class="h" x="440" y="410">圆通速递长清分公司</text>
+<text class="s" x="440" y="432">校园快件集中、流向稳定</text>
+
+<!-- 参与方 -->
+<rect class="box" x="720" y="150" width="420" height="330" rx="14"/>
+<text class="k" x="744" y="180">参与方与分工</text>
+<text class="h" x="744" y="214">山东交通学院</text>
+<text class="s" x="744" y="236">提供校园场景、起降场站与指挥调度实验室</text>
+<text class="h" x="744" y="280">圆通速递</text>
+<text class="s" x="744" y="302">校园快件运营；调度、起降运维、现场作业</text>
+<text class="h" x="744" y="346">济南低空经济发展集团</text>
+<text class="s" x="744" y="368">初期小批量、稳班次；后期向长清大学城延伸</text>
+<text class="h" x="744" y="412">山东省邮政管理局</text>
+<text class="s" x="744" y="434">总结校园样本，向园区、景区、乡村梯次推广</text>
+
+<!-- 推进节奏 -->
+<rect class="box" x="60" y="505" width="300" height="95" rx="12"/>
+<text class="k" x="84" y="534">第一阶段</text>
+<text class="b" x="84" y="562">小批量、稳班次跑通流程</text>
+<text class="s" x="84" y="584">减少校内配送车辆通行压力</text>
+<line x1="366" y1="552" x2="430" y2="552" stroke="#141414" stroke-width="2.5"/>
+<polygon points="440,552 430,546 430,558" fill="#141414"/>
+<rect class="box" x="450" y="505" width="300" height="95" rx="12"/>
+<text class="k" x="474" y="534">第二阶段</text>
+<text class="b" x="474" y="562">逐步加密班次、拓展服务品类</text>
+<text class="s" x="474" y="584">高校、医院、商圈、社区、县域</text>
+<line x1="756" y1="552" x2="820" y2="552" stroke="#141414" stroke-width="2.5"/>
+<polygon points="830,552 820,546 820,558" fill="#141414"/>
+<rect class="box" x="840" y="505" width="300" height="95" rx="12"/>
+<text class="k" x="864" y="534">延伸</text>
+<text class="b" x="864" y="562">向长清大学城其他院校扩展</text>
+<text class="s" x="864" y="584">由“一条线”向“一张网”</text>
+
+<text class="s" x="60" y="648">来源：中国新闻网 2026-12-18 · 距离、时间、高度与载重按该报道口径 · 自绘示意图，非官方线路图</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="十个高频低空术语的人话版">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .key{font:700 19px 'Consolas','Courier New',monospace;fill:#141414}
+  .h{font:700 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">每日一课 · 第 5 课（第 1 周 · 地图与语言）</text>
+<text class="t" x="60" y="96">十个高频词的人话版</text>
+<text class="s" x="60" y="128">遇到缩写先查：正文首次出现写全称或链到“入门地图”术语表 · 本图选其中 10 个</text>
+
+<rect class="box" x="60" y="158" width="520" height="82" rx="12"/>
+<text class="key" x="82" y="190">eVTOL</text><text class="h" x="200" y="190">电动垂直起降飞行器</text>
+<text class="b" x="82" y="218">电动旋翼垂直起降、不需跑道，可有人也可无人驾驶</text>
+
+<rect class="box" x="620" y="158" width="520" height="82" rx="12"/>
+<text class="key" x="642" y="190">VTOL</text><text class="h" x="760" y="190">垂直起降</text>
+<text class="b" x="642" y="218">不用跑道就能起飞和降落</text>
+
+<rect class="box" x="60" y="248" width="520" height="82" rx="12"/>
+<text class="key" x="82" y="280">UAV</text><text class="h" x="200" y="280">无人驾驶航空器（无人机）</text>
+<text class="b" x="82" y="308">机上没有驾驶员的航空器，含航拍机与货运机</text>
+
+<rect class="box" x="620" y="248" width="520" height="82" rx="12"/>
+<text class="key" x="642" y="280">UAM</text><text class="h" x="760" y="280">城市空中交通</text>
+<text class="b" x="642" y="308">在城市里用航空器运人运货的出行概念</text>
+
+<rect class="box" x="60" y="338" width="520" height="82" rx="12"/>
+<text class="key" x="82" y="370">AAM</text><text class="h" x="200" y="370">先进空中交通</text>
+<text class="b" x="82" y="398">比 UAM 范围更广：城市、郊区与区域航空运输</text>
+
+<rect class="box" x="620" y="338" width="520" height="82" rx="12"/>
+<text class="key" x="642" y="370">TC</text><text class="h" x="760" y="370">型号合格证</text>
+<text class="b" x="642" y="398">证明这个型号的设计符合适航标准</text>
+
+<rect class="box" x="60" y="428" width="520" height="82" rx="12"/>
+<text class="key" x="82" y="460">PC</text><text class="h" x="200" y="460">生产许可证</text>
+<text class="b" x="82" y="488">证明企业能按批准设计批量生产一致产品</text>
+
+<rect class="box" x="620" y="428" width="520" height="82" rx="12"/>
+<text class="key" x="642" y="460">AC</text><text class="h" x="760" y="460">适航证</text>
+<text class="b" x="642" y="488">针对单架飞机颁发，交付运行前每架都要有</text>
+
+<rect class="box" x="60" y="518" width="520" height="82" rx="12"/>
+<text class="key" x="82" y="550">BVLOS</text><text class="h" x="200" y="550">超视距运行</text>
+<text class="b" x="82" y="578">飞手看不到飞机，靠数据链和监视手段飞行</text>
+
+<rect class="box" x="620" y="518" width="520" height="82" rx="12"/>
+<text class="key" x="642" y="550">UTM</text><text class="h" x="760" y="550">无人交通管理</text>
+<text class="b" x="642" y="578">为低空飞行提供计划、态势共享与冲突提醒</text>
+
+<text class="s" x="60" y="632">另有 UOM（民航局综合管理平台）、MTOW（最大起飞重量）等，见入门地图术语表</text>
+<text class="s" x="60" y="654">记法：先分清“飞行器类别 / 场景概念 / 证件名称”三类 · 示意图</text>
+</svg>

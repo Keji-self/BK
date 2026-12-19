@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="美国参议院通过 AAM 适航透明化法案流程示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 18px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">海外政策 · 2026-12-14</text>
+<text class="t" x="60" y="96">美参议院通过 AAM 适航透明化法案：接下来看众议院</text>
+<text class="s" x="60" y="128">《Aviation Innovation and Global Competitiveness Act》· 两党法案 12 月 14 日（周一）参议院通过，已移交众议院</text>
+
+<rect class="box" x="60" y="160" width="310" height="120" rx="12"/>
+<text class="k" x="84" y="188">参议院</text>
+<text class="h" x="84" y="216">12-14 全票通过</text>
+<text class="s" x="84" y="242">两党法案，2 月由参议员</text>
+<text class="s" x="84" y="260">Peter Welch 提出</text>
+
+<line x1="376" y1="220" x2="432" y2="220" stroke="#141414" stroke-width="2.5"/>
+<polygon points="440,220 430,214 430,226" fill="#141414"/>
+
+<rect class="box" x="445" y="160" width="310" height="120" rx="12"/>
+<text class="k" x="469" y="188">众议院</text>
+<text class="h" x="469" y="216">已移交，等待审议</text>
+<text class="s" x="469" y="242">截至刊期尚未表决</text>
+<text class="s" x="469" y="260">最终是否成法仍待观察</text>
+
+<line x1="761" y1="220" x2="817" y2="220" stroke="#141414" stroke-width="2.5"/>
+<polygon points="825,220 815,214 815,226" fill="#141414"/>
+
+<rect class="box" x="830" y="160" width="310" height="120" rx="12"/>
+<text class="k" x="854" y="188">成为法律</text>
+<text class="h" x="854" y="216">尚需众议院通过</text>
+<text class="s" x="854" y="242">并经总统签署</text>
+<text class="s" x="854" y="260">截至刊期尚未发生</text>
+
+<rect class="box" x="60" y="305" width="1080" height="255" rx="12"/>
+<text class="k" x="86" y="336">法案要求 FAA 做什么（通过后 180 天内提出计划）</text>
+<text class="b" x="86" y="376">① 提出方案：更多采用基于性能、基于行业共识标准的审定路径</text>
+<text class="b" x="86" y="414">② 发布认证里程碑时间表（如 G-1 认证基础、G-2 符合性方法）——不具约束力</text>
+<text class="b" x="86" y="452">③ 更新委任工程代表（DER）相关指南</text>
+<text class="b" x="86" y="490">④ 每年向国会报告 FAA 审定人力与资源投入</text>
+<text class="s" x="86" y="532">背景：截至 2026 年 12 月，美国尚无任何电动垂直起降飞行器（eVTOL）设计获准商业运营（据 FLYING 报道）</text>
+
+<text class="s" x="60" y="648">来源：FLYING《Senate Advances Novel Aircraft Certification Bill》· 法案条文以美国国会文本为准 · 自绘示意图</text>
+</svg>
