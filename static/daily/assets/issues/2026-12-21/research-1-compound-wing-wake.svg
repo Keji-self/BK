@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="复合翼飞行器过渡阶段螺旋桨与机翼干扰风洞试验示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .ln{stroke:#141414;stroke-width:2;fill:none}
+  .wake{stroke:#8a877e;stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">论文重绘 · 构型 · 2026-09-07</text>
+<text class="t" x="60" y="96">复合翼过渡阶段：螺旋桨—机翼干扰风洞试验</text>
+<text class="s" x="60" y="128">arXiv:2609.07665v2 · 南安普顿大学 · 按论文文字重绘，非原图</text>
+
+<!-- 示意图区 -->
+<rect class="box" x="60" y="150" width="640" height="350" rx="14"/>
+<text class="k" x="84" y="180">过渡阶段侧视剖示意（悬停 → 前飞）</text>
+
+<!-- 机翼剖面 -->
+<path d="M210 380 Q 300 330 470 344 Q 520 348 540 360 Q 470 384 330 392 Q 250 394 210 380 Z" class="box"/>
+<text class="b" x="300" y="372">机翼剖面</text>
+
+<!-- 前（左）升力螺旋桨：正装位置实线 -->
+<line x1="200" y1="250" x2="320" y2="250" stroke="#141414" stroke-width="3"/>
+<ellipse cx="200" cy="250" rx="10" ry="44" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="320" cy="250" rx="10" ry="44" fill="#fff" stroke="#141414" stroke-width="2"/>
+<line x1="260" y1="206" x2="260" y2="294" stroke="#141414" stroke-width="2"/>
+<circle cx="260" cy="250" r="9" fill="#141414"/>
+<text class="h" x="150" y="196">前升力螺旋桨</text>
+<text class="s" x="150" y="216">正装 / 靠近机翼，前进比 0.11–0.25 有利</text>
+
+<!-- 后（右）升力螺旋桨：正装 + 倒装位置 -->
+<line x1="440" y1="250" x2="560" y2="250" stroke="#141414" stroke-width="3"/>
+<ellipse cx="440" cy="250" rx="10" ry="44" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="560" cy="250" rx="10" ry="44" fill="#fff" stroke="#141414" stroke-width="2"/>
+<line x1="500" y1="206" x2="500" y2="294" stroke="#141414" stroke-width="2"/>
+<circle cx="500" cy="250" r="9" fill="#141414"/>
+<ellipse cx="560" cy="322" rx="10" ry="40" fill="none" stroke="#8a877e" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="h" x="420" y="196">后升力螺旋桨</text>
+<text class="s" x="420" y="216">正装且纵向间距最短：升阻比约 +4 单位</text>
+<text class="s" x="420" y="316">虚线：倒装位置（约 −4 单位）</text>
+
+<!-- 尾流 -->
+<path d="M215 294 Q 260 320 300 344" class="wake"/>
+<path d="M300 294 Q 320 320 340 344" class="wake"/>
+<path d="M455 294 Q 480 320 470 344" class="wake"/>
+<path d="M540 294 Q 520 320 500 344" class="wake"/>
+<polygon points="300,344 292,332 308,334" fill="#8a877e"/>
+<polygon points="470,344 462,332 478,334" fill="#8a877e"/>
+<polygon points="340,344 332,332 348,334" fill="#8a877e"/>
+<polygon points="500,344 492,332 508,334" fill="#8a877e"/>
+<text class="s" x="84" y="440">虚线箭头：螺旋桨尾流向下打在机翼上（示意，非流场测量图）</text>
+<text class="s" x="84" y="468">纵向位置与轴向间距可用电机正装 / 倒装改变；缩短间距放大后桨有利、前桨不利影响</text>
+
+<!-- 右栏：条件与结果 -->
+<rect class="box" x="720" y="150" width="420" height="350" rx="14"/>
+<text class="k" x="744" y="180">试验条件与结果（据论文）</text>
+<text class="h" x="744" y="216">风洞试验</text>
+<text class="b" x="744" y="240">丝线流态 · 机翼测压孔 · 测力天平</text>
+<text class="h" x="744" y="276">雷诺数：约 52,000 – 377,000</text>
+<text class="b" x="744" y="300">小尺度模型，低于全尺寸飞行</text>
+<text class="h" x="744" y="336">最敏感区间：前进比 0 – 0.25</text>
+<text class="b" x="744" y="360">过渡早期对构型位置变化最敏感</text>
+<text class="h" x="744" y="396">设计升阻比变化：约 ±4 个单位</text>
+<text class="b" x="744" y="420">后电机正装、最靠近机翼：约 +4</text>
+<text class="b" x="744" y="444">后电机倒装：约 −4</text>
+<text class="s" x="744" y="480">差值来自风洞模型，不能直接换算航程或载荷</text>
+
+<!-- 底部提示 -->
+<rect class="box" x="60" y="520" width="1080" height="66" rx="12"/>
+<text class="h" x="84" y="548">怎么读：这是过渡阶段的构型设计变量，不是整机性能承诺</text>
+<text class="s" x="84" y="572">预印本未经同行评议；只测气动力，未涉噪声、结构、振动与成本；4 个单位是风洞模型口径</text>
+
+<text class="s" x="60" y="648">来源：arXiv:2609.07665v2（2026-09-07 预印本）· 按论文文字重绘，非原图 · 不按精确比例</text>
+</svg>

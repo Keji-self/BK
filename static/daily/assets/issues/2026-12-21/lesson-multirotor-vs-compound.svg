@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="多旋翼与复合翼构型对比示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .ln{stroke:#141414;stroke-width:2;fill:none}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">每日一课 · 第 2 周第 1 课 · 构型与物理</text>
+<text class="t" x="60" y="96">多旋翼 vs 复合翼：一双手干两份工，还是两个人各干一件事</text>
+<text class="s" x="60" y="128">示意图 / 非厂商图纸，不按精确比例</text>
+
+<!-- 左：多旋翼 -->
+<rect class="box" x="60" y="152" width="510" height="330" rx="14"/>
+<text class="k" x="84" y="184">构型 A · 多旋翼</text>
+<text class="h" x="84" y="216">起降与巡航共用同一套旋翼</text>
+
+<!-- 多旋翼俯视：十字机臂 + 4 旋翼 -->
+<line x1="220" y1="330" x2="420" y2="330" class="ln"/>
+<line x1="320" y1="280" x2="320" y2="380" class="ln"/>
+<ellipse cx="220" cy="330" rx="42" ry="16" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="420" cy="330" rx="42" ry="16" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="320" cy="280" rx="42" ry="16" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="320" cy="380" rx="42" ry="16" fill="#fff" stroke="#141414" stroke-width="2"/>
+<circle cx="320" cy="330" r="14" fill="#141414"/>
+<!-- 前倾箭头 -->
+<line x1="320" y1="330" x2="360" y2="300" stroke="#141414" stroke-width="2.5"/>
+<polygon points="366,296 352,298 358,308" fill="#141414"/>
+<text class="s" x="376" y="300">前飞时整机前倾</text>
+
+<text class="b" x="84" y="428">· 旋翼拉力分成向上升力与向前推力</text>
+<text class="b" x="84" y="454">· 结构简单、控制容易、成本与维护低</text>
+<text class="s" x="84" y="476">短板：巡航时旋翼做两份工，阻力大，航程与速度受限</text>
+
+<!-- 右：复合翼 -->
+<rect class="box" x="610" y="152" width="530" height="330" rx="14"/>
+<text class="k" x="634" y="184">构型 B · 复合翼（以今日 V2000EM 为例）</text>
+<text class="h" x="634" y="216">垂直升力旋翼起降，机翼 + 推进螺旋桨巡航</text>
+
+<!-- 复合翼侧视 -->
+<path d="M690 356 Q 710 330 800 326 L 1000 326 Q 1050 330 1072 342 Q 1050 356 1000 358 L 730 358 Q 700 358 690 356 Z" class="box"/>
+<rect x="800" y="286" width="180" height="14" rx="7" class="box"/>
+<line x1="830" y1="300" x2="830" y2="270" class="ln"/>
+<ellipse cx="830" cy="264" rx="38" ry="7" fill="#fff" stroke="#141414" stroke-width="2"/>
+<line x1="920" y1="300" x2="920" y2="270" class="ln"/>
+<ellipse cx="920" cy="264" rx="38" ry="7" fill="#fff" stroke="#141414" stroke-width="2"/>
+<!-- 推进螺旋桨 -->
+<line x1="690" y1="310" x2="690" y2="376" stroke="#141414" stroke-width="3"/>
+<text class="s" x="800" y="256">垂直升力旋翼（起降）</text>
+<text class="s" x="664" y="404">推进螺旋桨（巡航）</text>
+<line x1="1000" y1="320" x2="1060" y2="280" stroke="#141414" stroke-width="2"/>
+<polygon points="1066,276 1052,278 1058,288" fill="#141414"/>
+<text class="s" x="1000" y="264">机翼产生升力</text>
+
+<text class="b" x="634" y="428">· 「托起来」与「往前推」分工</text>
+<text class="b" x="634" y="454">· 换来更长航程：适合城际、载人</text>
+<text class="s" x="634" y="476">代价：多了机翼与一套升力旋翼的重量和阻力，结构更复杂</text>
+
+<!-- 底部口诀 -->
+<rect class="box" x="60" y="500" width="1080" height="86" rx="14"/>
+<text class="h" x="84" y="530">口诀：多旋翼是「一双手既抱人又推车」，复合翼是「两个人各干一件事」</text>
+<text class="b" x="84" y="560">构型没有绝对好坏，只有针对航程、速度、载重、成本的取舍。</text>
+
+<text class="s" x="60" y="648">来源：峰飞航空官网 V2000EM 参数页、arXiv:2609.07665 · 自绘示意图 / 非厂商图纸</text>
+</svg>

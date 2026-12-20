@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="韩国机场公社与英国 Skyports 垂直起降场技术合作备忘录示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">国际基础设施 · 2026-12-16 签署</text>
+<text class="t" x="60" y="96">韩国机场公社 × Skyports：垂直起降场技术合作</text>
+<text class="s" x="60" y="128">技术合作备忘录（MoU）· 交换设计、运营、认证知识与测试数据 · 示意图 / 非官方发布图</text>
+
+<!-- 左侧 KAC -->
+<rect class="box" x="60" y="160" width="480" height="380" rx="14"/>
+<text class="k" x="84" y="192">韩方 · 韩国机场公社（KAC）</text>
+<text class="h" x="84" y="226">机场运营方做垂直起降场操作系统</text>
+<text class="b" x="84" y="262">· 正在开发垂直起降场综合运营系统</text>
+<text class="b" x="84" y="296">· 分享韩国垂直起降场规划、设计、运营</text>
+<text class="b" x="84" y="320">  所需的技术、安全标准与相关法规</text>
+<text class="b" x="84" y="354">· 明年（2027 年）起结合国家研发项目</text>
+<text class="b" x="84" y="378">  推进示范，验证并完善系统</text>
+<text class="b" x="84" y="412">· 计划在高阳 KINTEX 先进空中交通示范</text>
+<text class="b" x="84" y="436">  设施建模拟环境，测试旅客预订、</text>
+<text class="b" x="84" y="460">  安检与登机流程</text>
+<text class="s" x="84" y="510">目标：为韩国城市空中交通商业化打地基</text>
+
+<!-- 中间 MoU -->
+<rect class="box" x="560" y="300" width="80" height="100" rx="12"/>
+<text class="h" x="600" y="344" text-anchor="middle">MoU</text>
+<text class="k" x="600" y="370" text-anchor="middle" style="font-size:11px">12-16</text>
+<line x1="544" y1="330" x2="556" y2="330" stroke="#141414" stroke-width="2.5"/>
+<polygon points="546,330 556,324 556,336" fill="#141414"/>
+<line x1="640" y1="330" x2="652" y2="330" stroke="#141414" stroke-width="2.5"/>
+<polygon points="654,330 644,324 644,336" fill="#141414"/>
+<line x1="544" y1="370" x2="556" y2="370" stroke="#141414" stroke-width="2.5"/>
+<polygon points="546,370 556,364 556,376" fill="#141414"/>
+<line x1="640" y1="370" x2="652" y2="370" stroke="#141414" stroke-width="2.5"/>
+<polygon points="654,370 644,364 644,376" fill="#141414"/>
+<text class="s" x="600" y="430" text-anchor="middle">双向交流</text>
+
+<!-- 右侧 Skyports -->
+<rect class="box" x="660" y="160" width="480" height="380" rx="14"/>
+<text class="k" x="684" y="192">英方 · Skyports Infrastructure</text>
+<text class="h" x="684" y="226">垂直起降场开发与运营</text>
+<text class="b" x="684" y="262">· 总部位于英国，专做垂直起降场与</text>
+<text class="b" x="684" y="286">  直升机场的设计、建设、运营</text>
+<text class="b" x="684" y="320">· 分享国际垂直起降场设计标准、</text>
+<text class="b" x="684" y="344">  监管认证经验与海外项目测试数据</text>
+<text class="b" x="684" y="378">· 参与迪拜电动空中出租车网络建设：</text>
+<text class="b" x="684" y="402">  2026 年 12 月首次试飞，目标 2027 年</text>
+<text class="b" x="684" y="426">  商业启动</text>
+<text class="b" x="684" y="460">· 将配合 KAC 进入国际市场</text>
+<text class="s" x="684" y="510">在法国、英国、新加坡、日本、美国已有示范设施</text>
+
+<!-- 底部提示 -->
+<rect class="box" x="60" y="558" width="1080" height="52" rx="10"/>
+<text class="s" x="84" y="590">提醒：备忘录是合作意向，不等于订单或合同；新闻稿未披露投资金额、选址清单、机型或开工时间</text>
+
+<text class="s" x="60" y="648">来源：Skyports 官网新闻稿 2026-12-17 · 自绘示意图，非官方发布图</text>
+</svg>

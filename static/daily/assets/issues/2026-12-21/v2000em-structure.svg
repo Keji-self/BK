@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="峰飞 V2000EM 盛世龙复合翼构型与公开参数示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .ln{stroke:#141414;stroke-width:2;fill:none}
+  .dash{stroke:#8a877e;stroke-width:1.5;stroke-dasharray:6 5;fill:none}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">今日机型 · 峰飞航空 · 中国</text>
+<text class="t" x="60" y="96">V2000EM 盛世龙：复合翼构型与公开参数</text>
+<text class="s" x="60" y="128">纯电复合翼载人电动垂直起降飞行器 · 垂直升力旋翼起降，机翼与推进螺旋桨巡航 · 示意图 / 非厂商图纸</text>
+
+<!-- 侧视示意图 -->
+<line x1="60" y1="480" x2="740" y2="480" stroke="#c9c6bd" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text class="s" x="60" y="500">地面</text>
+
+<!-- 机身 -->
+<path d="M170 415 Q 190 372 320 366 L 610 366 Q 690 374 742 402 Q 700 436 600 440 L 230 440 Q 180 436 170 415 Z" class="box"/>
+<!-- 舷窗 -->
+<rect x="360" y="386" width="40" height="22" rx="6" class="box"/>
+<rect x="415" y="386" width="40" height="22" rx="6" class="box"/>
+<rect x="470" y="386" width="40" height="22" rx="6" class="box"/>
+<rect x="525" y="386" width="40" height="22" rx="6" class="box"/>
+<!-- 起落架 -->
+<line x1="330" y1="440" x2="320" y2="470" class="ln"/>
+<line x1="600" y1="440" x2="610" y2="470" class="ln"/>
+<line x1="300" y1="470" x2="345" y2="470" class="ln"/>
+<line x1="590" y1="470" x2="635" y2="470" class="ln"/>
+
+<!-- 机翼 -->
+<rect x="330" y="300" width="270" height="18" rx="9" class="box"/>
+<line x1="390" y1="318" x2="390" y2="366" class="ln"/>
+<line x1="540" y1="318" x2="540" y2="366" class="ln"/>
+
+<!-- 垂直升力旋翼（示意 3 个） -->
+<line x1="355" y1="300" x2="355" y2="268" class="ln"/>
+<line x1="465" y1="300" x2="465" y2="268" class="ln"/>
+<line x1="575" y1="300" x2="575" y2="268" class="ln"/>
+<ellipse cx="355" cy="260" rx="48" ry="8" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="465" cy="260" rx="48" ry="8" fill="#fff" stroke="#141414" stroke-width="2"/>
+<ellipse cx="575" cy="260" rx="48" ry="8" fill="#fff" stroke="#141414" stroke-width="2"/>
+
+<!-- 推送箭头：起降（垂直） -->
+<line x1="215" y1="250" x2="215" y2="350" class="dash"/>
+<polygon points="215,360 208,346 222,346" fill="#8a877e"/>
+<polygon points="215,240 208,254 222,254" fill="#8a877e"/>
+<text class="h" x="90" y="230">起降：垂直升力旋翼</text>
+<text class="s" x="90" y="252">只负责垂直起降</text>
+
+<!-- 推进螺旋桨（尾部） -->
+<line x1="140" y1="360" x2="140" y2="452" stroke="#141414" stroke-width="3"/>
+<ellipse cx="140" cy="406" rx="9" ry="46" fill="none" stroke="#141414" stroke-width="2"/>
+<text class="h" x="70" y="330">推进螺旋桨</text>
+<text class="s" x="70" y="352">巡航时提供向前推力</text>
+
+<!-- 前进方向 -->
+<line x1="680" y1="200" x2="760" y2="200" stroke="#141414" stroke-width="2.5"/>
+<polygon points="770,200 758,193 758,207" fill="#141414"/>
+<text class="h" x="672" y="182">巡航方向</text>
+<text class="s" x="640" y="226">机翼托举 + 螺旋桨推进</text>
+
+<!-- 引线标注 -->
+<line x1="465" y1="248" x2="465" y2="222" class="dash"/>
+<text class="b" x="400" y="212" text-anchor="middle">垂直升力旋翼（仅示意）</text>
+<line x1="600" y1="310" x2="650" y2="310" class="dash"/>
+<text class="b" x="655" y="315">机翼：巡航时产生升力</text>
+
+<!-- 右侧参数卡 -->
+<rect class="box" x="790" y="140" width="350" height="430" rx="14"/>
+<text class="k" x="814" y="172">官网公开参数（2026-12-21）</text>
+<text class="h" x="814" y="208">外观尺寸：15 × 11.6 × 3.3 m</text>
+<text class="s" x="814" y="230">翼展 × 机长 × 机高</text>
+<text class="h" x="814" y="270">座椅：1 + 5 座</text>
+<text class="s" x="814" y="292">1 名飞行员 + 5 名乘客 · 6 座布局</text>
+<text class="h" x="814" y="332">最大起飞重量：2400 kg</text>
+<text class="s" x="814" y="354">含机身、电池、载荷与乘员</text>
+<text class="h" x="814" y="394">商业运营航程：200 km</text>
+<text class="s" x="814" y="416">厂商标称上限</text>
+<text class="h" x="814" y="456">最大运行海拔：3000 m</text>
+<text class="h" x="814" y="496">动力：纯电 · 多套独立电池包</text>
+<text class="s" x="814" y="520">分布式推进，每个动力单元独立供电与通信</text>
+<text class="s" x="814" y="550">官网未列：巡航速度、电池容量、旋翼数量</text>
+
+<!-- 客舱与行李舱容积 -->
+<rect class="box" x="60" y="530" width="330" height="58" rx="10"/>
+<text class="b" x="80" y="564">客舱容积 3.6 m³ · 行李舱 0.5 m³</text>
+<rect class="box" x="410" y="530" width="330" height="58" rx="10"/>
+<text class="b" x="430" y="564">2024 年报道口径：2200 kg、5 座</text>
+
+<text class="s" x="60" y="648">来源：峰飞航空官网 V2000EM 页面、中国民航网 2026-04-24、财联社 2024-04-28 · 示意图 / 非厂商图纸，不按精确比例，旋翼与螺旋桨数量仅作示意</text>
+</svg>

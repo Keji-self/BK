@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="广东低空智能网联系统一期中标候选人公示两个标段报价与评分示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .num{font:700 24px 'Consolas','Courier New',monospace;fill:#141414}
+  .seg1{fill:#141414}
+  .seg2{fill:#8a877e}
+  .seg3{fill:#d8d5cc}
+  .seg4{fill:#fff;stroke:#d8d5cc;stroke-width:1}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">招标采购 · 2026-12-17 公示</text>
+<text class="t" x="60" y="96">广东低空智能网联系统（一期）：两标段头名候选人</text>
+<text class="s" x="60" y="128">招标人：广东省低空经济产业发展有限公司 · 开标 2026-12-11 · 公示 12-17 17:00 至 12-22 00:00 · 示意图 / 非官方发布图</text>
+
+<!-- 标段 01 -->
+<rect class="box" x="60" y="155" width="525" height="330" rx="14"/>
+<text class="k" x="84" y="186">标段 01 · 信息系统及指挥中心建设</text>
+<text class="h" x="84" y="220">第一候选人：广东机场白云信息科技 + 南京莱斯信息（联合体）</text>
+<text class="num" x="84" y="260">报价 6945.84 万元</text>
+<text class="s" x="380" y="258">综合得分 95.95 / 100</text>
+<!-- 得分条：商务 39.00，技术 27.20，报价 29.75 -->
+<rect x="84" y="278" width="117" height="22" class="seg1"/>
+<rect x="201" y="278" width="81.6" height="22" class="seg2"/>
+<rect x="282.6" y="278" width="89.25" height="22" class="seg3"/>
+<text class="s" x="84" y="322">商务 39.00</text>
+<text class="s" x="200" y="322">技术 27.20</text>
+<text class="s" x="310" y="322">报价 29.75</text>
+<line x1="84" y1="340" x2="561" y2="340" stroke="#d8d5cc" stroke-width="1"/>
+<text class="b" x="84" y="368">第二：国投航空科技（北京）+ 中移系统集成</text>
+<text class="s" x="84" y="390">报价 6994.95 万元 · 综合 74.20</text>
+<text class="b" x="84" y="424">第三：厦门兆翔智能科技</text>
+<text class="s" x="84" y="446">报价 7001.96 万元 · 综合 70.50</text>
+<text class="s" x="84" y="472">报价分三者差 0.1 分，分差主要来自商务（39 vs 22）与技术</text>
+
+<!-- 标段 02 -->
+<rect class="box" x="615" y="155" width="525" height="330" rx="14"/>
+<text class="k" x="639" y="186">标段 02 · 基础设施服务</text>
+<text class="h" x="639" y="220">第一候选人：中国移动通信集团广东有限公司</text>
+<text class="num" x="639" y="260">报价 4829.59 万元</text>
+<text class="s" x="910" y="258">综合得分 92.95 / 100</text>
+<!-- 得分条：商务 36.00，技术 27.20，报价 29.75 -->
+<rect x="639" y="278" width="108" height="22" class="seg1"/>
+<rect x="747" y="278" width="81.6" height="22" class="seg2"/>
+<rect x="828.6" y="278" width="89.25" height="22" class="seg3"/>
+<text class="s" x="639" y="322">商务 36.00</text>
+<text class="s" x="747" y="322">技术 27.20</text>
+<text class="s" x="855" y="322">报价 29.75</text>
+<line x1="639" y1="340" x2="1116" y2="340" stroke="#d8d5cc" stroke-width="1"/>
+<text class="b" x="639" y="368">第二：广东机场白云信息科技</text>
+<text class="s" x="639" y="390">报价 4992.54 万元 · 综合 61.97</text>
+<text class="b" x="639" y="424">第三：广州市天竣信息科技</text>
+<text class="s" x="639" y="446">报价 4559.40 万元（最低）· 综合 47.72</text>
+<text class="s" x="639" y="472">最低报价者未排第一：商务 7.00、技术 13.40 拉开差距</text>
+
+<!-- 图例 -->
+<rect x="60" y="506" width="16" height="16" class="seg1"/>
+<text class="s" x="84" y="520">商务分</text>
+<rect x="160" y="506" width="16" height="16" class="seg2"/>
+<text class="s" x="184" y="520">技术分</text>
+<rect x="260" y="506" width="16" height="16" class="seg3"/>
+<text class="s" x="284" y="520">报价分</text>
+<text class="s" x="360" y="520">条形长度按分值等比示意（满分 100 分）</text>
+
+<!-- 合计与提醒 -->
+<rect class="box" x="60" y="546" width="1080" height="56" rx="10"/>
+<text class="h" x="84" y="580">两标段头名报价合计约 1.18 亿元（6945.84 万 + 4829.59 万）· 候选人公示 ≠ 最终中标，更 ≠ 已签合同</text>
+
+<text class="s" x="60" y="648">来源：chinabidding.com 标段 01 公示、国义招标标段 02 公示（均 2026-12-17）· 自绘示意图，非官方发布图</text>
+</svg>

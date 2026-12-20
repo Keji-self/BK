@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="合肥低空政务一网统飞平台调度 86 个无人机机巢防雪除冰示意">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 32px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 14px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .h{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#333}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .num{font:700 30px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+<text class="k" x="60" y="54">运营场景 · 低空政务 · 2026-12-19</text>
+<text class="t" x="60" y="96">合肥：86 个无人机机巢的雪天闭环</text>
+<text class="s" x="60" y="128">12 月 14—16 日首场大范围降雪 · 市应急指挥部依托低空政务“一网统飞”监测调度平台统筹调度 · 示意图 / 非官方发布图</text>
+
+<!-- 四个统计块 -->
+<rect class="box" x="60" y="155" width="200" height="86" rx="12"/>
+<text class="num" x="84" y="200">86</text>
+<text class="s" x="150" y="200">个</text>
+<text class="s" x="84" y="224">统筹调度的无人机机巢</text>
+
+<rect class="box" x="276" y="155" width="200" height="86" rx="12"/>
+<text class="num" x="300" y="200">&lt;30</text>
+<text class="s" x="366" y="200">分钟</text>
+<text class="s" x="300" y="224">D 匝道预警到处置完成</text>
+
+<rect class="box" x="492" y="155" width="200" height="86" rx="12"/>
+<text class="num" x="516" y="200">12-16</text>
+<text class="s" x="516" y="224">凌晨预警桥面逼近冰点</text>
+
+<rect class="box" x="708" y="155" width="200" height="86" rx="12"/>
+<text class="num" x="732" y="200">12-18</text>
+<text class="s" x="732" y="224">15 时启动三级应急响应</text>
+
+<!-- 五步闭环 -->
+<rect class="box" x="60" y="280" width="190" height="92" rx="12"/>
+<text class="k" x="80" y="308">STEP 1</text>
+<text class="h" x="80" y="336">指令下达</text>
+<text class="s" x="80" y="358">平台派单到机巢</text>
+
+<line x1="254" y1="326" x2="280" y2="326" stroke="#141414" stroke-width="2.5"/>
+<polygon points="290,326 280,320 280,332" fill="#141414"/>
+
+<rect class="box" x="294" y="280" width="190" height="92" rx="12"/>
+<text class="k" x="314" y="308">STEP 2</text>
+<text class="h" x="314" y="336">空中排查</text>
+<text class="s" x="314" y="358">全自动应急巡飞</text>
+
+<line x1="488" y1="326" x2="514" y2="326" stroke="#141414" stroke-width="2.5"/>
+<polygon points="524,326 514,320 514,332" fill="#141414"/>
+
+<rect class="box" x="528" y="280" width="190" height="92" rx="12"/>
+<text class="k" x="548" y="308">STEP 3</text>
+<text class="h" x="548" y="336">精准预警</text>
+<text class="s" x="548" y="358">回传实景与测温数据</text>
+
+<line x1="722" y1="326" x2="748" y2="326" stroke="#141414" stroke-width="2.5"/>
+<polygon points="758,326 748,320 748,332" fill="#141414"/>
+
+<rect class="box" x="762" y="280" width="190" height="92" rx="12"/>
+<text class="k" x="782" y="308">STEP 4</text>
+<text class="h" x="782" y="336">地面处置</text>
+<text class="s" x="782" y="358">人员机械精准除冰</text>
+
+<line x1="857" y1="372" x2="857" y2="398" stroke="#141414" stroke-width="2.5"/>
+<polygon points="857,408 851,398 863,398" fill="#141414"/>
+
+<rect class="box" x="762" y="412" width="190" height="92" rx="12"/>
+<text class="k" x="782" y="440">STEP 5</text>
+<text class="h" x="782" y="468">复飞复核</text>
+<text class="s" x="782" y="490">确认处置效果</text>
+
+<!-- 地面力量 -->
+<rect class="box" x="60" y="412" width="660" height="92" rx="12"/>
+<text class="k" x="84" y="440">地面防范（据科技日报）</text>
+<text class="b" x="84" y="468">城乡建设局：264 名应急人员、31 台巡查车、76 台综合除雪车</text>
+<text class="b" x="84" y="490">26 台平地机、7 台装载机 · 公安全力强化易结冰点位巡逻</text>
+
+<!-- 底部说明 -->
+<rect class="box" x="60" y="524" width="1080" height="72" rx="12"/>
+<text class="h" x="84" y="552">读法：机巢是存量设施，不等于 86 架同时升空</text>
+<text class="s" x="84" y="576">关键在闭环与复飞复核；报道未给机巢建设与运维费用、单次任务成本</text>
+
+<text class="s" x="60" y="648">来源：科技日报 2026-12-19（记者王姗姗）· 自绘示意图，非官方流程图；机巢为“全市统筹调度”口径</text>
+</svg>
