@@ -118,6 +118,11 @@ table.specs td.num { white-space: nowrap; font-size: 14px; font-weight: 600; }
 .fig-zoom:hover img, .fig-zoom:focus-visible img { border-color: var(--ink); }
 .fig figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; line-height: 1.6; }
 .fig-download { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.model3d { margin: 16px 0; }
+.model3d .kicker { margin-bottom: 6px; }
+.model3d model-viewer { display: block; width: 100%; height: 420px; border: 1px solid var(--line); background: #f7f6f2; }
+.model3d-cap { font-size: 12.5px; color: var(--muted); margin-top: 6px; line-height: 1.6; }
+@media (max-width: 640px) { .model3d model-viewer { height: 300px; } }
 .lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.86); display: flex; align-items: center; justify-content: center; padding: 24px; }
 .lightbox[hidden] { display: none; }
 .lightbox-inner { max-width: min(1100px, 100%); max-height: 100%; display: flex; flex-direction: column; gap: 10px; }

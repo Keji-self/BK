@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="论文中 eVTOL 固定构型俯视示意与 72 个设计参数分布">
+<style>
+  .bg{fill:#f7f6f2}
+  .t{font:700 30px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .k{font:600 13px 'Consolas','Courier New',monospace;fill:#777;letter-spacing:2px}
+  .s{font:400 13px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#666}
+  .h{font:700 15px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .b{font:400 12.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#555}
+  .box{fill:#fff;stroke:#d8d5cc;stroke-width:1.5}
+  .line{stroke:#e2ded4;stroke-width:1}
+  .skin{fill:#fff;stroke:#141414;stroke-width:2}
+  .skin2{fill:#eeece5;stroke:#141414;stroke-width:2}
+  .blade{stroke:#141414;stroke-width:2.2;stroke-linecap:round}
+  .hub{fill:#141414}
+  .axis{stroke:#e2ded4;stroke-width:1;stroke-dasharray:6 6}
+  .lead{stroke:#141414;stroke-width:1.2}
+  .mk{fill:#141414}
+  .mn{font:700 13px 'Consolas','Courier New',monospace;fill:#fff}
+  .lbl{font:700 14.5px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .num{font:700 16px 'Consolas','Courier New',monospace;fill:#141414}
+  .idx{font:700 16px 'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;fill:#141414}
+  .tot{font:700 15px 'Consolas','Courier New',monospace;fill:#141414}
+</style>
+<rect class="bg" width="1200" height="675"/>
+
+<!-- 标题区 -->
+<text class="k" x="60" y="50">技术与研究 · 2026-12-20 · arXiv:2612.23778</text>
+<text class="t" x="60" y="92">论文里的 eVTOL 长什么样？72 个设计参数都拧在哪</text>
+<text class="s" x="60" y="122">固定构型：机身 + 主翼（带翼梢小翼）+ 平尾 + 垂尾 + 双尾撑上的 2 个升力旋翼 + 2 个前拉螺旋桨 · 依据论文文字描述重绘，非论文原图，不按精确比例</text>
+
+<!-- 俯视图：机头朝右 -->
+<text class="k" x="60" y="152">俯视 · 机头朝右 →</text>
+<line class="axis" x1="60" y1="352" x2="750" y2="352"/>
+
+<!-- 双尾撑 -->
+<rect class="skin" x="170" y="229" width="130" height="12" rx="6"/>
+<rect class="skin" x="170" y="463" width="130" height="12" rx="6"/>
+
+<!-- 平尾 -->
+<rect class="skin" x="136" y="235" width="60" height="234" rx="8"/>
+
+<!-- 机身 -->
+<rect class="skin" x="145" y="328" width="430" height="48" rx="24"/>
+<rect x="505" y="334" width="40" height="18" rx="6" fill="#d8d5cc"/>
+
+<!-- 主翼与翼梢小翼 -->
+<rect class="skin" x="278" y="155" width="104" height="394" rx="16"/>
+<rect class="skin2" x="282" y="140" width="96" height="13" rx="6"/>
+<rect class="skin2" x="282" y="551" width="96" height="13" rx="6"/>
+
+<!-- 垂尾（俯视下贴在机身中线上的细条） -->
+<path d="M152 357 L232 348 L232 358 Z" fill="#141414"/>
+
+<!-- 双尾撑上的 2 个升力旋翼 -->
+<circle class="skin2" cx="250" cy="235" r="36"/>
+<line class="blade" x1="250" y1="235" x2="278" y2="219"/>
+<line class="blade" x1="250" y1="235" x2="222" y2="251"/>
+<line class="blade" x1="250" y1="235" x2="250" y2="267"/>
+<circle class="hub" cx="250" cy="235" r="5"/>
+<circle class="skin2" cx="250" cy="469" r="36"/>
+<line class="blade" x1="250" y1="469" x2="278" y2="485"/>
+<line class="blade" x1="250" y1="469" x2="222" y2="453"/>
+<line class="blade" x1="250" y1="469" x2="250" y2="437"/>
+<circle class="hub" cx="250" cy="469" r="5"/>
+
+<!-- 前拉螺旋桨 ×2 -->
+<circle class="skin" cx="425" cy="285" r="30"/>
+<line class="blade" x1="425" y1="285" x2="451" y2="271"/>
+<line class="blade" x1="425" y1="285" x2="399" y2="299"/>
+<line class="blade" x1="425" y1="285" x2="425" y2="313"/>
+<circle class="hub" cx="425" cy="285" r="4"/>
+<circle class="skin" cx="425" cy="419" r="30"/>
+<line class="blade" x1="425" y1="419" x2="451" y2="433"/>
+<line class="blade" x1="425" y1="419" x2="399" y2="405"/>
+<line class="blade" x1="425" y1="419" x2="425" y2="391"/>
+<circle class="hub" cx="425" cy="419" r="4"/>
+
+<!-- 图上编号与部件名 -->
+<circle class="mk" cx="352" cy="174" r="13"/><text class="mn" x="352" y="179" text-anchor="middle">1</text>
+<text class="lbl" x="374" y="179">主翼</text>
+
+<circle class="mk" cx="166" cy="213" r="13"/><text class="mn" x="166" y="218" text-anchor="middle">2</text>
+<text class="lbl" x="146" y="218" text-anchor="end">平尾</text>
+
+<circle class="mk" cx="245" cy="300" r="13"/><text class="mn" x="245" y="305" text-anchor="middle">3</text>
+<text class="lbl" x="226" y="305" text-anchor="end">垂尾</text>
+<line class="lead" x1="240" y1="312" x2="210" y2="348"/>
+
+<circle class="mk" cx="450" cy="352" r="13"/><text class="mn" x="450" y="357" text-anchor="middle">4</text>
+<text class="lbl" x="450" y="325" text-anchor="middle">机身</text>
+
+<circle class="mk" cx="490" cy="246" r="13"/><text class="mn" x="490" y="251" text-anchor="middle">5</text>
+<text class="lbl" x="508" y="251">前拉桨</text>
+<line class="lead" x1="480" y1="255" x2="449" y2="271"/>
+
+<circle class="mk" cx="250" cy="168" r="13"/><text class="mn" x="250" y="173" text-anchor="middle">6</text>
+<text class="lbl" x="232" y="173" text-anchor="end">升力旋翼</text>
+<line class="lead" x1="250" y1="181" x2="250" y2="197"/>
+
+<!-- 一句话解释（左下） -->
+<rect class="box" x="60" y="572" width="676" height="52" rx="10"/>
+<rect x="60" y="572" width="5" height="52" rx="2" fill="#141414"/>
+<text class="b" x="80" y="594"><tspan font-weight="700" fill="#141414">为什么盯「升阻比」：</tspan>同样电量下，升阻比越高＝越省电、航程越远。</text>
+<text class="b" x="80" y="613">论文报告（数值仿真）：等评估预算下，生成机体平均非定常升阻比 22.76 → 65.25，无风洞 / 试飞。</text>
+
+<!-- 右侧参数面板 -->
+<rect class="box" x="770" y="140" width="380" height="484" rx="14"/>
+<text class="k" x="792" y="170">72 个连续设计参数 · 分到 6 个部件</text>
+<line class="line" x1="792" y1="184" x2="1128" y2="184"/>
+
+<circle class="mk" cx="794" cy="204" r="11"/><text class="mn" x="794" y="208" text-anchor="middle">1</text>
+<text class="idx" x="814" y="209">主翼</text><text class="num" x="1128" y="209" text-anchor="end">27 个</text>
+<text class="b" x="814" y="226">翼展、弦长、后掠、翼梢小翼、翼型、位置</text>
+
+<circle class="mk" cx="794" cy="256" r="11"/><text class="mn" x="794" y="260" text-anchor="middle">2</text>
+<text class="idx" x="814" y="261">平尾</text><text class="num" x="1128" y="261" text-anchor="end">17 个</text>
+<text class="b" x="814" y="278">平面形状、翼型剖面、安装位置</text>
+
+<circle class="mk" cx="794" cy="308" r="11"/><text class="mn" x="794" y="312" text-anchor="middle">3</text>
+<text class="idx" x="814" y="313">垂尾</text><text class="num" x="1128" y="313" text-anchor="end">6 个</text>
+<text class="b" x="814" y="330">平面形状、翼型剖面、安装位置</text>
+
+<circle class="mk" cx="794" cy="360" r="11"/><text class="mn" x="794" y="364" text-anchor="middle">4</text>
+<text class="idx" x="814" y="365">机身</text><text class="num" x="1128" y="365" text-anchor="end">12 个</text>
+<text class="b" x="814" y="382">各段截面宽高、长度、参考位置</text>
+
+<circle class="mk" cx="794" cy="412" r="11"/><text class="mn" x="794" y="416" text-anchor="middle">5</text>
+<text class="idx" x="814" y="417">前拉螺旋桨</text><text class="num" x="1128" y="417" text-anchor="end">5 个</text>
+<text class="b" x="814" y="434">直径、桨距角、安装位置</text>
+
+<circle class="mk" cx="794" cy="464" r="11"/><text class="mn" x="794" y="468" text-anchor="middle">6</text>
+<text class="idx" x="814" y="469">升力旋翼</text><text class="num" x="1128" y="469" text-anchor="end">5 个</text>
+<text class="b" x="814" y="486">直径、桨距角、安装位置</text>
+
+<line class="line" x1="792" y1="502" x2="1128" y2="502"/>
+<text class="tot" x="792" y="528">27 + 17 + 6 + 12 + 5 + 5 = 72</text>
+<text class="b" x="792" y="554">把一架 eVTOL 的外形拆成 72 个可调数字（旋钮）：</text>
+<text class="b" x="792" y="573">每个旋钮管一处尺寸或角度，AI 反复拧这些旋钮，</text>
+<text class="b" x="792" y="592">再用气动估算打分，把高分的形状学下来。</text>
+<text class="s" x="792" y="614">参考构型：主翼 3.98 m²、翼展 5.52 m、展弦比 7.27</text>
+
+<!-- 页脚 -->
+<text class="s" x="60" y="650" font-size="12">来源：arXiv:2612.23778（2026-12-15）第 3.1 节、表 1 与图 3 · 自绘示意图（非论文原图，不按精确比例）</text>
+</svg>
