@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 产业园示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">峰飞绿色航空产业园：昆山淀山湖镇开工</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">聚焦大型电动垂直起降飞行器（eVTOL）研发制造、适航取证与规模化生产 · 据中证网、第一昆山 2026-12-21</text>
+
+  <!-- site plan -->
+  <rect x="60" y="165" width="560" height="360" rx="12" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <text x="84" y="200" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">园区功能分区示意</text>
+  <text x="84" y="224" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">占地约 154 亩 · 建筑面积 10.4 万平方米</text>
+
+  <rect x="84" y="246" width="246" height="120" rx="10" fill="#e8f2ef" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="102" y="278" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">01</text>
+  <text x="102" y="310" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1a2332">研发设计</text>
+  <text x="102" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">综合办公 · 专业实验室</text>
+
+  <rect x="350" y="246" width="246" height="120" rx="10" fill="#e8f2ef" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="368" y="278" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">02</text>
+  <text x="368" y="310" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1a2332">样机试制</text>
+  <text x="368" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">零部件与整机试制</text>
+
+  <rect x="84" y="386" width="246" height="120" rx="10" fill="#fdf1df" stroke="#b45309" stroke-width="1.5"/>
+  <text x="102" y="418" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">03</text>
+  <text x="102" y="450" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1a2332">测试验证</text>
+  <text x="102" y="476" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">整机测试设施</text>
+
+  <rect x="350" y="386" width="246" height="120" rx="10" fill="#fdf1df" stroke="#b45309" stroke-width="1.5"/>
+  <text x="368" y="418" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">04</text>
+  <text x="368" y="450" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1a2332">整机制造</text>
+  <text x="368" y="476" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">复材加工 · 部件装配 · 涂装 · 总装</text>
+
+  <!-- right stats -->
+  <rect x="660" y="165" width="480" height="170" rx="12" fill="#0f766e"/>
+  <text x="688" y="203" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#c9ece6">全部建成后 · 规划年产能</text>
+  <text x="688" y="272" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="62" font-weight="700" fill="#ffffff">2000 架</text>
+  <text x="688" y="306" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#c9ece6">规划产能 ≠ 已建产能或订单；达产时间表未披露</text>
+
+  <rect x="660" y="355" width="230" height="170" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="684" y="390" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">一期投资（据第一昆山）</text>
+  <text x="684" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="44" font-weight="700" fill="#1a2332">约 7 亿元</text>
+  <text x="684" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">项目分两期建设，二期与一期连片</text>
+
+  <rect x="910" y="355" width="230" height="170" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="934" y="390" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">正式开工</text>
+  <text x="934" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="38" font-weight="700" fill="#1a2332">12-21</text>
+  <text x="934" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">昆山市淀山湖镇 · 2026 年</text>
+
+  <!-- bottom timeline -->
+  <rect x="60" y="552" width="1080" height="56" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="86" y="586" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">2021-12 结缘昆山　→　2024 宁德时代战略投资　→　2026-12-21 产业园开工　→　全部建成后规划年产 2000 架</text>
+
+  <text x="60" y="646" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">示意图 / 非官方发布图；园区分区按公开报道文字概括，不按精确比例 · 低空经济日报 · 2026-12-22</text>
+</svg>

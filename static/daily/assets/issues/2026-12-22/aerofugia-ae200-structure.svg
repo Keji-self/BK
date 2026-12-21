@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 机型结构示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">沃飞长空 AE200「八轴内四倾转」结构示意</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">内层 4 个倾转旋翼负责巡航推力，外层 4 个升力旋翼负责垂直升力与冗余 · 俯视示意</text>
+
+  <!-- legend -->
+  <circle cx="930" cy="74" r="9" fill="#0f766e"/>
+  <text x="946" y="79" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">倾转旋翼（T）</text>
+  <circle cx="1060" cy="74" r="9" fill="#b45309"/>
+  <text x="1076" y="79" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">升力旋翼（L）</text>
+
+  <!-- callout inner tilt rotors -->
+  <rect x="60" y="165" width="320" height="104" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="60" y="165" width="6" height="104" rx="3" fill="#0f766e"/>
+  <text x="82" y="194" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">内层 4 个倾转旋翼（T1–T4）</text>
+  <text x="82" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">起降时旋翼朝上 90°；巡航时整体前倾至 0°，</text>
+  <text x="82" y="242" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">像螺旋桨一样提供向前推力，负责巡航效率。</text>
+  <line x1="300" y1="269" x2="470" y2="304" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+  <!-- callout outer lift rotors -->
+  <rect x="820" y="165" width="320" height="104" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="1134" y="165" width="6" height="104" rx="3" fill="#b45309"/>
+  <text x="842" y="194" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">外层 4 个升力旋翼（L1–L4）</text>
+  <text x="842" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">只产生垂直升力，用于起降与悬停；</text>
+  <text x="842" y="242" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">倾转旋翼空中故障时，仍可保障安全着陆。</text>
+  <line x1="900" y1="269" x2="850" y2="304" stroke="#b45309" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+  <!-- aircraft top view -->
+  <!-- tail -->
+  <path d="M 402 330 L 320 322 L 320 338 L 402 344 Z" fill="#dbe6e4" stroke="#1a2332" stroke-width="2"/>
+  <rect x="352" y="300" width="10" height="70" rx="4" fill="#c4d4d1" stroke="#1a2332" stroke-width="1.5"/>
+  <!-- wing -->
+  <rect x="300" y="340" width="600" height="18" rx="9" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <!-- fuselage -->
+  <path d="M 410 345 Q 410 328 430 328 L 820 328 Q 890 328 910 352 Q 890 376 820 376 L 430 376 Q 410 376 410 359 Z" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- cockpit windows -->
+  <path d="M 836 338 Q 858 338 868 350 Q 858 360 836 360 Z" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.5"/>
+  <!-- cabin windows -->
+  <rect x="640" y="341" width="26" height="16" rx="4" fill="#9fc3d8" stroke="#1a2332" stroke-width="1"/>
+  <rect x="676" y="341" width="26" height="16" rx="4" fill="#9fc3d8" stroke="#1a2332" stroke-width="1"/>
+  <rect x="712" y="341" width="26" height="16" rx="4" fill="#9fc3d8" stroke="#1a2332" stroke-width="1"/>
+  <rect x="748" y="341" width="26" height="16" rx="4" fill="#9fc3d8" stroke="#1a2332" stroke-width="1"/>
+
+  <!-- outer lift rotors (amber) -->
+  <g>
+    <circle cx="340" cy="330" r="27" fill="#b45309"/>
+    <circle cx="340" cy="330" r="8" fill="#ffffff"/>
+    <text x="340" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">L1</text>
+    <circle cx="410" cy="330" r="27" fill="#b45309"/>
+    <circle cx="410" cy="330" r="8" fill="#ffffff"/>
+    <text x="410" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">L2</text>
+    <circle cx="790" cy="330" r="27" fill="#b45309"/>
+    <circle cx="790" cy="330" r="8" fill="#ffffff"/>
+    <text x="790" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">L3</text>
+    <circle cx="860" cy="330" r="27" fill="#b45309"/>
+    <circle cx="860" cy="330" r="8" fill="#ffffff"/>
+    <text x="860" y="336" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">L4</text>
+  </g>
+
+  <!-- inner tilt rotors (teal) -->
+  <g>
+    <rect x="458" y="330" width="44" height="12" rx="5" fill="#0b5c56"/>
+    <circle cx="480" cy="318" r="30" fill="#0f766e"/>
+    <circle cx="480" cy="318" r="9" fill="#ffffff"/>
+    <text x="480" y="313" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">T1</text>
+    <path d="M 462 292 Q 492 274 512 296" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+    <path d="M 512 296 L 504 286 L 514 284 Z" fill="#0f766e"/>
+
+    <rect x="540" y="330" width="44" height="12" rx="5" fill="#0b5c56"/>
+    <circle cx="562" cy="318" r="30" fill="#0f766e"/>
+    <circle cx="562" cy="318" r="9" fill="#ffffff"/>
+    <text x="562" y="313" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">T2</text>
+    <path d="M 544 292 Q 574 274 594 296" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+    <path d="M 594 296 L 586 286 L 596 284 Z" fill="#0f766e"/>
+
+    <rect x="628" y="330" width="44" height="12" rx="5" fill="#0b5c56"/>
+    <circle cx="650" cy="318" r="30" fill="#0f766e"/>
+    <circle cx="650" cy="318" r="9" fill="#ffffff"/>
+    <text x="650" y="313" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">T3</text>
+    <path d="M 632 292 Q 662 274 682 296" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+    <path d="M 682 296 L 674 286 L 684 284 Z" fill="#0f766e"/>
+
+    <rect x="710" y="330" width="44" height="12" rx="5" fill="#0b5c56"/>
+    <circle cx="732" cy="318" r="30" fill="#0f766e"/>
+    <circle cx="732" cy="318" r="9" fill="#ffffff"/>
+    <text x="732" y="313" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">T4</text>
+    <path d="M 714 292 Q 744 274 764 296" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+    <path d="M 764 296 L 756 286 L 766 284 Z" fill="#0f766e"/>
+  </g>
+
+  <!-- tilt motion labels -->
+  <text x="600" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e" text-anchor="middle">旋翼倾转：悬停 90°（朝上） → 巡航 0°（朝前）</text>
+  <text x="600" y="438" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">机头方向 →</text>
+
+  <!-- stats cards -->
+  <g>
+    <rect x="60" y="468" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <text x="82" y="498" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">机长（官网口径）</text>
+    <text x="82" y="542" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">9.9 m</text>
+
+    <rect x="324" y="468" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <text x="346" y="498" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">翼展（官网口径）</text>
+    <text x="346" y="542" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">15 m</text>
+
+    <rect x="588" y="468" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <text x="610" y="498" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">座级（官网设计目标）</text>
+    <text x="610" y="542" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">4–6 座</text>
+
+    <rect x="852" y="468" width="288" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <text x="874" y="498" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">设计航程 · 设计巡航速度</text>
+    <text x="874" y="542" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1a2332">200 km · 230 km/h</text>
+  </g>
+
+  <text x="60" y="620" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸；依据沃飞长空官网与公开报道文字参数绘制，旋翼位置与外形仅作示意，不按精确比例。</text>
+  <text x="1140" y="648" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-22</text>
+</svg>

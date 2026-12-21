@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 课程示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">三种构型：起降与巡航怎么分工？</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">第 2 周「构型与物理」第 2 课 · 复合翼：多一副机翼换来什么 · 与今日 AE200 倾转旋翼对照</text>
+
+  <!-- column 1: multirotor -->
+  <rect x="60" y="160" width="330" height="362" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="84" y="182" width="96" height="28" rx="14" fill="#e9e3d6"/>
+  <text x="132" y="201" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654" text-anchor="middle">多旋翼</text>
+  <text x="84" y="236" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">昨天：亿航 EH216-S / 小鹏汇天 X2</text>
+  <!-- icon -->
+  <rect x="194" y="292" width="62" height="26" rx="10" fill="#1a2332"/>
+  <line x1="194" y1="305" x2="150" y2="278" stroke="#1a2332" stroke-width="3"/>
+  <line x1="256" y1="305" x2="300" y2="278" stroke="#1a2332" stroke-width="3"/>
+  <line x1="194" y1="305" x2="150" y2="332" stroke="#1a2332" stroke-width="3"/>
+  <line x1="256" y1="305" x2="300" y2="332" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="142" cy="272" r="18" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="308" cy="272" r="18" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="142" cy="338" r="18" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="308" cy="338" r="18" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <text x="84" y="398" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">同一套旋翼：既升又推</text>
+  <text x="84" y="426" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">前飞靠整机前倾，旋翼拉力分出</text>
+  <text x="84" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">向上升力与向前推力。</text>
+  <text x="84" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">结构简单、易取证；航程短。</text>
+
+  <!-- column 2: compound wing -->
+  <rect x="435" y="160" width="330" height="362" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="459" y="182" width="96" height="28" rx="14" fill="#0f766e"/>
+  <text x="507" y="201" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">复合翼</text>
+  <text x="459" y="236" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">昨日：峰飞 V2000EM</text>
+  <!-- icon: wing + lift rotors + pushers -->
+  <rect x="490" y="306" width="220" height="16" rx="8" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <rect x="560" y="292" width="80" height="44" rx="16" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="520" cy="280" r="15" fill="#b45309"/>
+  <circle cx="520" cy="280" r="5" fill="#ffffff"/>
+  <circle cx="560" cy="278" r="15" fill="#b45309"/>
+  <circle cx="560" cy="278" r="5" fill="#ffffff"/>
+  <circle cx="640" cy="278" r="15" fill="#b45309"/>
+  <circle cx="640" cy="278" r="5" fill="#ffffff"/>
+  <circle cx="680" cy="280" r="15" fill="#b45309"/>
+  <circle cx="680" cy="280" r="5" fill="#ffffff"/>
+  <!-- pusher props at rear -->
+  <rect x="468" y="304" width="16" height="20" rx="4" fill="#0f766e"/>
+  <line x1="468" y1="302" x2="468" y2="326" stroke="#0f766e" stroke-width="4"/>
+  <text x="474" y="352" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#0b5c56">推进桨</text>
+  <text x="490" y="352" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#8a4a08">垂直升力旋翼（仅起降）</text>
+  <text x="459" y="398" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">两套装置：起降与巡航分家</text>
+  <text x="459" y="426" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">起降：专用升力旋翼工作；</text>
+  <text x="459" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">巡航：机翼产生升力 + 螺旋桨推进。</text>
+  <text x="459" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0b5c56">多一副机翼和一套升力旋翼：航程更长，</text>
+  <text x="459" y="503" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0b5c56">代价是重量与阻力。</text>
+
+  <!-- column 3: tilt rotor -->
+  <rect x="810" y="160" width="330" height="362" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <rect x="834" y="182" width="96" height="28" rx="14" fill="#b45309"/>
+  <text x="882" y="201" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">倾转旋翼</text>
+  <text x="834" y="236" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">今日：沃飞长空 AE200</text>
+  <!-- icon: wing + 4 tilt rotors with arrows -->
+  <rect x="870" y="306" width="210" height="16" rx="8" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <rect x="935" y="292" width="80" height="44" rx="16" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="900" cy="284" r="17" fill="#0f766e"/>
+  <circle cx="900" cy="284" r="5" fill="#ffffff"/>
+  <circle cx="940" cy="282" r="17" fill="#0f766e"/>
+  <circle cx="940" cy="282" r="5" fill="#ffffff"/>
+  <circle cx="1010" cy="282" r="17" fill="#0f766e"/>
+  <circle cx="1010" cy="282" r="5" fill="#ffffff"/>
+  <circle cx="1050" cy="284" r="17" fill="#0f766e"/>
+  <circle cx="1050" cy="284" r="5" fill="#ffffff"/>
+  <path d="M 876 258 Q 900 240 924 258" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M 930 256 L 922 246 L 932 244 Z" fill="#0f766e"/>
+  <path d="M 1026 256 Q 1050 238 1074 256" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M 1080 254 L 1072 244 L 1082 242 Z" fill="#0f766e"/>
+  <text x="834" y="352" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#0b5c56">同一套旋翼整体倾转 90° → 0°</text>
+  <text x="834" y="398" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">复用旋翼：省掉升力旋翼</text>
+  <text x="834" y="426" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">起降时旋翼朝上，巡航时前倾</text>
+  <text x="834" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">当螺旋桨；AE200 另保留外层</text>
+  <text x="834" y="470" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">4 副升力旋翼兜底。</text>
+  <text x="834" y="503" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#8a4a08">代价：倾转机构与控制更复杂。</text>
+
+  <!-- bottom formula band -->
+  <rect x="60" y="548" width="1080" height="54" rx="10" fill="#1a2332"/>
+  <text x="600" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" text-anchor="middle" fill="#ffffff">多旋翼 = 1 人干 2 份活　｜　复合翼 = 2 人各干 1 件事　｜　倾转旋翼 = 同 1 拨人换姿势继续干</text>
+
+  <text x="60" y="640" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">示意图 / 非厂商图纸，不按精确比例 · 低空经济日报 · 2026-12-22</text>
+</svg>

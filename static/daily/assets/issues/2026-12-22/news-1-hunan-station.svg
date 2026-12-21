@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 场景示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">湖南低空驿站：楼顶飞、楼下卖、远程管</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">长沙试点「空地共生」站点：楼顶标准化无人机起降平台 + 楼下便利店 · 据湖南日报 2026-12-21</text>
+
+  <!-- building -->
+  <rect x="90" y="350" width="360" height="210" rx="4" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <rect x="78" y="330" width="384" height="22" rx="4" fill="#1a2332"/>
+  <!-- rooftop pad -->
+  <rect x="130" y="296" width="300" height="34" rx="8" fill="#dbe6e4" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="280" y="318" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0b5c56" text-anchor="middle">标准化无人机起降平台 · 停靠 / 换电</text>
+  <!-- drone -->
+  <g>
+    <rect x="242" y="228" width="76" height="18" rx="8" fill="#1a2332"/>
+    <line x1="242" y1="237" x2="204" y2="212" stroke="#1a2332" stroke-width="3"/>
+    <line x1="318" y1="237" x2="356" y2="212" stroke="#1a2332" stroke-width="3"/>
+    <line x1="204" y1="212" x2="176" y2="212" stroke="#1a2332" stroke-width="3"/>
+    <line x1="356" y1="212" x2="384" y2="212" stroke="#1a2332" stroke-width="3"/>
+    <ellipse cx="172" cy="212" rx="30" ry="6" fill="#0f766e"/>
+    <ellipse cx="388" cy="212" rx="30" ry="6" fill="#0f766e"/>
+    <rect x="260" y="246" width="40" height="30" rx="4" fill="#fde9c8" stroke="#b45309" stroke-width="2"/>
+    <line x1="280" y1="246" x2="280" y2="256" stroke="#b45309" stroke-width="2"/>
+    <text x="280" y="266" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#8a4a08" text-anchor="middle">货箱</text>
+  </g>
+  <!-- route arrow -->
+  <path d="M 390 150 Q 520 130 600 160" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M 600 160 L 588 148 L 602 144 Z" fill="#0f766e"/>
+  <text x="500" y="145" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0b5c56" text-anchor="middle">沿预设航线飞往目的地</text>
+
+  <!-- shop floor -->
+  <rect x="120" y="376" width="150" height="38" rx="4" fill="#fde9c8" stroke="#b45309" stroke-width="1.5"/>
+  <text x="195" y="401" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#8a4a08" text-anchor="middle">楼下便利店</text>
+  <rect x="132" y="436" width="70" height="102" rx="3" fill="#e9e3d6" stroke="#1a2332" stroke-width="1.5"/>
+  <rect x="230" y="436" width="70" height="102" rx="3" fill="#e9e3d6" stroke="#1a2332" stroke-width="1.5"/>
+  <rect x="330" y="436" width="86" height="102" rx="3" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <text x="373" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">玻璃门店</text>
+  <text x="373" y="504" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472" text-anchor="middle">店员经培训</text>
+  <text x="373" y="522" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472" text-anchor="middle">兼职交接货箱</text>
+
+  <!-- station manager -->
+  <circle cx="280" cy="386" r="12" fill="#0f766e"/>
+  <text x="300" y="391" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">站长 ×1 · 现场值守</text>
+  <line x1="280" y1="372" x2="280" y2="340" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- remote monitor center -->
+  <rect x="640" y="170" width="480" height="176" rx="12" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <text x="664" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#1a2332">40 公里外 · 运营监控中心</text>
+  <text x="664" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">1 名超视距安全员远程管飞 ·「智航云擎」平台</text>
+  <!-- screen -->
+  <rect x="664" y="242" width="220" height="84" rx="6" fill="#132b2a"/>
+  <polyline points="678,300 712,282 746,292 782,266 818,278 856,258" fill="none" stroke="#5eead4" stroke-width="2.5"/>
+  <circle cx="782" cy="266" r="5" fill="#fde9c8"/>
+  <text x="680" y="316" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#99f6e4">实时位置 · 航线轨迹 · 电量 · 机载画面</text>
+  <text x="904" y="262" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">每次起飞指令</text>
+  <text x="904" y="282" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">经多轮核验</text>
+  <!-- link line -->
+  <line x1="560" y1="276" x2="640" y2="250" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="600" y="248" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#0b5c56" text-anchor="middle">远程</text>
+  <text x="600" y="264" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#0b5c56" text-anchor="middle">监控</text>
+
+  <!-- staff cards -->
+  <g>
+    <rect x="640" y="366" width="480" height="60" rx="8" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <circle cx="668" cy="396" r="8" fill="#0f766e"/>
+    <text x="690" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">超视距安全员 ×1（40 km 外）</text>
+    <text x="690" y="413" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">远程监控飞行状态、核验起飞指令</text>
+
+    <rect x="640" y="436" width="480" height="60" rx="8" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <circle cx="668" cy="466" r="8" fill="#b45309"/>
+    <text x="690" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">视距内安全员 ×1（片区机动）</text>
+    <text x="690" y="483" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">巡护多个站点，处理突发状况</text>
+
+    <rect x="640" y="506" width="480" height="60" rx="8" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+    <circle cx="668" cy="536" r="8" fill="#1a2332"/>
+    <text x="690" y="532" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">飞手 · 站长门槛</text>
+    <text x="690" y="553" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">须持 CAAC 无人机执照，新人 1–2 个月跟岗实训，故障处置是考核重点</text>
+  </g>
+
+  <!-- bottom status band -->
+  <rect x="60" y="592" width="1080" height="44" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="80" y="619" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">已试点运行：长沙月亮岛、砂之船　｜　将试运行：大泽湖、永旺梦乐城　｜　在建：郴州首批 10 个　｜　仍处测试迭代阶段</text>
+
+  <text x="60" y="656" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">示意图 / 非官方发布图 · 低空经济日报 · 2026-12-22</text>
+</svg>
