@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 报道要点示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">低空经济「收敛」：载人取证预期推迟，行业转入长跑</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">据经济观察报 2026-12-21 报道整理 · 报道属受访者访谈与趋势判断，未逐一列出企业名单</text>
+
+  <!-- timeline -->
+  <rect x="60" y="176" width="1080" height="150" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="84" y="210" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">预期时间表：从「适航大年」到「五年甚至更久」</text>
+  <line x1="120" y1="268" x2="1080" y2="268" stroke="#1a2332" stroke-width="2"/>
+  <!-- earlier expectation -->
+  <circle cx="260" cy="268" r="9" fill="#aab3ad"/>
+  <text x="260" y="246" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#5b6472" text-anchor="middle">2021 年前后</text>
+  <text x="260" y="298" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">不少整机厂预计「两三年拿证」</text>
+  <!-- hoped year -->
+  <circle cx="560" cy="268" r="10" fill="#b45309"/>
+  <text x="560" y="246" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">2026</text>
+  <text x="560" y="298" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">一度被称为「适航大年」</text>
+  <!-- delayed -->
+  <circle cx="900" cy="268" r="10" fill="#0f766e"/>
+  <text x="900" y="246" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle">2028 年或更晚</text>
+  <text x="900" y="298" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">多家整机厂推迟载人机型取证计划</text>
+
+  <!-- three cards -->
+  <rect x="60" y="352" width="340" height="190" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="60" y="352" width="6" height="190" rx="3" fill="#0f766e"/>
+  <text x="86" y="386" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">整机厂：取证节奏放缓</text>
+  <text x="86" y="418" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">多家整机厂把载人机型取证计划</text>
+  <text x="86" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">推迟至 2028 年甚至更晚；</text>
+  <text x="86" y="466" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">受访者用「收敛」形容行业变化。</text>
+  <text x="86" y="508" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#0f766e">态度：不是下一个风口，而是下一代交通基础设施</text>
+
+  <rect x="430" y="352" width="340" height="190" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="456" y="386" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">商业化：还要再等几年</text>
+  <text x="456" y="418" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">一些业内人士认为，低空经济要</text>
+  <text x="456" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">实现大规模商业运营，可能还得</text>
+  <text x="456" y="466" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">等五年，甚至更久。</text>
+  <text x="456" y="508" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b45309">拿证只是上半场：还要起降场、运行许可与订单</text>
+
+  <rect x="800" y="352" width="340" height="190" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="826" y="386" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">投资人：从追热点到看兑现</text>
+  <text x="826" y="418" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">赶热点的投资人减少；留下者更</text>
+  <text x="826" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">关心取证把握、量产交付、按时</text>
+  <text x="826" y="466" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">交货与持续运营能力。</text>
+  <text x="826" y="508" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#0f766e">有团队和 PPT、没产品，已很难融到钱</text>
+
+  <text x="60" y="590" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非官方发布图；资料来源为经济观察网 2026-12-21 报道，时间线仅作定性示意。</text>
+  <text x="1140" y="648" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-23</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 事件示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">Eve 工程原型首次完成「升力 → 机翼升力」全过渡</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">8 次渐进试飞中的最后一次达到 85 节（约 157 km/h）· 未载人 · 按 Eve 新闻稿重绘，非原图</text>
+
+  <!-- Phase 1 -->
+  <rect x="60" y="170" width="330" height="270" rx="12" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <text x="84" y="204" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">① 垂直起飞 / 悬停</text>
+  <text x="84" y="230" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">8 个专用升力旋翼朝上托举</text>
+  <!-- aircraft icon: hover -->
+  <rect x="120" y="292" width="210" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <rect x="190" y="284" width="70" height="30" rx="10" fill="#ffffff" stroke="#1a2332" stroke-width="1.5"/>
+  <g fill="#0f766e">
+    <circle cx="130" cy="272" r="9"/><circle cx="160" cy="272" r="9"/><circle cx="190" cy="272" r="9"/><circle cx="220" cy="272" r="9"/>
+    <circle cx="250" cy="272" r="9"/><circle cx="280" cy="272" r="9"/><circle cx="310" cy="272" r="9"/><circle cx="340" cy="272" r="9"/>
+  </g>
+  <text x="84" y="370" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">8 个升力旋翼 + 尾部 1 个推进螺旋桨</text>
+  <text x="84" y="396" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">机翼此时不承担主要升力</text>
+
+  <!-- arrow -->
+  <line x1="392" y1="305" x2="432" y2="305" stroke="#1a2332" stroke-width="2.5"/>
+  <path d="M 432 305 L 420 296 L 420 314 Z" fill="#1a2332"/>
+
+  <!-- Phase 2 -->
+  <rect x="435" y="170" width="330" height="270" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="459" y="204" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">② 过渡加速</text>
+  <text x="459" y="230" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">尾部推进螺旋桨加速，</text>
+  <text x="459" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">升力逐步从旋翼转交给机翼</text>
+  <!-- aircraft icon: transition -->
+  <rect x="500" y="310" width="200" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <path d="M 500 317 Q 500 298 530 298 L 670 298 Q 720 298 740 317 Q 720 336 670 336 L 530 336 Q 500 336 500 317 Z" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <circle cx="740" cy="317" r="10" fill="#b45309"/>
+  <g fill="#0f766e">
+    <circle cx="510" cy="278" r="8"/><circle cx="540" cy="278" r="8"/><circle cx="570" cy="278" r="8"/><circle cx="600" cy="278" r="8"/>
+    <circle cx="630" cy="278" r="8"/><circle cx="660" cy="278" r="8"/><circle cx="690" cy="278" r="8"/><circle cx="542" cy="352" r="8"/>
+  </g>
+  <text x="459" y="398" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">速度越高，升力旋翼所需推力越小</text>
+
+  <!-- arrow -->
+  <line x1="767" y1="305" x2="807" y2="305" stroke="#1a2332" stroke-width="2.5"/>
+  <path d="M 807 305 L 795 296 L 795 314 Z" fill="#1a2332"/>
+
+  <!-- Phase 3 -->
+  <rect x="810" y="170" width="330" height="270" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="834" y="204" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">③ 机翼升力巡航</text>
+  <text x="834" y="230" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">飞控自动关闭 8 个升力旋翼</text>
+  <!-- aircraft icon: cruise -->
+  <path d="M 900 306 Q 900 284 936 284 L 1010 284 Q 1050 284 1075 304 Q 1050 324 1010 324 L 936 324 Q 900 324 900 306 Z" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <rect x="915" y="272" width="150" height="10" rx="5" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.2"/>
+  <circle cx="1075" cy="304" r="11" fill="#b45309"/>
+  <path d="M 1075 294 L 1075 290 M 1075 318 L 1075 322" stroke="#b45309" stroke-width="2"/>
+  <g fill="#aab3ad">
+    <circle cx="920" cy="277" r="5"/><circle cx="945" cy="277" r="5"/><circle cx="970" cy="277" r="5"/><circle cx="995" cy="277" r="5"/>
+    <circle cx="1020" cy="277" r="5"/><circle cx="1045" cy="277" r="5"/><circle cx="930" cy="252" r="5"/><circle cx="980" cy="252" r="5"/>
+  </g>
+  <text x="834" y="370" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">85 节 ≈ 157 km/h，仅靠机翼维持平飞</text>
+  <text x="834" y="396" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">降落前旋翼自动重启，再垂直着陆</text>
+
+  <!-- stats cards -->
+  <rect x="60" y="474" width="252" height="104" rx="10" fill="#0f766e"/>
+  <text x="82" y="506" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#c9ece6">全过渡速度</text>
+  <text x="82" y="548" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#ffffff">85 节</text>
+  <text x="82" y="570" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#c9ece6">约 157 km/h</text>
+
+  <rect x="324" y="474" width="252" height="104" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="346" y="506" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">过渡试飞进度</text>
+  <text x="346" y="548" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">8 架次</text>
+  <text x="346" y="570" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">渐进难度试飞最后一次</text>
+
+  <rect x="588" y="474" width="252" height="104" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="610" y="506" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">符合性原型机计划</text>
+  <text x="610" y="548" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">6 架 · 2027</text>
+  <text x="610" y="570" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">载人首飞预期 2027 下半年</text>
+
+  <rect x="852" y="474" width="288" height="104" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="874" y="506" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">认证目标（企业口径）</text>
+  <text x="874" y="548" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">2028 年底</text>
+  <text x="874" y="570" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">原计划 2026 年，两度推迟</text>
+
+  <text x="60" y="620" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 按 Eve 官方新闻稿（2026-12-22）与 Air Data News 报道重绘，非原图；机身与旋翼仅作示意。</text>
+  <text x="1140" y="648" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-23</text>
+</svg>

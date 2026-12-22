@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 每日一课示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">倾转旋翼、升力＋巡航、复合翼：三套构型对照</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">同一问题：起降时升力从哪来、巡航时推力从哪来、多带了哪套结构 · 示意图 / 非厂商图纸，不按精确比例</text>
+
+  <!-- Column 1: Tiltrotor Joby S4 -->
+  <rect x="60" y="160" width="340" height="380" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="60" y="160" width="340" height="52" rx="12" fill="#0f766e"/>
+  <text x="84" y="194" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#ffffff">倾转旋翼 · Joby S4</text>
+  <!-- tiltrotor diagram: fixed wing + 6 tilting propellers -->
+  <rect x="120" y="282" width="220" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <path d="M 130 289 Q 130 258 175 258 L 285 258 Q 330 258 340 289 Q 330 320 285 320 L 175 320 Q 130 320 130 289 Z" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <path d="M 330 276 L 360 268 L 360 282 Z" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.2"/>
+  <g>
+    <circle cx="150" cy="264" r="18" fill="#0f766e"/><circle cx="150" cy="264" r="6" fill="#ffffff"/>
+    <circle cx="192" cy="264" r="18" fill="#0f766e"/><circle cx="192" cy="264" r="6" fill="#ffffff"/>
+    <circle cx="234" cy="264" r="18" fill="#0f766e"/><circle cx="234" cy="264" r="6" fill="#ffffff"/>
+    <circle cx="276" cy="264" r="18" fill="#0f766e"/><circle cx="276" cy="264" r="6" fill="#ffffff"/>
+    <circle cx="356" cy="248" r="18" fill="#0f766e"/><circle cx="356" cy="248" r="6" fill="#ffffff"/>
+    <circle cx="356" cy="310" r="18" fill="#0f766e"/><circle cx="356" cy="310" r="6" fill="#ffffff"/>
+  </g>
+  <path d="M 150 240 Q 168 220 190 238" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <path d="M 190 238 L 181 228 L 191 226 Z" fill="#b45309"/>
+  <text x="84" y="360" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">6 个旋翼整体倾转：起降朝上、</text>
+  <text x="84" y="384" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">巡航前倾变成推进器。</text>
+  <text x="84" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">1 名飞行员 + 4 名乘客</text>
+  <text x="84" y="438" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">标称巡航最高约 320 km/h</text>
+  <text x="84" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">标称航程约 161 km</text>
+  <text x="84" y="502" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">省：一排只用于起降的升力旋翼</text>
+  <text x="84" y="524" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">难：倾转机构、动力分配与过渡控制</text>
+
+  <!-- Column 2: Lift + Cruise Eve -->
+  <rect x="430" y="160" width="340" height="380" rx="12" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <rect x="430" y="160" width="340" height="52" rx="12" fill="#1a2332"/>
+  <text x="454" y="194" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#ffffff">升力＋巡航 · Eve</text>
+  <!-- lift+cruise diagram: fixed wing + 8 lift rotors + pusher -->
+  <rect x="490" y="282" width="220" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <path d="M 500 289 Q 500 258 545 258 L 655 258 Q 700 258 710 289 Q 700 320 655 320 L 545 320 Q 500 320 500 289 Z" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <circle cx="700" cy="289" r="9" fill="#b45309"/>
+  <g fill="#0f766e">
+    <circle cx="516" cy="264" r="11"/><circle cx="542" cy="264" r="11"/><circle cx="568" cy="264" r="11"/><circle cx="594" cy="264" r="11"/>
+    <circle cx="620" cy="264" r="11"/><circle cx="646" cy="264" r="11"/><circle cx="672" cy="264" r="11"/><circle cx="546" cy="314" r="11"/>
+  </g>
+  <text x="454" y="360" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">8 个升力旋翼只管起降，</text>
+  <text x="454" y="384" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">尾部 1 个推进螺旋桨管前飞。</text>
+  <text x="454" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">2026-12-22 完成首次全过渡</text>
+  <text x="454" y="438" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">85 节（约 157 km/h）时机翼接管升力</text>
+  <text x="454" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">8 个升力旋翼自动关停</text>
+  <text x="454" y="502" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">不用倾转，结构更简单</text>
+  <text x="454" y="524" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">代价：8 副升力旋翼巡航时用不着还得带着</text>
+
+  <!-- Column 3: Compound wing M1 -->
+  <rect x="800" y="160" width="340" height="380" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <rect x="800" y="160" width="340" height="52" rx="12" fill="#b45309"/>
+  <text x="824" y="194" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#ffffff">复合翼 · 御风未来 M1</text>
+  <!-- compound wing: fixed wing + 16 lift + 4 pushers -->
+  <rect x="860" y="282" width="220" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <path d="M 870 289 Q 870 258 915 258 L 1025 258 Q 1070 258 1080 289 Q 1070 320 1025 320 L 915 320 Q 870 320 870 289 Z" fill="#ffffff" stroke="#1a2332" stroke-width="1.8"/>
+  <g fill="#b45309">
+    <circle cx="880" cy="250" r="8"/><circle cx="904" cy="250" r="8"/><circle cx="928" cy="250" r="8"/><circle cx="952" cy="250" r="8"/>
+    <circle cx="976" cy="250" r="8"/><circle cx="1000" cy="250" r="8"/><circle cx="1024" cy="250" r="8"/><circle cx="1048" cy="250" r="8"/>
+    <circle cx="880" cy="330" r="8"/><circle cx="904" cy="330" r="8"/><circle cx="928" cy="330" r="8"/><circle cx="952" cy="330" r="8"/>
+    <circle cx="976" cy="330" r="8"/><circle cx="1000" cy="330" r="8"/><circle cx="1024" cy="330" r="8"/><circle cx="1048" cy="330" r="8"/>
+  </g>
+  <g fill="#0f766e">
+    <circle cx="915" cy="289" r="12"/><circle cx="985" cy="289" r="12"/>
+  </g>
+  <text x="824" y="360" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">16 个垂起旋翼 + 4 个前拉旋翼，</text>
+  <text x="824" y="384" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">两套装置各干一件事。</text>
+  <text x="824" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">5 座 · 最大起飞重量 2.5 吨</text>
+  <text x="824" y="438" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">设计航程 250 km · 巡航 200 km/h</text>
+  <text x="824" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">货运型 M1B 已获型号合格证受理</text>
+  <text x="824" y="502" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">20 副旋翼提供冗余，控制相对简单</text>
+  <text x="824" y="524" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309">代价：多带 16 副只用起降的升力旋翼</text>
+
+  <!-- bottom takeaway -->
+  <rect x="60" y="558" width="1080" height="72" rx="10" fill="#e8f2ef" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="600" y="590" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0b5c56" text-anchor="middle">口诀：多旋翼「一套硬扛」 · 复合翼「两套分工」 · 倾转旋翼「同一套换姿势」</text>
+  <text x="600" y="616" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654" text-anchor="middle">构型没有绝对先进，只看航程、速度、载重、取证周期与成本哪个更匹配场景</text>
+
+  <text x="60" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">示意图 / 非厂商图纸，不按精确比例 · 低空经济日报 · 2026-12-23</text>
+</svg>
