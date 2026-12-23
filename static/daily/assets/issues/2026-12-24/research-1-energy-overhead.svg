@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 研究结构示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">越挤越费电：空域冲突避让的能耗开销</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">按论文摘要重绘，非原图 · arXiv:2604.06093（2026-04，ICNS 2026 接收）</text>
+
+  <!-- left: pipeline -->
+  <rect x="60" y="162" width="500" height="340" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="84" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">仿真怎么算</text>
+
+  <rect x="84" y="216" width="452" height="58" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="100" y="240" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1a2332">① 交通仿真：10–60 架航空器同时飞行</text>
+  <text x="100" y="262" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">统计约 71,767 段扇区内的航路片段</text>
+
+  <path d="M 310 274 L 310 292" stroke="#0f766e" stroke-width="2"/>
+  <path d="M 302 286 L 310 294 L 318 286" fill="none" stroke="#0f766e" stroke-width="2"/>
+
+  <rect x="84" y="296" width="452" height="58" rx="8" fill="#fbf3e6" stroke="#f0d9b5" stroke-width="1"/>
+  <text x="100" y="320" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1a2332">② 战术冲突避让：Modified Voltage Potential 算法</text>
+  <text x="100" y="342" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a5a12">为了保持安全间隔，飞机要改速、改向 → 多耗电</text>
+
+  <path d="M 310 354 L 310 372" stroke="#0f766e" stroke-width="2"/>
+  <path d="M 302 366 L 310 374 L 318 366" fill="none" stroke="#0f766e" stroke-width="2"/>
+
+  <rect x="84" y="376" width="452" height="58" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="100" y="400" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1a2332">③ 物理功率模型：折算避让带来的能量开销</text>
+  <text x="100" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">另建机器学习模型，在任务开始前估计开销与不确定性上界</text>
+
+  <rect x="84" y="448" width="452" height="40" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.2"/>
+  <text x="310" y="473" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" text-anchor="middle">结论：常规情况开销小，但极端情况要留冗余能量</text>
+
+  <!-- right: distribution chart -->
+  <rect x="584" y="162" width="556" height="340" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="608" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">避让带来的能量开销（占航段能耗比例）</text>
+
+  <!-- axis -->
+  <line x1="650" y1="470" x2="1090" y2="470" stroke="#1a2332" stroke-width="1.5"/>
+  <text x="650" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">0%</text>
+  <text x="1085" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">比例越高，越费电</text>
+
+  <!-- bars: baseline scale 0-50% mapped 650..1060 (8.2 px per %) -->
+  <rect x="660" y="330" width="30" height="140" rx="4" fill="#0f766e"/>
+  <text x="675" y="320" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e" text-anchor="middle">中位数</text>
+  <text x="675" y="302" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332" text-anchor="middle">&lt; 1.5%</text>
+
+  <rect x="800" y="300" width="30" height="170" rx="4" fill="#b45309"/>
+  <text x="815" y="290" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">95 分位</text>
+  <text x="815" y="272" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332" text-anchor="middle">3.84–5.3%</text>
+
+  <rect x="940" y="250" width="30" height="220" rx="4" fill="#8a5a12"/>
+  <text x="955" y="240" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#8a5a12" text-anchor="middle">最高密度尾部</text>
+  <text x="955" y="222" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332" text-anchor="middle">最高 44%</text>
+
+  <rect x="640" y="228" width="480" height="40" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="880" y="253" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" text-anchor="middle">建议：预留 4–5% 能量余量，可覆盖绝大多数战术避让场景</text>
+
+  <!-- bottom strip -->
+  <rect x="60" y="526" width="1080" height="60" rx="10" fill="#fbf3e6" stroke="#f0d9b5" stroke-width="1"/>
+  <text x="600" y="551" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332" text-anchor="middle">给新人的一句话：标称航程里要扣掉的不只是「飞过去」的电，还有避让、绕飞、等待与安全余量</text>
+  <text x="600" y="573" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">这是仿真研究（基于物理功率模型 + 交通仿真），不是试飞数据；预印本，经 ICNS 2026 接收</text>
+
+  <text x="60" y="620" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 按论文摘要（arXiv:2604.06093）重绘，非原图；数值均取自论文摘要，条形高度仅作示意。</text>
+  <text x="1140" y="648" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-24</text>
+</svg>

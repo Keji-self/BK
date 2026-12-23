@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 运营与基础设施</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">长沙月亮岛 EH216-S 试验首飞：把「路—场—网—人」跑一遍</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">2026-12-21 至 12-23 · 长沙低空集团 × 贵旅通航 × 亿航智能 · 月亮岛城市空中交通示范中心</text>
+
+  <!-- left: flight profile -->
+  <rect x="60" y="168" width="530" height="340" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="84" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">12 月 23 日上午 10 时的飞行剖面（据现场报道）</text>
+
+  <!-- ground -->
+  <circle cx="200" cy="430" r="62" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="200" y="424" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" text-anchor="middle">25 m × 25 m</text>
+  <text x="200" y="444" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472" text-anchor="middle">蓝色起降圈</text>
+
+  <!-- trajectory path -->
+  <path d="M 200 430 C 200 330 300 270 420 280 C 500 287 520 330 500 360 C 480 392 420 400 380 380 C 330 355 300 390 200 430" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <circle cx="200" cy="430" r="7" fill="#0f766e"/>
+  <circle cx="330" cy="272" r="6" fill="#b45309"/>
+  <circle cx="480" cy="340" r="6" fill="#b45309"/>
+
+  <text x="250" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">① 垂直爬升 → ② 悬停与航线飞行 → ③ 垂直着陆</text>
+  <text x="250" y="274" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">试验载体：EH216-S 双座无人驾驶载人 eVTOL</text>
+  <text x="250" y="294" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">已取得型号合格证（TC）、生产许可证（PC）、标准适航证（AC）</text>
+
+  <rect x="84" y="452" width="482" height="40" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="100" y="477" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">验证目标：场地 · 空域 · 通信 · 气象 · 应急处置的「路—场—网—人」协同</text>
+
+  <!-- right: infrastructure cards -->
+  <rect x="614" y="168" width="526" height="140" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="614" y="168" width="6" height="140" rx="3" fill="#0f766e"/>
+  <text x="640" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">湘江低空公共航路：总长约 117 公里</text>
+  <text x="640" y="228" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">跨长沙、湘潭、岳阳三市，依托水系布局；月亮岛 2 公里试验段已建成。</text>
+  <text x="640" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">全国首条载人载物融合的低空公共航路（据长沙低空集团口径）。</text>
+  <text x="640" y="284" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">起降点 = 示范中心 + 低空驿站（月亮岛、大泽湖海归小镇、砂之船奥莱）</text>
+
+  <rect x="614" y="324" width="526" height="184" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="640" y="358" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">感知设施：数据接入长沙市低空智能网联系统</text>
+  <rect x="640" y="374" width="150" height="44" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="715" y="401" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">1.4G 专网</text>
+  <rect x="802" y="374" width="150" height="44" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="877" y="401" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">5G-A 通感一体</text>
+  <rect x="964" y="374" width="150" height="44" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="1039" y="401" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">识别防护</text>
+  <rect x="640" y="430" width="150" height="44" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="715" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">电磁监测</text>
+  <rect x="802" y="430" width="150" height="44" rx="8" fill="#f2f7f5" stroke="#cfe0dc" stroke-width="1"/>
+  <text x="877" y="457" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332" text-anchor="middle">全域气象监测</text>
+  <rect x="964" y="430" width="150" height="44" rx="8" fill="#fbf3e6" stroke="#f0d9b5" stroke-width="1"/>
+  <text x="1039" y="451" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a5a12" text-anchor="middle">下一步：运行规范</text>
+  <text x="1039" y="466" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a5a12" text-anchor="middle">逐级测试</text>
+
+  <!-- bottom strip -->
+  <rect x="60" y="530" width="1080" height="58" rx="10" fill="#fbf3e6" stroke="#f0d9b5" stroke-width="1"/>
+  <text x="600" y="556" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332" text-anchor="middle">场景顺序（据长沙低空集团）：文旅观光 → 洲岛接驳与多景区联动 → 应急与公共服务 → 日常通勤与跨市短途</text>
+  <text x="600" y="577" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">先测设备、跑顺场地、管住空域，按运行规范逐级验证，不把一次试验飞行当成常态化运营</text>
+
+  <text x="60" y="620" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非官方发布图；依据潇湘晨报·晨视频 2026-12-23 报道（腾讯新闻转载）整理，非厂商图纸、不按精确比例。</text>
+  <text x="1140" y="648" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-24</text>
+</svg>
