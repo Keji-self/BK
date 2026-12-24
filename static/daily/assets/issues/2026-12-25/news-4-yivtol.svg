@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 国际动态</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">YIVTOL S-ZERO：超轻型单座电动垂直起降飞行器交付阿联酋</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">12 月 23 日宣布交付 LOOTAH Robotics 并完成首飞，同步签署独家分销协议</text>
+
+  <!-- front view schematic -->
+  <circle cx="160" cy="330" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="160" cy="330" r="6" fill="#0f766e"/>
+  <circle cx="228" cy="242" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="228" cy="242" r="6" fill="#0f766e"/>
+  <circle cx="372" cy="242" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="372" cy="242" r="6" fill="#0f766e"/>
+  <circle cx="440" cy="330" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="440" cy="330" r="6" fill="#0f766e"/>
+  <circle cx="228" cy="448" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="228" cy="448" r="6" fill="#0f766e"/>
+  <circle cx="372" cy="448" r="30" fill="#0f766e" opacity="0.2" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="372" cy="448" r="6" fill="#0f766e"/>
+  <!-- arms -->
+  <line x1="160" y1="330" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <line x1="440" y1="330" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <line x1="228" y1="242" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <line x1="372" y1="242" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <line x1="228" y1="448" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <line x1="372" y1="448" x2="300" y2="350" stroke="#1a2332" stroke-width="3"/>
+  <!-- seat and pilot -->
+  <rect x="270" y="316" width="60" height="66" rx="14" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="300" cy="296" r="16" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <!-- skids -->
+  <line x1="220" y1="500" x2="220" y2="410" stroke="#1a2332" stroke-width="2.5"/>
+  <line x1="380" y1="500" x2="380" y2="410" stroke="#1a2332" stroke-width="2.5"/>
+  <line x1="196" y1="500" x2="404" y2="500" stroke="#1a2332" stroke-width="3"/>
+  <text x="300" y="528" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654" text-anchor="middle">超轻型 · 单座 · 纯电多旋翼（布局仅作示意）</text>
+
+  <!-- flow boxes -->
+  <rect x="580" y="170" width="560" height="88" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <circle cx="614" cy="214" r="17" fill="#0f766e"/>
+  <text x="614" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="646" y="204" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">交付首架</text>
+  <text x="646" y="230" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">向阿联酋 LOOTAH Robotics 交付首架 S-ZERO</text>
+  <text x="646" y="248" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">随交付提供飞行操作、安全程序与维护培训</text>
+
+  <rect x="580" y="270" width="560" height="88" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <circle cx="614" cy="314" r="17" fill="#0f766e"/>
+  <text x="614" y="320" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="646" y="304" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">阿联酋首飞</text>
+  <text x="646" y="330" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">在阿联酋完成首飞；报道未说明飞行地点、时长与高度</text>
+  <text x="646" y="348" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">未宣称已取得广泛的运营批准</text>
+
+  <rect x="580" y="370" width="560" height="88" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <circle cx="614" cy="414" r="17" fill="#0f766e"/>
+  <text x="614" y="420" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="646" y="404" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">独家分销协议</text>
+  <text x="646" y="430" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">同步签署独家分销协议，条款细节与期限未披露</text>
+  <text x="646" y="448" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">定价与后续交付时间表亦未披露</text>
+
+  <rect x="580" y="470" width="560" height="88" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <circle cx="614" cy="514" r="17" fill="#b45309"/>
+  <text x="614" y="520" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="646" y="504" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#1a2332">本地化与标准沟通</text>
+  <text x="646" y="530" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">计划设立本地品牌展厅，并与民航当局沟通超轻型标准、</text>
+  <text x="646" y="548" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">飞行安全与认证批准</text>
+
+  <text x="60" y="626" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非官方发布图，按 Sector Briefing 等 2026-12-23 报道重绘，非现场照片；外观与布局仅作示意、不按精确比例。</text>
+  <text x="1140" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 产业动态</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">先舟科技 XZ-1000：大型固定翼货运无人机下线</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">山东枣庄薛城低空经济动力谷首架总装下线 · 面向支线航空物流 · 俯视示意</text>
+
+  <!-- aircraft top view: nose right -->
+  <text x="562" y="168" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e" text-anchor="middle">翼展 14.8 米（企业口径）</text>
+  <!-- wing -->
+  <rect x="530" y="180" width="28" height="248" rx="8" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <!-- tail stabilizer -->
+  <rect x="272" y="262" width="24" height="84" rx="6" fill="#cfe0dc" stroke="#1a2332" stroke-width="2"/>
+  <!-- fuselage -->
+  <path d="M 300 292 Q 300 278 322 278 L 720 278 Q 800 286 852 304 Q 800 322 720 330 L 322 330 Q 300 330 300 316 Z" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- cargo hold -->
+  <rect x="392" y="290" width="112" height="28" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <!-- cockpit -->
+  <path d="M 784 292 Q 812 296 830 304 Q 812 312 784 316 Z" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <!-- tail boom link -->
+  <path d="M 300 304 L 284 304" stroke="#1a2332" stroke-width="2.5"/>
+
+  <text x="448" y="354" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">货舱：载重 1000 kg（企业口径）</text>
+  <text x="860" y="308" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e">机头方向 →</text>
+  <text x="700" y="354" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">机长 11.6 米 · 最大起飞重量 3.5 吨 · 下一步全机联调联试</text>
+  <text x="120" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#8a919c">固定翼布局与外形仅作示意、不按精确比例</text>
+
+  <!-- stat cards -->
+  <rect x="60" y="416" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="82" y="446" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">最大起飞重量（企业）</text>
+  <text x="82" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="27" font-weight="700" fill="#1a2332">3.5 吨</text>
+
+  <rect x="324" y="416" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="346" y="446" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">载重（企业口径）</text>
+  <text x="346" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="27" font-weight="700" fill="#1a2332">1000 kg</text>
+
+  <rect x="588" y="416" width="252" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="610" y="446" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">航程（企业口径）</text>
+  <text x="610" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="27" font-weight="700" fill="#1a2332">1000 km</text>
+
+  <rect x="852" y="416" width="288" height="96" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="874" y="446" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">起降距离 / 时速（企业）</text>
+  <text x="874" y="486" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#1a2332">50–80 m · 250 km/h</text>
+
+  <!-- cluster card -->
+  <rect x="60" y="526" width="1080" height="88" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="60" y="526" width="6" height="88" rx="3" fill="#0f766e"/>
+  <text x="86" y="556" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1a2332">薛城集群：园区 970 亩 · 150 天建成 3 万㎡ 定制厂房 · 航景创新、金朋达、协氢睿飞等 10 家链上企业</text>
+  <text x="86" y="584" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">2026 年 1–9 月低空经济产业链企业营收 4.98 亿元 · 获批 1299 平方公里通航飞行空域 · 省级 3.2 亿元专项债（枢纽基地项目）</text>
+
+  <text x="60" y="638" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸，外形与布局仅作示意、不按精确比例；参数均为企业口径（据大众日报 2026-12-24 报道），下线后下一步为全机联调联试。</text>
+  <text x="1140" y="658" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>

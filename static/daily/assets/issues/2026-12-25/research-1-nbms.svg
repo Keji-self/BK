@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 技术研究</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">nBMS：给 eVTOL 算电量的脉冲神经网络结构示意</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">按论文文字重绘的结构示意，非原图（arXiv:2609.13506，2026-09，单作者预印本）</text>
+
+  <!-- flow: input -->
+  <rect x="60" y="170" width="300" height="150" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="60" y="170" width="6" height="150" rx="3" fill="#9fc3d8"/>
+  <text x="86" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" letter-spacing="1">输入</text>
+  <text x="86" y="232" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">电芯电压 / 电流等时序数据</text>
+  <text x="86" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">公开 22 节电芯飞行数据集</text>
+  <text x="86" y="282" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">另做汽车数据交叉校验</text>
+
+  <!-- arrow 1 -->
+  <path d="M 366 245 L 396 245" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M 396 239 L 408 245 L 396 251 Z" fill="#0f766e"/>
+
+  <!-- flow: spiking front-end -->
+  <rect x="414" y="170" width="372" height="150" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="414" y="170" width="6" height="150" rx="3" fill="#0f766e"/>
+  <text x="440" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" letter-spacing="1">脉冲前端</text>
+  <text x="440" y="232" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">delta + population 编码器</text>
+  <text x="440" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">→ 二阶 sigma-delta 脉冲层</text>
+  <text x="440" y="288" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">把连续测量转成脉冲，事件驱动、只做加法</text>
+
+  <!-- arrow 2 -->
+  <path d="M 792 245 L 822 245" stroke="#0f766e" stroke-width="2.5"/>
+  <path d="M 822 239 L 834 245 L 822 251 Z" fill="#0f766e"/>
+
+  <!-- flow: output -->
+  <rect x="840" y="170" width="300" height="150" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="840" y="170" width="6" height="150" rx="3" fill="#b45309"/>
+  <text x="866" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#b45309" letter-spacing="1">输出</text>
+  <text x="866" y="232" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">rate-accumulator 读出</text>
+  <text x="866" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">→ 电量状态（SoC）估计</text>
+  <text x="866" y="288" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">统计脉冲率，零密集乘累加</text>
+
+  <!-- stat cards -->
+  <rect x="60" y="350" width="252" height="130" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="82" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">模型参数量</text>
+  <text x="82" y="428" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1a2332">34,433</text>
+  <text x="82" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">个 int16 参数</text>
+
+  <rect x="324" y="350" width="252" height="130" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="346" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">每步运算（对比 LSTM）</text>
+  <text x="346" y="428" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1a2332">3,500 加法</text>
+  <text x="346" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">LSTM 需 67,700 次乘累加</text>
+
+  <rect x="588" y="350" width="252" height="130" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="610" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">电量估计误差 RMSE</text>
+  <text x="610" y="428" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1a2332">2.45%</text>
+  <text x="610" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">微调 LSTM 基线 1.74%</text>
+
+  <rect x="852" y="350" width="288" height="130" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="874" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">每次推理能耗</text>
+  <text x="874" y="428" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1a2332">1.30 μJ</text>
+  <text x="874" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">0.5 Hz 任务节奏下平均 0.65 μW</text>
+
+  <!-- deployment strip -->
+  <rect x="60" y="496" width="1080" height="92" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="60" y="496" width="6" height="92" rx="3" fill="#0f766e"/>
+  <text x="86" y="524" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1a2332">部署与验证：车规 Artix-7 FPGA</text>
+  <text x="86" y="550" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">block-RAM 占用 87% · 50 MHz 时序收敛 · 在 491 步真实飞行片段上逐位复现冻结定点参考</text>
+  <text x="86" y="574" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">传感器噪声下性能退化速度比 adaptive LIF 慢 1.6 倍</text>
+
+  <text x="60" y="626" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：按论文摘要与正文文字重绘，非原图（论文许可非 CC，不转载原图）；预印本、单作者、未装机试飞、未经同行评议。</text>
+  <text x="1140" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 公司动态</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">福生航空 Sparrow-X2：医疗救援构型订单要点</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">2 架 / 3000 万元采购合同 · 原发报道标注为商业广告资讯，参数为企业口径</text>
+
+  <!-- side view aircraft -->
+  <text x="300" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e" text-anchor="middle">倾转复合翼 · 无需跑道垂直起降（企业口径）</text>
+  <!-- rotor discs -->
+  <ellipse cx="236" cy="238" rx="58" ry="9" fill="#0f766e" opacity="0.22" stroke="#0f766e" stroke-width="1.5"/>
+  <ellipse cx="424" cy="238" rx="58" ry="9" fill="#0f766e" opacity="0.22" stroke="#0f766e" stroke-width="1.5"/>
+  <line x1="236" y1="238" x2="236" y2="290" stroke="#1a2332" stroke-width="3"/>
+  <line x1="424" y1="238" x2="424" y2="290" stroke="#1a2332" stroke-width="3"/>
+  <!-- wing -->
+  <rect x="188" y="288" width="284" height="14" rx="7" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <!-- fuselage -->
+  <path d="M 172 344 Q 172 310 214 310 L 404 310 Q 458 320 484 344 Q 458 368 404 378 L 214 378 Q 172 378 172 344 Z" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- cockpit window -->
+  <path d="M 420 322 Q 448 330 464 344 Q 448 358 420 366 Z" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.5"/>
+  <!-- modular cabin -->
+  <rect x="232" y="320" width="118" height="48" rx="8" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <rect x="284" y="328" width="14" height="32" rx="2" fill="#0f766e"/>
+  <rect x="275" y="337" width="32" height="14" rx="2" fill="#0f766e"/>
+  <!-- tail -->
+  <line x1="172" y1="344" x2="128" y2="344" stroke="#1a2332" stroke-width="2.5"/>
+  <rect x="120" y="304" width="14" height="40" rx="4" fill="#cfe0dc" stroke="#1a2332" stroke-width="1.5"/>
+  <ellipse cx="118" cy="344" rx="9" ry="36" fill="#b45309" opacity="0.22" stroke="#b45309" stroke-width="1.5"/>
+  <!-- skids -->
+  <line x1="200" y1="404" x2="200" y2="378" stroke="#1a2332" stroke-width="2.5"/>
+  <line x1="420" y1="404" x2="420" y2="378" stroke="#1a2332" stroke-width="2.5"/>
+  <line x1="180" y1="404" x2="440" y2="404" stroke="#1a2332" stroke-width="3"/>
+  <text x="300" y="436" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654" text-anchor="middle">模块化客舱：可搭载移动 CT、ECMO 等，患者体征实时回传（企业口径）</text>
+
+  <!-- order cards -->
+  <rect x="640" y="170" width="240" height="112" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="662" y="200" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">订单数量</text>
+  <text x="662" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">2 架</text>
+  <text x="662" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">2026-12-20 武汉签约</text>
+
+  <rect x="900" y="170" width="240" height="112" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="922" y="200" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">采购合同金额</text>
+  <text x="922" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">3000 万元</text>
+  <text x="922" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">企业口径</text>
+
+  <rect x="640" y="298" width="240" height="112" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="662" y="328" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">标准座位</text>
+  <text x="662" y="372" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">6–8 座</text>
+  <text x="662" y="396" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">企业口径</text>
+
+  <rect x="900" y="298" width="240" height="112" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="922" y="328" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#5b6472">综合续航</text>
+  <text x="922" y="372" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">1200 km</text>
+  <text x="922" y="396" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">企业口径 · 未说明动力形式</text>
+
+  <!-- caveat strip -->
+  <rect x="60" y="462" width="1080" height="126" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="60" y="462" width="6" height="126" rx="3" fill="#b45309"/>
+  <text x="86" y="494" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">注意证据等级</text>
+  <text x="86" y="520" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">· 原发报道（中国经济新闻网）标注「商业广告资讯」；金额、架数、每小时救援成本约为医用直升机 1/3–1/4、40 余项知识产权均为企业口径。</text>
+  <text x="86" y="544" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">· 「最大载重 2.7 吨、综合续航 1200 公里」未说明是纯电还是混动；未披露型号合格证与生产许可证进展，也未说明是否已试飞。</text>
+  <text x="86" y="568" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">· 可核实的只有签约时间（2026-12-20）、双方名称与架数，需等局方公告或第三方核实。</text>
+
+  <text x="60" y="624" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸，按中国经济新闻网 2026-12-20 商业广告资讯重绘，非现场照片；外观与布局仅作示意、不按精确比例。</text>
+  <text x="1140" y="652" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>

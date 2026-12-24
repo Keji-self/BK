@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 政策解读</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">民航局新版规章与三部管理程序：2027 年 1 月 1 日施行</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">适航审定、国籍登记、实名登记与运行合格审定同步换版 · 要点整理</text>
+
+  <!-- timeline card -->
+  <rect x="60" y="160" width="420" height="430" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="86" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">关键时间节点</text>
+  <line x1="104" y1="232" x2="104" y2="560" stroke="#0f766e" stroke-width="3"/>
+
+  <circle cx="104" cy="240" r="8" fill="#0f766e"/>
+  <text x="128" y="238" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">2026-11 修改决定公布</text>
+  <text x="128" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">民航局发布 CCAR-21、CCAR-45 修改决定</text>
+
+  <circle cx="104" cy="312" r="8" fill="#0f766e"/>
+  <text x="128" y="310" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">2027-01-01 新版规章施行</text>
+  <text x="128" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">CCAR-21/45 修改、三部 AP 与 CCAR-135/136 同日施行</text>
+
+  <circle cx="104" cy="386" r="8" fill="#b45309"/>
+  <text x="128" y="384" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">2027-05-31 国籍登记延续截止</text>
+  <text x="128" y="406" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">2027-01-01 前颁发的国籍登记证书须申请延续</text>
+
+  <circle cx="104" cy="460" r="8" fill="#b45309"/>
+  <text x="128" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">2027-06-30 多项过渡节点</text>
+  <text x="128" y="480" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">旧国籍登记证书到期；已实名登记无人机完成首次信息确认；</text>
+  <text x="128" y="498" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">旧运行合格证换发截止</text>
+
+  <circle cx="104" cy="536" r="8" fill="#1a2332"/>
+  <text x="128" y="534" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">2027-07-01 旧运行合格证失效</text>
+  <text x="128" y="556" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">须在此前完成换发</text>
+
+  <!-- what changed card -->
+  <rect x="500" y="160" width="640" height="256" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="500" y="160" width="6" height="256" rx="3" fill="#0f766e"/>
+  <text x="528" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">改了什么（CCAR-21 等）</text>
+  <text x="528" y="232" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 中型、大型民用无人驾驶航空器纳入适航许可管理</text>
+  <text x="528" y="262" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 生产许可证申请人须在中国境内依法设立，住所或主要经营场所</text>
+  <text x="542" y="282" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">具备主要生产设施</text>
+  <text x="528" y="312" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 取消个人自制实验类适航证，改申特许飞行证</text>
+  <text x="528" y="342" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 适航证自签发之日起至次年 12 月 31 日有效，届满前至少 30 日</text>
+  <text x="542" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">申请续期，证面加二维码、定期校验</text>
+  <text x="528" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 特许飞行证申请须先完成国籍登记或临时登记</text>
+
+  <!-- supporting docs card -->
+  <rect x="500" y="432" width="640" height="158" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="500" y="432" width="6" height="158" rx="3" fill="#b45309"/>
+  <text x="528" y="466" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">配套文件（均 2027-01-01 起施行）</text>
+  <text x="528" y="496" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">AP-21-51R2《民用航空器适航批准和管理程序》</text>
+  <text x="528" y="518" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">AP-45-01R7《民用航空器国籍登记和民用无人驾驶航空器实名登记管理程序》</text>
+  <text x="528" y="540" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">AP-55-01R2《民用航空油料供应企业适航批准书合格审定程序》</text>
+  <text x="528" y="562" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">CCAR-135《小型商业运输运营人运行合格审定规则》</text>
+  <text x="528" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#3d4654">CCAR-136《商业非运输运营人运行合格审定规则》</text>
+
+  <text x="60" y="626" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非官方发布图，依据民航局 2026-11 公告与通航圈 2026-12-22 报道整理；已实名登记无人机所有者须在 2027-06-30 前完成首次信息确认，具体以局方原文为准。</text>
+  <text x="1140" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>

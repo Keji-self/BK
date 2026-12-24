@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 入门课程</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="28" font-weight="700" fill="#1a2332">电池能量与推重比：两个最基本的直觉</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">用沃兰特 VE25-100 的 2500 公斤最大起飞重量做算例 · 假设值演示，非厂商数据</text>
+
+  <!-- left card: battery energy -->
+  <rect x="60" y="160" width="520" height="312" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="60" y="160" width="6" height="312" rx="3" fill="#b45309"/>
+  <text x="88" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">① 电池能量 = 电池重量 × 比能</text>
+  <text x="88" y="234" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">假设 A：电池占最大起飞重量 25% = 625 kg</text>
+  <text x="88" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">　　　625 kg × 250 Wh/kg ≈ 156 kWh</text>
+  <text x="88" y="296" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">假设 B：电池占 20% = 500 kg</text>
+  <text x="88" y="322" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">　　　500 kg × 200 Wh/kg ≈ 100 kWh</text>
+
+  <!-- stacked weight bar: 2500 kg mapped to 420px -->
+  <rect x="88" y="360" width="84" height="28" fill="#0f766e"/>
+  <rect x="172" y="360" width="105" height="28" fill="#b45309"/>
+  <rect x="277" y="360" width="231" height="28" fill="#cfe0dc"/>
+  <text x="130" y="410" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#1a2332" text-anchor="middle">商载 500 kg</text>
+  <text x="224" y="428" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#1a2332" text-anchor="middle">电池 20–30%</text>
+  <text x="392" y="410" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#1a2332" text-anchor="middle">机身、电机、航电、乘员等</text>
+  <text x="88" y="456" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#5b6472">整条 = 最大起飞重量 2500 kg（官网），商载只占五分之一</text>
+
+  <!-- right card: thrust to weight -->
+  <rect x="600" y="160" width="540" height="312" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="600" y="160" width="6" height="312" rx="3" fill="#0f766e"/>
+  <text x="628" y="196" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#1a2332">② 推重比 = 总推力 ÷ 重力</text>
+  <text x="628" y="234" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">重力 G = 2500 kg × 9.8 m/s² ≈ 24,500 N</text>
+  <text x="628" y="264" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">推重比 1.2 → 总推力 ≈ 29,400 N</text>
+  <text x="628" y="294" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">8 个升力旋翼均分 → 每桨约 3,675 N（约 3.7 千牛）</text>
+  <line x1="628" y1="326" x2="1112" y2="326" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="628" y="356" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e" font-weight="700">推重比必须大于 1 才能离地，</text>
+  <text x="628" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#0f766e" font-weight="700">余量用来爬升与机动。</text>
+  <text x="628" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">余量越大 → 电机与电池越重 → 挤占商载与航程。</text>
+  <text x="628" y="444" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654">设计是在「起得来」与「带得多、飞得远」之间找平衡。</text>
+
+  <!-- reading strip -->
+  <rect x="60" y="486" width="1080" height="112" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="60" y="486" width="6" height="112" rx="3" fill="#0f766e"/>
+  <text x="86" y="516" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">怎么读</text>
+  <text x="86" y="542" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 最大起飞重量 2500 公斤里包含电池、机身、电机、乘员与货物；商载 500 公斤只是其中五分之一（官网参数）。</text>
+  <text x="86" y="566" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 1 千瓦时 = 1 度电；电池比能越高，同样重量能存的电越多——它是整机重量的最大变数之一。</text>
+  <text x="86" y="590" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13.5" fill="#3d4654">· 以上电池占比与比能均为教学假设，不是厂商数据；真实值需查厂商披露或论文。</text>
+
+  <text x="60" y="628" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸，假设值仅作教学演示；2500 公斤最大起飞重量、500 公斤商载取自沃兰特航空官网，8 个升力旋翼据 LAE 目录。</text>
+  <text x="1140" y="654" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-25</text>
+</svg>
