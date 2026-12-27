@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 参数核对示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">三套 X3-F 数字，哪一套能自己算通？</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">用「航程 ÷ 速度 = 所需航时」做一次量纲自检：20 分钟航时最多能飞多远</text>
+
+  <!-- row A: official -->
+  <rect x="60" y="160" width="1080" height="120" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="60" y="160" width="8" height="120" rx="4" fill="#0f766e"/>
+  <text x="90" y="192" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#0f766e">A · 民航局专用条件征求意见稿（2025-03-17）</text>
+  <text x="90" y="222" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">最大航程 20 km · 最大航时 20 min · 不可超越速度 72 km/h · 最大起飞重量 880 kg</text>
+  <text x="90" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">自检：72 km/h × 20 min = 24 km ≥ 20 km —— 三个数字互相自洽，留了余量。</text>
+
+  <!-- row B: encyclopedia -->
+  <rect x="60" y="300" width="1080" height="106" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="60" y="300" width="8" height="106" rx="4" fill="#b45309"/>
+  <text x="90" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#b45309">B · 百科词条口径</text>
+  <text x="90" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">续航约 25 分钟 · 最大设计飞行高度 1000 米 · 最大设计飞行速度 130 km/h</text>
+  <text x="90" y="388" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">自检：130 km/h × 25 min = 54 km，与 A 的 20 km 差 2.7 倍；且 1000 米与「120 米离地高度」口径不同。</text>
+
+  <!-- row C: media -->
+  <rect x="60" y="426" width="1080" height="106" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <rect x="60" y="426" width="8" height="106" rx="4" fill="#b45309"/>
+  <text x="90" y="458" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#b45309">C · 媒体转述口径（2025-10 转科技媒体）</text>
+  <text x="90" y="488" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">X3-F 航程 500 公里 · 最高时速 360 公里 · 六轴六桨双涵道</text>
+  <text x="90" y="514" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#3d4654">自检：500 km ÷ 360 km/h ≈ 83 分钟，远超 20 分钟航时上限；该 500 km 恰是全倾转 A868 的目标航程。</text>
+
+  <!-- verdict -->
+  <rect x="60" y="552" width="1080" height="72" rx="12" fill="#f2efe6" stroke="#1a2332" stroke-width="1.5"/>
+  <text x="90" y="582" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">结论：引用 A 组数字，并把 B、C 标成企业或媒体口径</text>
+  <text x="90" y="608" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">示意图 / 非厂商图纸；仅演示「航程 ÷ 速度 ≤ 航时」这一条量纲自检，不重算厂商数据、不做性能评价。</text>
+  <text x="1140" y="656" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-28</text>
+</svg>

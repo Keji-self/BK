@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#faf8f3"/>
+  <text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="2" fill="#0f766e">LOW-ALTITUDE DAILY · 机型结构示意</text>
+  <text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">小鹏汇天 X3-F「陆地航母」：陆行体 + 飞行体的分体式结构</text>
+  <text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">飞行体：6 电机 6 定桨距螺旋桨、差动转速转向、双人座舱；机臂与桨叶可折叠，收进陆行体收纳舱</text>
+
+  <!-- ground vehicle -->
+  <rect x="70" y="185" width="470" height="245" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="90" y="212" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">陆行体（母舰）：三轴六轮 · 800V 碳化硅增程</text>
+  <rect x="110" y="238" width="330" height="104" rx="20" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <rect x="205" y="262" width="140" height="56" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="275" y="296" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e" text-anchor="middle">收纳舱</text>
+  <rect x="146" y="230" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <rect x="146" y="330" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <rect x="262" y="230" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <rect x="262" y="330" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <rect x="378" y="230" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <rect x="378" y="330" width="26" height="20" rx="5" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.2"/>
+  <text x="275" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654" text-anchor="middle">综合续航超 1000 公里（CLTC，企业口径）· 可为飞行体补能 5–6 次</text>
+  <text x="275" y="414" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">按国家汽车强制性标准申报公告认证（陆行体另有流程）</text>
+
+  <!-- separation arrows -->
+  <line x1="552" y1="268" x2="636" y2="268" stroke="#b45309" stroke-width="3"/>
+  <path d="M 636 268 l -14 -8 l 0 16 z" fill="#b45309"/>
+  <line x1="636" y1="348" x2="552" y2="348" stroke="#b45309" stroke-width="3"/>
+  <path d="M 552 348 l 14 -8 l 0 16 z" fill="#b45309"/>
+  <text x="594" y="240" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">分离</text>
+  <text x="594" y="380" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">结合</text>
+  <text x="594" y="306" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">一键自动</text>
+  <text x="594" y="326" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472" text-anchor="middle">约 5 分钟</text>
+
+  <!-- flight module -->
+  <rect x="650" y="185" width="490" height="245" rx="12" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="670" y="212" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">飞行体 X3-F：俯视示意</text>
+  <rect x="770" y="268" width="220" height="62" rx="30" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+  <circle cx="828" cy="299" r="17" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.5"/>
+  <circle cx="872" cy="299" r="17" fill="#9fc3d8" stroke="#1a2332" stroke-width="1.5"/>
+  <text x="850" y="305" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#1a2332" text-anchor="middle">双座</text>
+  <line x1="806" y1="268" x2="806" y2="214" stroke="#1a2332" stroke-width="3"/>
+  <line x1="880" y1="268" x2="880" y2="206" stroke="#1a2332" stroke-width="3"/>
+  <line x1="954" y1="268" x2="954" y2="214" stroke="#1a2332" stroke-width="3"/>
+  <line x1="806" y1="330" x2="806" y2="384" stroke="#1a2332" stroke-width="3"/>
+  <line x1="880" y1="330" x2="880" y2="392" stroke="#1a2332" stroke-width="3"/>
+  <line x1="954" y1="330" x2="954" y2="384" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="806" cy="204" r="21" fill="#0f766e"/>
+  <path d="M 806 183 l 0 42 M 785 204 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="880" cy="196" r="21" fill="#0f766e"/>
+  <path d="M 880 175 l 0 42 M 859 196 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="954" cy="204" r="21" fill="#0f766e"/>
+  <path d="M 954 183 l 0 42 M 933 204 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="806" cy="394" r="21" fill="#0f766e"/>
+  <path d="M 806 373 l 0 42 M 785 394 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="880" cy="402" r="21" fill="#0f766e"/>
+  <path d="M 880 381 l 0 42 M 859 402 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="954" cy="394" r="21" fill="#0f766e"/>
+  <path d="M 954 373 l 0 42 M 933 394 l 42 0" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="1046" cy="252" r="26" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="1046" cy="348" r="26" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="1078" y="246" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b45309">可反转涵道</text>
+  <text x="1078" y="262" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b45309">（企业口径）</text>
+  <text x="880" y="424" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#3d4654" text-anchor="middle">6 电机 6 定桨距螺旋桨；靠螺旋桨差动转速控制方向（专用条件征求意见稿口径）</text>
+
+  <!-- legend -->
+  <circle cx="700" cy="252" r="9" fill="#0f766e"/>
+  <text x="716" y="257" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">升力与推进螺旋桨（6 副）</text>
+  <circle cx="700" cy="276" r="9" fill="#9fc3d8"/>
+  <text x="716" y="281" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">座舱 / 车轮</text>
+
+  <!-- stats -->
+  <rect x="60" y="452" width="258" height="98" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="80" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">展开外形尺寸</text>
+  <text x="80" y="516" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#1a2332">6834×6340×1923 mm</text>
+  <text x="80" y="540" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">长 × 宽 × 高</text>
+
+  <rect x="348" y="452" width="258" height="98" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="368" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">全折叠收纳尺寸</text>
+  <text x="368" y="516" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#1a2332">2934×1777×1312 mm</text>
+  <text x="368" y="540" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">可固定在陆行体收纳舱</text>
+
+  <rect x="636" y="452" width="258" height="98" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="656" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">最大起飞重量</text>
+  <text x="656" y="516" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">880 kg</text>
+  <text x="656" y="540" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">专用条件征求意见函口径：不超过 960 kg</text>
+
+  <rect x="924" y="452" width="216" height="98" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+  <text x="944" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">最大航程 / 航时</text>
+  <text x="944" y="516" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">20 km · 20 min</text>
+  <text x="944" y="540" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">不可超越速度 72 km/h</text>
+
+  <text x="60" y="596" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸，旋翼与涵道位置仅作示意、不按精确比例；参数取自民航局《X3-F 型航空器专用条件征求意见稿》（2025-03-17）与</text>
+  <text x="60" y="616" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">《关于就 X3-F 型航空器专用条件征求意见的函》；陆行体续航与补能次数为企业口径。限昼间目视条件飞行，私人娱乐与飞行培训用，不用于商业载客。</text>
+  <text x="1140" y="656" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-28</text>
+</svg>

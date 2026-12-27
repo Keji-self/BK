@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f3"/>
+<text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">LOW-ALTITUDE DAILY · 公司</text>
+<text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">蜻蜓翼行 QT2000：倾转过渡试飞完成，同步完成数千万元 Pre-A+ 轮</text>
+<text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">纯电版目标巡航 240 km/h、目标航程 200 km；增程版目标巡航 350 km/h、目标航程 1000 km（均为企业口径）</text>
+<rect x="60" y="160" width="344" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">本轮融资</text>
+<text x="80" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">Pre-A+ 轮</text>
+<text x="80" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">数千万元（企业口径）</text>
+<rect x="428" y="160" width="344" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="448" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">纯电版目标巡航</text>
+<text x="448" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">240 km/h</text>
+<text x="448" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">目标航程 200 km</text>
+<rect x="796" y="160" width="344" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="816" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">增程版目标巡航</text>
+<text x="816" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">350 km/h</text>
+<text x="816" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">目标航程 1000 km</text>
+<rect x="60" y="300" width="560" height="240" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">倾转过渡的三段构型</text>
+<rect x="80" y="356" width="156" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="94" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">垂直起降</text>
+<text x="94" y="404" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">旋翼提供悬停推力</text>
+<text x="94" y="423" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">推力矢量朝上</text>
+<line x1="236" y1="402" x2="250" y2="402" stroke="#b45309" stroke-width="3"/>
+<path d="M 250 402 l -12 -7 l 0 14 z" fill="#b45309"/>
+<rect x="262" y="356" width="156" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="276" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">倾转过渡</text>
+<text x="276" y="404" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">机臂与旋翼倾转</text>
+<text x="276" y="423" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">推力矢量前移</text>
+<line x1="418" y1="402" x2="432" y2="402" stroke="#b45309" stroke-width="3"/>
+<path d="M 432 402 l -12 -7 l 0 14 z" fill="#b45309"/>
+<rect x="444" y="356" width="156" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="458" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">巡航前飞</text>
+<text x="458" y="404" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">前飞为主</text>
+<text x="458" y="423" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">推力以水平为主</text>
+<rect x="644" y="300" width="496" height="240" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="664" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">读法与边界</text>
+<text x="664" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">事件</text>
+<text x="725" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">2026-12-27 完成倾转过渡试飞，同日宣布 Pre-A+ 轮融资</text>
+<text x="664" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">双路线</text>
+<text x="725" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">纯电与增程两套动力方案并行推进</text>
+<text x="664" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">口径</text>
+<text x="725" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">速度与航程均为目标值，不是实测数据</text>
+<text x="664" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">待验证</text>
+<text x="725" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">未见取证节点与交付时间表</text>
+<text x="60" y="596" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">注：示意图 / 非厂商图纸，按 36氪硬氪 2026-12-27 与大广网同日报道重绘；巡航速度、航程与融资额均为企业口径，节点位置与比例仅作示意、不按精确比例。</text>
+<text x="1140" y="660" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-28</text>
+</svg>
