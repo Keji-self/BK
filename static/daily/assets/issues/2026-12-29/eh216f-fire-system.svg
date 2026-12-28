@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f3"/>
+<text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">今日机型 · 亿航 EH216-F（消防版）</text>
+<text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">一箱溶剂、一次喷射：EH216-F 的灭火能力怎么读</text>
+<text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">官网产品参数与第三方机型库口径并列；示意图 / 非厂商图纸，数值不是火场实测</text>
+<rect x="60" y="160" width="197" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">机载灭火溶剂</text>
+<text x="80" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">100 L</text>
+<text x="80" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">泡沫或微生物水基</text>
+<rect x="281" y="160" width="197" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="301" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">高压喷管喷射</text>
+<text x="301" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">3.5 min</text>
+<text x="301" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">正面持续喷向火面</text>
+<rect x="502" y="160" width="197" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="522" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">破窗灭火弹</text>
+<text x="522" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">6 颗</text>
+<text x="522" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">ABC 超细干粉，铝合弹体</text>
+<rect x="723" y="160" width="197" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="743" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">部署覆盖半径</text>
+<text x="743" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">3 km</text>
+<text x="743" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">以消防站为半径</text>
+<rect x="944" y="160" width="197" height="116" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="964" y="190" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">最大航时</text>
+<text x="964" y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1a2332">21 min</text>
+<text x="964" y="250" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c">不含返场与悬停余量</text>
+<rect x="60" y="300" width="530" height="250" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">亿航官网产品页给出的参数</text>
+<text x="80" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">机身尺寸</text>
+<text x="171" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">长 7.33 m · 宽 5.61 m · 高 2.13 m</text>
+<text x="80" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">速度与航时</text>
+<text x="171" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">最大飞行速度 130 km/h · 最大航时 21 分钟</text>
+<text x="80" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">充满电</text>
+<text x="171" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">不超过 120 分钟</text>
+<text x="80" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">材料</text>
+<text x="171" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">环氧基碳纤维复合材料，弹体铝合金</text>
+<text x="80" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">冗余</text>
+<text x="171" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">全备份、多冗余设计</text>
+<rect x="614" y="300" width="526" height="250" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="634" y="332" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">第三方机型库补充的口径</text>
+<text x="634" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">最大载荷</text>
+<text x="710" y="362" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">220 kg（官网产品页未列此数）</text>
+<text x="634" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">旋翼电机</text>
+<text x="710" y="392" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">16 桨 16 电机，分布式电推进</text>
+<text x="634" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">机身高</text>
+<text x="710" y="422" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">2.2 m（官网为 2.13 m，两处有差）</text>
+<text x="634" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">操控方式</text>
+<text x="710" y="452" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">地面远程操控，机上无驾驶员</text>
+<text x="634" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">探测瞄准</text>
+<text x="710" y="482" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">10 倍变焦可见光摄像机 + 水平激光瞄准</text>
+<text x="60" y="596" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">两栏都不是局方审定值，也不是火场实测报告；EH216-F 的适航状态以局方公告为准。</text>
+<text x="1140" y="660" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-29</text>
+</svg>

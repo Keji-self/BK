@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<rect x="0" y="0" width="1200" height="675" rx="0" fill="#faf8f3"/>
+<text x="60" y="56" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#0f766e">政策速递 · 山东省低空飞行服务管理办法（试行）</text>
+<text x="60" y="98" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="30" font-weight="700" fill="#1a2332">免申请的是小型无人机，其余情形仍要申请</text>
+<text x="60" y="128" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#5b6472">鲁政办字〔2026〕140 号，2026-12-23 印发，2027-02-01 施行；示意图 / 非官方发布图</text>
+<rect x="60" y="170" width="1080" height="190" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="202" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">飞行计划的三条路径</text>
+<rect x="80" y="226" width="329" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="94" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">只需提前报备</text>
+<text x="94" y="274" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">微型、轻型、小型无人机</text>
+<text x="94" y="293" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">在适飞空域内飞行</text>
+<line x1="409" y1="272" x2="423" y2="272" stroke="#b45309" stroke-width="3"/>
+<path d="M 423 272 l -12 -7 l 0 14 z" fill="#b45309"/>
+<rect x="435" y="226" width="329" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="449" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">必须提出申请</text>
+<text x="449" y="274" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">管制空域内飞行</text>
+<text x="449" y="293" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">及下方五类情形</text>
+<line x1="764" y1="272" x2="778" y2="272" stroke="#b45309" stroke-width="3"/>
+<path d="M 778 272 l -12 -7 l 0 14 z" fill="#b45309"/>
+<rect x="790" y="226" width="329" height="92" rx="8" fill="#f2efe6" stroke="#0f766e" stroke-width="2"/>
+<text x="804" y="252" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">起飞前再确认</text>
+<text x="804" y="274" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">计划已获批准后</text>
+<text x="804" y="293" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5b6472">起飞 1 小时前经空管确认</text>
+<rect x="60" y="380" width="530" height="210" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="80" y="412" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">仍须提出飞行计划申请的 5 种情形</text>
+<circle cx="86" cy="437" r="4" fill="#0f766e"/>
+<text x="100" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">通过通信基站或互联网进行中继飞行</text>
+<circle cx="86" cy="468" r="4" fill="#0f766e"/>
+<text x="100" y="473" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">运载危险品或投放物品</text>
+<circle cx="86" cy="499" r="4" fill="#0f766e"/>
+<text x="100" y="504" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">飞越集会人群上空</text>
+<circle cx="86" cy="530" r="4" fill="#0f766e"/>
+<text x="100" y="535" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">在移动的交通工具上操控无人机</text>
+<circle cx="86" cy="561" r="4" fill="#0f766e"/>
+<text x="100" y="566" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1a2332">实施分布式操作或集群飞行</text>
+<rect x="614" y="380" width="526" height="210" rx="10" fill="#ffffff" stroke="#e2ddd0" stroke-width="1.5"/>
+<text x="634" y="412" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1a2332">另外两条硬要求</text>
+<text x="634" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">保险前置</text>
+<text x="710" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">民航部门牵头推动把责任保险强制投保作为飞行计划审批前置条件，</text>
+<text x="710" y="462" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">事故处置时凡处必核</text>
+<text x="634" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f766e">主体资质</text>
+<text x="710" y="492" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">飞行单位应取得相应经营许可证或运营合格证等资质，低空航空器与</text>
+<text x="710" y="512" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#1a2332">操控员须实名登记</text>
+<text x="60" y="596" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#5b6472">示意图 / 非官方发布图，依据山东省人民政府办公厅文件全文重绘；条款序号与文号以原文为准。</text>
+<text x="1140" y="660" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#8a919c" text-anchor="end">低空经济日报 · 2026-12-29</text>
+</svg>
